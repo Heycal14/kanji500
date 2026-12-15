@@ -1,4 +1,4 @@
-# Kuis 500 Kanji
+# Kuis Kanji N5–N4
 
 ```bash
 npm install
@@ -8,7 +8,7 @@ npx tsx src/lib/quiz.check.ts   # self-check logika kuis
 
 ## Data kanji
 
-500 kanji (N5=104, N4=182, N3=214) ada di `src/data/kanjiData.ts`, satu baris per kanji:
+286 kanji (N5=104, N4=182) ada di `src/data/kanjiData.ts`, satu baris per kanji:
 
 ```
 上|ジョウ|うえ, あ.がる|jou, ue, agaru|atas, naik|上手|じょうず|pandai

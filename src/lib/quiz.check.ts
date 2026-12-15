@@ -26,5 +26,5 @@ for (const k of kanjiData) {
   seen.add(k.kanji);
   assert(k.kanji.length === 1 && k.romaji && k.arti && k.contohKata.arti, `baris rusak: ${k.kanji}`);
 }
-console.log("total kanji:", kanjiData.length, ["N5", "N4", "N3"].map((l) => `${l}=${kanjiData.filter((k) => k.level === l).length}`).join(" "));
+console.log("total kanji:", kanjiData.length, ["N5", "N4"].map((l) => `${l}=${kanjiData.filter((k) => k.level === l).length}`).join(" "));
 console.log("ok");
