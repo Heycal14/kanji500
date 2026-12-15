@@ -303,6 +303,20 @@ const N4 = `
 便|ベン, ビン|たよ.り|ben, bin, tayori|praktis, pos|便利|べんり|praktis
 公|コウ|おおやけ|kou, ooyake|umum, publik|公園|こうえん|taman umum
 園|エン|その|en, sono|taman, kebun|動物園|どうぶつえん|kebun binatang
+活|カツ||katsu|hidup, aktif|生活|せいかつ|kehidupan
+忙|ボウ|いそが.しい|bou, isogashii|sibuk|忙しい|いそがしい|sibuk
+季|キ||ki|musim|季節|きせつ|musim
+節|セツ|ふし|setsu, fushi|ruas, musim|季節|きせつ|musim
+晴|セイ|は.れる|sei, hareru|cerah|晴れ|はれ|cuaca cerah
+雪|セツ|ゆき|setsu, yuki|salju|大雪|おおゆき|salju lebat
+昨|サク||saku|kemarin, yang lalu|昨日|きのう|kemarin
+祝|シュク|いわ.う|shuku, iwau|merayakan|お祝い|おいわい|perayaan, hadiah ucapan selamat
+誕|タン||tan|kelahiran|誕生日|たんじょうび|hari ulang tahun
+結|ケツ|むす.ぶ|ketsu, musubu|mengikat|結婚|けっこん|menikah
+婚|コン||kon|pernikahan|結婚式|けっこんしき|resepsi pernikahan
+幸|コウ|しあわ.せ, さいわ.い|kou, shiawase, saiwai|bahagia, beruntung|幸せ|しあわせ|bahagia
+選|セン|えら.ぶ|sen, erabu|memilih|選ぶ|えらぶ|memilih
+格|カク||kaku|status, kualifikasi|合格する|ごうかくする|lulus ujian
 `;
 
 const parse = (level: Kanji["level"], rows: string) =>

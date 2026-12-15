@@ -8,7 +8,7 @@ npx tsx src/lib/quiz.check.ts   # self-check logika kuis
 
 ## Data kanji
 
-286 kanji (N5=104, N4=182) ada di `src/data/kanjiData.ts`, satu baris per kanji:
+300 kanji (N5=104, N4=196) ada di `src/data/kanjiData.ts`, satu baris per kanji:
 
 ```
 上|ジョウ|うえ, あ.がる|jou, ue, agaru|atas, naik|上手|じょうず|pandai
