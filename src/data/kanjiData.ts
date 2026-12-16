@@ -65,29 +65,7 @@ const toRomaji = (s: string) => {
   return out;
 };
 
-// Gabungkan 18 entri kanji duplikat di JSON sumber agar tidak muncul sebagai pengecoh di PG.
-type RawMerged = { id: number; kanji: string; onyomi: string[]; kunyomi: string[]; meanings: string[]; level: Level };
-const merged = new Map<string, RawMerged>();
-for (const k of raw) {
-  const parts = k.meaning.split(/\s*\/\s*(?![^()]*\))/).filter(Boolean);
-  const prev = merged.get(k.kanji);
-  if (!prev) {
-    merged.set(k.kanji, {
-      id: k.id,
-      kanji: k.kanji,
-      onyomi: [...k.onyomi],
-      kunyomi: [...k.kunyomi],
-      meanings: parts,
-      level: k.level as Level,
-    });
-  } else {
-    for (const o of k.onyomi) if (!prev.onyomi.includes(o)) prev.onyomi.push(o);
-    for (const u of k.kunyomi) if (!prev.kunyomi.includes(u)) prev.kunyomi.push(u);
-    for (const m of parts) if (!prev.meanings.some((x) => x.toLowerCase() === m.toLowerCase())) prev.meanings.push(m);
-  }
-}
-
-export const kanjiData: Kanji[] = [...merged.values()].map((k) => {
+export const kanjiData: Kanji[] = raw.map((k) => {
   const onRom = [...new Set(k.onyomi.map(toRomaji))];
   const kunRom = [...new Set(k.kunyomi.map(toRomaji))];
   return {
@@ -98,9 +76,9 @@ export const kanjiData: Kanji[] = [...merged.values()].map((k) => {
     onyomiRomaji: onRom.join(", "),
     kunyomiRomaji: kunRom.join(", "),
     romaji: [...new Set([...onRom, ...kunRom])].join(", "),
-    arti: k.meanings.join(" / "),
+    arti: k.meaning,
     contohKata: contohKataMap.get(k.kanji),
-    level: k.level,
+    level: k.level as Level,
   };
 });
 

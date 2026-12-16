@@ -214,6 +214,7 @@ const ROWS = `
 員|会社員|かいしゃいん|karyawan
 客|お客様|おきゃくさま|tamu, pelanggan
 主|主人|しゅじん|suami, tuan rumah
+家|家族|かぞく|keluarga
 所|台所|だいどころ|dapur
 場|駐車場|ちゅうしゃじょう|tempat parkir
 室|会議室|かいぎしつ|ruang rapat
@@ -254,6 +255,7 @@ const ROWS = `
 急|急行|きゅうこう|kereta ekspres
 危|危ない|あぶない|berbahaya
 険|危険|きけん|bahaya
+物|荷物|にもつ|barang bawaan
 始|開始|かいし|permulaan
 終|終点|しゅうてん|pemberhentian terakhir
 開|開店|かいてん|buka toko
@@ -287,7 +289,9 @@ const ROWS = `
 機|機械|きかい|mesin
 械|機械|きかい|mesin
 工|工場|こうじょう|pabrik
+元|元日|がんじつ|hari tahun baru
 具|道具|どうぐ|alat, perkakas
+好|大好き|だいすき|sangat suka
 材|材料|ざいりょう|bahan, material
 製|製品|せいひん|produk
 造|製造|せいぞう|manufaktur, produksi
@@ -296,6 +300,7 @@ const ROWS = `
 漁|漁業|ぎょぎょう|perikanan
 介|介護|かいご|perawatan lansia
 護|介護|かいご|perawatan lansia
+方|方法|ほうほう|metode
 設|設備|せつび|fasilitas, peralatan
 備|準備|じゅんび|persiapan
 整|整理|せいり|merapikan, menyortir
@@ -310,7 +315,9 @@ const ROWS = `
 罪|犯罪|はんざい|kejahatan
 許|許可|きょか|izin
 禁|禁止|きんし|larangan
+合|試合|しあい|pertandingan
 注|注意|ちゅうい|hati-hati
+回|今回|こんかい|kali ini
 守|守る|まもる|mematuhi, menjaga
 規|規則|きそく|peraturan
 則|規則|きそく|peraturan
@@ -322,13 +329,16 @@ const ROWS = `
 間|人間|にんげん|manusia
 限|期限|きげん|batas waktu
 延|延長|えんちょう|perpanjangan
+去|去年|きょねん|tahun lalu
 欠|欠席|けっせき|absen, tidak hadir
 席|出席|しゅっせき|kehadiran
 給|給料|きゅうりょう|gaji
+以|以上|いじょう|lebih dari
 賞|賞与|しょうよ|bonus
 与|賞与|しょうよ|bonus
 税|税金|ぜいきん|pajak
 保|保険|ほけん|asuransi
+進|進学|しんがく|melanjutkan sekolah
 貯|貯金|ちょきん|tabungan
 蓄|貯蓄|ちょちく|simpanan, tabungan
 費|生活費|せいかつひ|biaya hidup
@@ -343,6 +353,7 @@ const ROWS = `
 格|合格する|ごうかくする|lulus ujian
 申|申請|しんせい|pengajuan, permohonan
 請|申請|しんせい|pengajuan, permohonan
+説|小説|しょうせつ|novel
 済|済む|すむ|selesai
 完|完成|かんせい|selesai, rampung
 了|完了|かんりょう|selesai sepenuhnya
@@ -354,6 +365,7 @@ const ROWS = `
 対|反対|はんたい|berlawanan, menentang
 比|比べる|くらべる|membandingkan
 似|似ている|にている|mirip
+代|時代|じだい|zaman
 適|適当|てきとう|sesuai, tepat
 当|本当|ほんとう|benar, sungguh
 然|自然|しぜん|alam, alami
@@ -366,9 +378,11 @@ const ROWS = `
 果|結果|けっか|hasil
 積|面積|めんせき|luas wilayah
 決|決める|きめる|memutuskan
+短|短所|たんしょ|kekurangan
 選|選ぶ|えらぶ|memilih
 変|変わる|かわる|berubah
 化|変化|へんか|perubahan
+低|最低|さいてい|terburuk, minimal
 功|成功|せいこう|sukses, berhasil
 失|失敗|しっぱい|gagal
 敗|失敗|しっぱい|gagal
@@ -376,6 +390,7 @@ const ROWS = `
 負|負ける|まける|kalah
 必|必要|ひつよう|perlu, wajib
 要|必要|ひつよう|perlu, penting
+地|地震|じしん|gempa bumi
 別|別々|べつべつ|terpisah
 普|普通|ふつう|biasa, umum
 通|交通|こうつう|lalu lintas
@@ -395,6 +410,7 @@ const ROWS = `
 残|残る|のこる|tersisa
 余|余裕|よゆう|kelonggaran, sisa
 満|満員|まんいん|penuh sesak
+有|有料|ゆうりょう|berbayar
 込|申し込む|もうしこむ|mendaftar
 混|混む|こむ|ramai, macet
 静|静か|しずか|tenang, sepi
@@ -419,6 +435,7 @@ const ROWS = `
 初|初めて|はじめて|pertama kali
 次|次|つぎ|berikutnya
 順|順番|じゅんばん|urutan, giliran
+用|用事|ようじ|urusan
 調|調べる|しらべる|memeriksa, mencari tahu
 査|検査|けんさ|pemeriksaan, inspeksi
 確|確認|かくにん|konfirmasi, memastikan
@@ -434,6 +451,7 @@ const ROWS = `
 差|差|さ|perbedaan
 換|交換|こうかん|penukaran, pertukaran
 替|両替|りょうがえ|penukaran uang
+昨|昨日|きのう|kemarin
 災|災害|さいがい|bencana
 害|災害|さいがい|bencana
 避|避難|ひなん|evakuasi, mengungsi

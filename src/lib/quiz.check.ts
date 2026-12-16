@@ -9,16 +9,19 @@ import {
   eligibleFor,
   isSessionValid,
   makeOptions,
+  packs,
   recordStat,
   weakKanji,
   type Target,
 } from "./quiz";
 
-// 1. Integritas data & penggabungan 18 duplikat
-assert.equal(kanjiData.length, 482);
+// 1. Integritas data: 500 kanji unik pas (N5=100, N4=200, N4+=200)
+assert.equal(kanjiData.length, 500);
+assert.equal(packs.length, 10);
 assert.equal(new Set(kanjiData.map((k) => k.id)).size, kanjiData.length, "id duplikat");
 assert.equal(new Set(kanjiData.map((k) => k.kanji)).size, kanjiData.length, "kanji duplikat");
 assert(DATA_VER.length > 0);
+assert.equal(byId.get(220)!.kanji, "家");
 
 const sora = byId.get(93)!; // 空 digabung dari id 93 (N5) + id 436 (N4+)
 assert.equal(sora.kanji, "空");
