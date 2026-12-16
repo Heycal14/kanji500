@@ -33,7 +33,12 @@ export default function QuizCard({ k, mode, target, options, answer, onAnswer, o
   return (
     <div className="rounded-3xl bg-white p-5 shadow-sm sm:p-8 dark:bg-slate-900">
       <p className="text-center text-sm text-slate-500">{prompt}</p>
-      <div lang="ja" className="my-4 select-none text-center text-[9rem] leading-none font-bold sm:text-[12rem]">
+      <div
+        lang="ja"
+        className={`my-4 select-none text-center leading-none font-bold ${
+          k.kanji.length > 1 ? "text-[6rem] sm:text-[9rem]" : "text-[9rem] sm:text-[12rem]"
+        }`}
+      >
         {k.kanji}
       </div>
 

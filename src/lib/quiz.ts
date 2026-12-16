@@ -57,15 +57,18 @@ export function createSession(list: Kanji[], mode: Mode, target: Target, label: 
   };
 }
 
-// Katakana → hiragana, buang spasi/titik/strip agar "ニチ", "にち", "Sepuluh Ribu" cocok.
+// Katakana → hiragana, buang spasi/titik/strip/kurung agar "ニチ", "にち", "ひと(つ)", "Puluh Ribu" cocok.
 const norm = (s: string) =>
   s
     .toLowerCase()
     .replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
-    .replace(/[.\-\s]/g, "");
+    .replace(/[.\-()\s]/g, "");
 const tokens = (s: string) => s.split(/[,;/、]/).map(norm).filter(Boolean);
 
 export function checkTyped(k: Kanji, t: Target, input: string): boolean {
-  const pool = t === "arti" ? tokens(k.arti) : [...tokens(k.romaji), ...tokens(k.onyomi), ...tokens(k.kunyomi)];
+  const pool =
+    t === "arti"
+      ? [...tokens(k.arti), ...tokens(k.arti.replace(/\([^)]*\)/g, ""))]
+      : [...tokens(k.romaji), ...tokens(k.onyomi), ...tokens(k.kunyomi)];
   return pool.includes(norm(input));
 }
