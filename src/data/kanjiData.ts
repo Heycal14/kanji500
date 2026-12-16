@@ -1,13 +1,20 @@
 import raw from "./kanji_n5_n4_500.json";
+import { contohKataMap, type ContohKata } from "./kanjiExamples";
+
+export type Level = "N5" | "N4" | "N4+";
+export const LEVELS: Level[] = ["N5", "N4", "N4+"];
 
 export type Kanji = {
   id: number;
   kanji: string;
   onyomi: string; // katakana, pisahkan dengan koma
   kunyomi: string; // hiragana, okurigana dalam tanda kurung
-  romaji: string; // dipakai untuk soal "cara baca"
+  romaji: string; // gabungan bacaan untuk soal "cara baca"
+  onyomiRomaji: string;
+  kunyomiRomaji: string;
   arti: string;
-  level: "N5" | "N4" | "N4+";
+  contohKata?: ContohKata;
+  level: Level;
 };
 
 export const PACK_SIZE = 50;
@@ -58,12 +65,49 @@ const toRomaji = (s: string) => {
   return out;
 };
 
-export const kanjiData: Kanji[] = raw.map((k) => ({
-  id: k.id,
-  kanji: k.kanji,
-  onyomi: k.onyomi.join(", "),
-  kunyomi: k.kunyomi.join(", "),
-  romaji: [...new Set([...k.onyomi, ...k.kunyomi].map(toRomaji))].join(", "),
-  arti: k.meaning,
-  level: k.level as Kanji["level"],
-}));
+// Gabungkan 18 entri kanji duplikat di JSON sumber agar tidak muncul sebagai pengecoh di PG.
+type RawMerged = { id: number; kanji: string; onyomi: string[]; kunyomi: string[]; meanings: string[]; level: Level };
+const merged = new Map<string, RawMerged>();
+for (const k of raw) {
+  const parts = k.meaning.split(/\s*\/\s*(?![^()]*\))/).filter(Boolean);
+  const prev = merged.get(k.kanji);
+  if (!prev) {
+    merged.set(k.kanji, {
+      id: k.id,
+      kanji: k.kanji,
+      onyomi: [...k.onyomi],
+      kunyomi: [...k.kunyomi],
+      meanings: parts,
+      level: k.level as Level,
+    });
+  } else {
+    for (const o of k.onyomi) if (!prev.onyomi.includes(o)) prev.onyomi.push(o);
+    for (const u of k.kunyomi) if (!prev.kunyomi.includes(u)) prev.kunyomi.push(u);
+    for (const m of parts) if (!prev.meanings.some((x) => x.toLowerCase() === m.toLowerCase())) prev.meanings.push(m);
+  }
+}
+
+export const kanjiData: Kanji[] = [...merged.values()].map((k) => {
+  const onRom = [...new Set(k.onyomi.map(toRomaji))];
+  const kunRom = [...new Set(k.kunyomi.map(toRomaji))];
+  return {
+    id: k.id,
+    kanji: k.kanji,
+    onyomi: k.onyomi.join(", "),
+    kunyomi: k.kunyomi.join(", "),
+    onyomiRomaji: onRom.join(", "),
+    kunyomiRomaji: kunRom.join(", "),
+    romaji: [...new Set([...onRom, ...kunRom])].join(", "),
+    arti: k.meanings.join(" / "),
+    contohKata: contohKataMap.get(k.kanji),
+    level: k.level,
+  };
+});
+
+// Sidik jari deterministik dataset untuk mendeteksi sesi localStorage yang basi saat data berubah.
+let h = 2166136261;
+for (const k of kanjiData) {
+  const s = `${k.id}|${k.kanji}|${k.arti}|${k.romaji};`;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+}
+export const DATA_VER = (h >>> 0).toString(36);
