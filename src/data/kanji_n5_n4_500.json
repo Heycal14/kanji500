@@ -326,7 +326,7 @@
       "ゴ"
     ],
     "kunyomi": [],
-    "meaning": "Siang",
+    "meaning": "Tengah hari",
     "level": "N5"
   },
   {
@@ -1334,7 +1334,7 @@
     "kunyomi": [
       "ちが(う)"
     ],
-    "meaning": "Berbeda / Salah / Beda",
+    "meaning": "Berbeda / Salah",
     "level": "N4"
   },
   {
@@ -1465,7 +1465,7 @@
     "kunyomi": [
       "みずか(ら)"
     ],
-    "meaning": "Diri sendiri",
+    "meaning": "Sendiri / Otomatis",
     "level": "N4"
   },
   {
@@ -1790,7 +1790,7 @@
     "kunyomi": [
       "つか(える)"
     ],
-    "meaning": "Melayani / Pekerjaan",
+    "meaning": "Melayani / Cara",
     "level": "N4"
   },
   {
@@ -1906,10 +1906,10 @@
   {
     "id": 161,
     "kanji": "手紙",
-    "onyomi": [
-      "テガミ"
+    "onyomi": [],
+    "kunyomi": [
+      "てがみ"
     ],
-    "kunyomi": [],
     "meaning": "Surat",
     "level": "N4"
   },
@@ -2354,10 +2354,10 @@
   {
     "id": 199,
     "kanji": "黄色",
-    "onyomi": [
-      "キイロ"
+    "onyomi": [],
+    "kunyomi": [
+      "きいろ"
     ],
-    "kunyomi": [],
     "meaning": "Kuning",
     "level": "N4"
   },
@@ -2479,7 +2479,7 @@
     "kunyomi": [
       "あたた(かい)"
     ],
-    "meaning": "Hangat",
+    "meaning": "Hangat (Cuaca)",
     "level": "N4"
   },
   {
@@ -2503,7 +2503,7 @@
     "kunyomi": [
       "や(む)"
     ],
-    "meaning": "Sakit",
+    "meaning": "Penyakit / Sakit",
     "level": "N4"
   },
   {
@@ -2696,7 +2696,7 @@
       "ギン"
     ],
     "kunyomi": [],
-    "meaning": "Perak / Bank",
+    "meaning": "Perak",
     "level": "N4"
   },
   {
@@ -2779,12 +2779,13 @@
     "id": 236,
     "kanji": "都",
     "onyomi": [
-      "ト"
+      "ト",
+      "ツ"
     ],
     "kunyomi": [
       "みやこ"
     ],
-    "meaning": "Ibu kota / Metropolis",
+    "meaning": "Metropolis / Ibu kota (Sekarang)",
     "level": "N4"
   },
   {
@@ -2794,7 +2795,7 @@
       "キョウ"
     ],
     "kunyomi": [],
-    "meaning": "Ibu kota",
+    "meaning": "Ibu kota (Klasik/Tokyo)",
     "level": "N4"
   },
   {
@@ -3020,7 +3021,7 @@
       "き(る)",
       "つ(く)"
     ],
-    "meaning": "Memakai / Tiba",
+    "meaning": "Memakai (Baju) / Tiba",
     "level": "N4"
   },
   {
@@ -3116,7 +3117,7 @@
     "kunyomi": [
       "けわ(しい)"
     ],
-    "meaning": "Curam / Risiko / Asuransi",
+    "meaning": "Curam / Risiko",
     "level": "N4"
   },
   {
@@ -3131,11 +3132,11 @@
   },
   {
     "id": 267,
-    "kanji": "気持",
-    "onyomi": [
-      "キモチ"
+    "kanji": "気持ち",
+    "onyomi": [],
+    "kunyomi": [
+      "きもち"
     ],
-    "kunyomi": [],
     "meaning": "Perasaan",
     "level": "N4"
   },
@@ -3307,10 +3308,10 @@
   {
     "id": 282,
     "kanji": "昼飯",
-    "onyomi": [
-      "ヒルメシ"
+    "onyomi": [],
+    "kunyomi": [
+      "ひるめし"
     ],
-    "kunyomi": [],
     "meaning": "Makan siang",
     "level": "N4"
   },
@@ -3732,7 +3733,7 @@
       "トン"
     ],
     "kunyomi": [],
-    "meaning": "Mengatur (Seiton)",
+    "meaning": "Menata rapi (Seiton)",
     "level": "N4+"
   },
   {
@@ -3784,7 +3785,7 @@
       "アイ"
     ],
     "kunyomi": [],
-    "meaning": "Mendorong / Salam",
+    "meaning": "Mendorong / Sapa (Bagian 1 Aisatsu)",
     "level": "N4+"
   },
   {
@@ -3794,7 +3795,7 @@
       "サツ"
     ],
     "kunyomi": [],
-    "meaning": "Mendekati / Salam",
+    "meaning": "Mendekati / Sapa (Bagian 2 Aisatsu)",
     "level": "N4+"
   },
   {
@@ -4219,7 +4220,7 @@
       "リョウ"
     ],
     "kunyomi": [],
-    "meaning": "Wilayah / Menerima",
+    "meaning": "Wilayah / Menerima (Kuitansi)",
     "level": "N4+"
   },
   {
@@ -4231,7 +4232,7 @@
     "kunyomi": [
       "おさ(める)"
     ],
-    "meaning": "Menerima / Pendapatan",
+    "meaning": "Pendapatan / Mengumpulkan",
     "level": "N4+"
   },
   {
@@ -4376,7 +4377,7 @@
     "kunyomi": [
       "す(む)"
     ],
-    "meaning": "Selesai / Lunas",
+    "meaning": "Lunas / Selesai (Urusan)",
     "level": "N4+"
   },
   {
@@ -4386,7 +4387,7 @@
       "カン"
     ],
     "kunyomi": [],
-    "meaning": "Sempurna / Selesai",
+    "meaning": "Sempurna / Rampung",
     "level": "N4+"
   },
   {
@@ -4396,7 +4397,7 @@
       "リョウ"
     ],
     "kunyomi": [],
-    "meaning": "Selesai / Paham",
+    "meaning": "Tuntas / Paham",
     "level": "N4+"
   },
   {
@@ -4442,7 +4443,7 @@
     "kunyomi": [
       "な(る)"
     ],
-    "meaning": "Menyetujui / Menjadi / Berhasil",
+    "meaning": "Menjadi / Berhasil",
     "level": "N4+"
   },
   {
@@ -4510,7 +4511,7 @@
       "テキ"
     ],
     "kunyomi": [],
-    "meaning": "Cocok / Tepat",
+    "meaning": "Cocok / Sesuai",
     "level": "N4+"
   },
   {
@@ -4522,7 +4523,7 @@
     "kunyomi": [
       "あ(たる)"
     ],
-    "meaning": "Tepat / Mengenai",
+    "meaning": "Mengenai / Benar-benar",
     "level": "N4+"
   },
   {
@@ -5149,7 +5150,7 @@
     "kunyomi": [
       "いた(い)"
     ],
-    "meaning": "Sakit / Nyeri",
+    "meaning": "Nyeri / Sakit",
     "level": "N4+"
   },
   {
@@ -5161,7 +5162,7 @@
     "kunyomi": [
       "あつ(い)"
     ],
-    "meaning": "Demam / Panas",
+    "meaning": "Demam / Panas (Benda)",
     "level": "N4+"
   },
   {
@@ -5186,7 +5187,7 @@
     "kunyomi": [
       "あたた(かい)"
     ],
-    "meaning": "Suhu / Hangat",
+    "meaning": "Suhu / Hangat (Benda)",
     "level": "N4+"
   },
   {
@@ -5222,7 +5223,7 @@
     "kunyomi": [
       "はか(る)"
     ],
-    "meaning": "Mengukur",
+    "meaning": "Mengukur (Ukuran/jarak)",
     "level": "N4+"
   },
   {
@@ -5520,7 +5521,7 @@
     "kunyomi": [
       "か(える)"
     ],
-    "meaning": "Menukar / Mengganti",
+    "meaning": "Menukar (Barang/Uang)",
     "level": "N4+"
   },
   {
@@ -5532,7 +5533,7 @@
     "kunyomi": [
       "か(える)"
     ],
-    "meaning": "Mengganti",
+    "meaning": "Mengganti (Cadangan/Ganti)",
     "level": "N4+"
   },
   {
@@ -5618,7 +5619,7 @@
     "kunyomi": [
       "むずか(しい)"
     ],
-    "meaning": "Sulit / Bencana",
+    "meaning": "Sulit / Kesulitan",
     "level": "N4+"
   },
   {
@@ -5696,7 +5697,7 @@
       "ほそ(い)",
       "こま(かい)"
     ],
-    "meaning": "Tipis / Rinci",
+    "meaning": "Ramping / Halus / Rinci",
     "level": "N4+"
   },
   {
@@ -5787,9 +5788,11 @@
     "id": 500,
     "kanji": "夢",
     "onyomi": [
-      "ユメ"
+      "ム"
     ],
-    "kunyomi": [],
+    "kunyomi": [
+      "ゆめ"
+    ],
     "meaning": "Mimpi / Cita-cita",
     "level": "N4+"
   }

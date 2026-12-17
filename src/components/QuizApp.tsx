@@ -15,6 +15,7 @@ import {
 } from "@/lib/quiz";
 import { useHydrated, useStored } from "@/lib/useStored";
 import KanjiList from "./KanjiList";
+import NameGate from "./NameGate";
 import ModeSelector from "./ModeSelector";
 import ProgressBar from "./ProgressBar";
 import QuizCard from "./QuizCard";
@@ -25,8 +26,10 @@ export default function QuizApp() {
   const [tab, setTab] = useState<"kuis" | "daftar">("kuis");
   const [session, setSession] = useStored<Session | null>("kanji-session", null);
   const [history, setHistory] = useStored<History>("kanji-history", EMPTY_HISTORY);
+  const [name, setName] = useStored<string>("kanji-name", "");
 
   if (!hydrated) return null; // hindari kedipan menu sebelum sesi tersimpan terbaca
+  if (!name) return <NameGate onSubmit={setName} />;
 
   const start = (list: Kanji[], mode: Mode, target: Target, label: string) => {
     const next = createSession(list, mode, target, label);
@@ -131,7 +134,15 @@ export default function QuizApp() {
   const onNext = () => {
     const index = session.index + 1;
     setSession({ ...session, index, answer: null });
-    if (index >= total) setHistory({ ...history, sessions: history.sessions + 1 });
+    if (index >= total) {
+      setHistory({ ...history, sessions: history.sessions + 1 });
+      // ponytail: tanpa retry/antrean offline; hasil hilang jika request gagal.
+      fetch("/api/results", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, label: session.label, score: session.correct, total }),
+      }).catch(() => {});
+    }
   };
 
   return (

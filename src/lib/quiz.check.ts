@@ -20,8 +20,12 @@ assert.equal(kanjiData.length, 500);
 assert.equal(packs.length, 10);
 assert.equal(new Set(kanjiData.map((k) => k.id)).size, kanjiData.length, "id duplikat");
 assert.equal(new Set(kanjiData.map((k) => k.kanji)).size, kanjiData.length, "kanji duplikat");
+assert.equal(new Set(kanjiData.map((k) => k.arti.toLowerCase())).size, kanjiData.length, "arti identik/ambigu");
 assert(DATA_VER.length > 0);
 assert.equal(byId.get(220)!.kanji, "家");
+assert.equal(byId.get(267)!.kanji, "気持ち");
+assert.equal(byId.get(500)!.onyomi, "ム");
+assert.equal(byId.get(500)!.kunyomi, "ゆめ");
 
 const sora = byId.get(93)!; // 空 digabung dari id 93 (N5) + id 436 (N4+)
 assert.equal(sora.kanji, "空");
@@ -30,6 +34,8 @@ assert(checkTyped(sora, "kunyomi", "aku") && checkTyped(sora, "kunyomi", "そら
 
 for (const k of kanjiData) {
   assert(k.kanji.length >= 1 && /^[a-z, ]+$/.test(k.romaji) && k.arti, `baris rusak: ${k.id} ${k.kanji}`);
+  assert(!k.onyomi || /^[\u30a1-\u30f6, ]+$/.test(k.onyomi), `onyomi bukan katakana: ${k.id} ${k.kanji}`);
+  assert(!k.kunyomi || /^[\u3041-\u3096(), ]+$/.test(k.kunyomi), `kunyomi bukan hiragana: ${k.id} ${k.kanji}`);
   if (k.kanji.length === 1) assert(k.contohKata?.kata && k.contohKata.bacaan && k.contohKata.arti, `tanpa contoh: ${k.kanji}`);
 }
 
@@ -55,12 +61,13 @@ assert.equal(byId.get(347)!.romaji, "shusseki");
 const targets: Target[] = ["arti", "bacaan", "onyomi", "kunyomi", "kanji"];
 for (const t of targets) {
   const pool = eligibleFor(kanjiData, t);
-  assert(pool.length >= 300, `pool ${t} terlalu kecil`);
-  const sample = pool[0];
-  const opts = makeOptions(sample, t);
-  assert.equal(opts.length, 4);
-  assert.equal(new Set(opts).size, 4);
-  assert(opts.includes(answerOf(sample, t)));
+  assert(pool.length >= 250, `pool ${t} terlalu kecil`);
+  for (const sample of pool) {
+    const opts = makeOptions(sample, t);
+    assert.equal(opts.length, 4);
+    assert.equal(new Set(opts).size, 4);
+    assert(opts.includes(answerOf(sample, t)));
+  }
 }
 
 // 4. Validasi sesi basi
