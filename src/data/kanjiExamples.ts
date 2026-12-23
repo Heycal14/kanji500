@@ -471,6 +471,19 @@ const ROWS = `
 乾|乾く|かわく|kering
 湿|湿度|しつど|kelembapan
 夢|夢|ゆめ|mimpi, cita-cita
+島|島|しま|pulau
+様|お客様|おきゃくさま|tamu, pelanggan
+塩|塩|しお|garam
+船|船|ふね|kapal
+絵|絵|え|gambar, lukisan
+式|結婚式|けっこんしき|pesta pernikahan
+米|お米|おこめ|beras
+袋|袋|ふくろ|kantong
+畑|畑|はたけ|ladang, kebun
+髪|髪の毛|かみのけ|rambut
+皮|皮|かわ|kulit
+湖|湖|みずうみ|danau
+門|正門|せいもん|gerbang utama
 `;
 
 export const contohKataMap = new Map<string, ContohKata>(

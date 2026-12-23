@@ -26,16 +26,36 @@ async function main() {
   assert.equal(okAuth.status, 500);
   assert.match((await okAuth.json()).error, /DATABASE_URL/);
 
-  // 4. Validasi POST
+  // 4. Validasi POST (skor & detail salah)
   process.env.DATABASE_URL = "postgres://dummy";
-  const bad = await POST(
-    new Request("http://x/api/results", {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ name: "Budi", label: "Paket 1", score: 11, total: 10 }),
-    }),
+  const post = (body: unknown) =>
+    POST(
+      new Request("http://x/api/results", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(body),
+      }),
+    );
+
+  assert.equal((await post({ name: "Budi", label: "Tebak Arti", score: 11, total: 10 })).status, 400);
+  assert.equal((await post({ name: "Budi", label: "Tebak Arti", score: 8, total: 10, wrong: "bukan-array" })).status, 400);
+  assert.equal(
+    (await post({ name: "Budi", label: "Tebak Arti", score: 8, total: 10, wrong: [{ kanji: "", chosen: "x", correct: "y" }] })).status,
+    400,
   );
-  assert.equal(bad.status, 400);
+  assert.equal(
+    (await post({
+      name: "Budi",
+      label: "Tebak Arti",
+      score: 0,
+      total: 1,
+      wrong: [
+        { kanji: "一", chosen: null, correct: "Satu" },
+        { kanji: "二", chosen: null, correct: "Dua" },
+      ],
+    })).status,
+    400,
+  );
 
   console.log("ok");
 }

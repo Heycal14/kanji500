@@ -1,146 +1,58 @@
 "use client";
-import { useState } from "react";
-import { AlertCircle, Keyboard, ListChecks, Play, RotateCcw, Shuffle } from "lucide-react";
-import { kanjiData, LEVELS, type Kanji, type Level } from "@/data/kanjiData";
-import { eligibleFor, packsOf, weakKanji, type History, type Mode, type Target } from "@/lib/quiz";
+import { BookA, Clock, Languages, Play } from "lucide-react";
+import { kanjiData } from "@/data/kanjiData";
+import { TARGET_LABEL, type Target } from "@/lib/quiz";
 
 type Props = {
-  history: History;
-  onStart: (list: Kanji[], mode: Mode, target: Target, label: string) => void;
-  onResetHistory: () => void;
+  name: string;
+  onChangeName: () => void;
+  onStart: (target: Target) => void;
 };
 
-const opt = (on: boolean) =>
-  `flex items-center gap-2 rounded-xl border-2 p-3 text-left transition ${
-    on ? "border-indigo-500 bg-indigo-50 dark:bg-indigo-950" : "border-slate-200 hover:border-slate-300 dark:border-slate-800"
-  }`;
-
-const pill = (on: boolean) =>
-  `rounded-full px-3 py-1 text-sm font-medium transition ${
-    on
-      ? "bg-indigo-600 text-white"
-      : "bg-slate-200/70 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-  }`;
-
-const TARGETS: [Target, string][] = [
-  ["arti", "Arti (ID)"],
-  ["bacaan", "Cara baca (Romaji)"],
-  ["onyomi", "Onyomi (Katakana)"],
-  ["kunyomi", "Kunyomi (Hiragana)"],
-  ["kanji", "Tebak Kanji (Balik)"],
+const MODES: { target: Target; desc: string; Icon: typeof BookA }[] = [
+  { target: "arti", desc: "Pilih arti bahasa Indonesia yang sesuai", Icon: BookA },
+  { target: "hiragana", desc: "Pilih bacaan hiragana yang sesuai", Icon: Languages },
 ];
 
-export default function ModeSelector({ history, onStart, onResetHistory }: Props) {
-  const [mode, setMode] = useState<Mode>("pg");
-  const [target, setTarget] = useState<Target>("arti");
-  const [level, setLevel] = useState<Level | "all">("all");
-
-  const acc = history.answered ? Math.round((history.correct / history.answered) * 100) : 0;
-  const byLevel = level === "all" ? kanjiData : kanjiData.filter((k) => k.level === level);
-  const pool = eligibleFor(byLevel, target);
-  const visiblePacks = packsOf(pool);
-  const weakAll = weakKanji(history.stats);
-  const weakPool = eligibleFor(weakAll, target);
-  const lvlTag = level === "all" ? "" : ` ${level}`;
-
+export default function ModeSelector({ name, onChangeName, onStart }: Props) {
   return (
-    <div className="space-y-6">
-      {history.answered > 0 && (
-        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white p-3 text-sm shadow-sm dark:bg-slate-900">
-          <p>
-            Riwayat: {history.sessions} sesi · {history.answered} soal · akurasi {acc}% · streak terbaik{" "}
-            {history.bestStreak}
+    <div className="space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-white p-4 text-sm shadow-sm dark:bg-slate-900">
+        <div>
+          <p className="font-semibold">Halo, {name}</p>
+          <p className="mt-0.5 flex items-center gap-1.5 text-xs text-slate-500">
+            <Clock className="size-3.5" /> 1 paket ({kanjiData.length} soal acak) · waktu 60 menit · auto-submit saat habis atau keluar halaman &gt; 15 detik
           </p>
-          <button
-            type="button"
-            onClick={onResetHistory}
-            className="flex items-center gap-1 rounded-lg px-2 py-1 text-xs font-medium text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-950"
-          >
-            <RotateCcw className="size-3.5" /> Reset
-          </button>
         </div>
-      )}
-
-      {weakPool.length > 0 && (
         <button
-          onClick={() => onStart(weakPool, mode, target, "Kanji Lemah")}
-          className="flex w-full items-center gap-2 rounded-xl border-2 border-amber-400 bg-amber-50 p-3 text-left font-semibold text-amber-900 transition hover:bg-amber-100 dark:border-amber-700 dark:bg-amber-950/60 dark:text-amber-100"
+          type="button"
+          onClick={onChangeName}
+          className="rounded-lg px-2.5 py-1 text-xs font-medium text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
         >
-          <AlertCircle className="size-5 shrink-0 text-amber-600 dark:text-amber-400" />
-          <span className="flex-1">Latih Kanji Lemah ({weakPool.length} kanji)</span>
-          <span lang="ja" className="text-lg">
-            {weakPool
-              .slice(0, 3)
-              .map((k) => k.kanji)
-              .join("")}
-          </span>
+          Ganti nama
         </button>
-      )}
+      </div>
 
-      <section>
-        <h2 className="mb-2 font-semibold">1. Mode permainan</h2>
-        <div className="grid gap-2 sm:grid-cols-2">
-          <button className={opt(mode === "pg")} onClick={() => setMode("pg")}>
-            <ListChecks className="size-5 shrink-0" /> Pilihan Ganda
-          </button>
-          <button className={opt(mode === "ketik")} onClick={() => setMode("ketik")}>
-            <Keyboard className="size-5 shrink-0" /> Ketik / Flashcard
-          </button>
-        </div>
-      </section>
-
-      <section>
-        <h2 className="mb-2 font-semibold">2. Yang ditebak</h2>
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
-          {TARGETS.map(([t, label]) => (
-            <button key={t} className={opt(target === t)} onClick={() => setTarget(t)}>
-              {label}
+      <section className="space-y-3">
+        <h2 className="font-semibold">Pilih mode kuis</h2>
+        <div className="grid gap-3 sm:grid-cols-2">
+          {MODES.map(({ target, desc, Icon }) => (
+            <button
+              key={target}
+              type="button"
+              onClick={() => onStart(target)}
+              className="flex flex-col items-start gap-2 rounded-2xl border-2 border-slate-200 bg-white p-5 text-left shadow-sm transition hover:border-indigo-500 hover:bg-indigo-50/40 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-500 dark:hover:bg-indigo-950/30"
+            >
+              <div className="flex w-full items-center justify-between">
+                <Icon className="size-6 text-indigo-600 dark:text-indigo-400" />
+                <span className="flex items-center gap-1 text-xs font-semibold text-indigo-600 dark:text-indigo-400">
+                  <Play className="size-3.5" /> Mulai
+                </span>
+              </div>
+              <span className="text-lg font-bold">{TARGET_LABEL[target]}</span>
+              <span className="text-xs text-slate-500">{desc}</span>
             </button>
           ))}
-        </div>
-      </section>
-
-      <section>
-        <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-          <h2 className="font-semibold">3. Pilih paket</h2>
-          <div className="flex flex-wrap gap-1.5">
-            <button type="button" className={pill(level === "all")} onClick={() => setLevel("all")}>
-              Semua
-            </button>
-            {LEVELS.map((l) => (
-              <button key={l} type="button" className={pill(level === l)} onClick={() => setLevel(l)}>
-                {l}
-              </button>
-            ))}
-          </div>
-        </div>
-        <div className="grid gap-2 sm:grid-cols-2">
-          {visiblePacks.map((p, i) => (
-            <button key={i} className={opt(false)} onClick={() => onStart(p, mode, target, `Paket${lvlTag} ${i + 1}`)}>
-              <Play className="size-4 shrink-0 text-indigo-500" />
-              <span className="flex-1">
-                Paket{lvlTag} {i + 1}
-              </span>
-              <span lang="ja" className="text-lg">
-                {p
-                  .slice(0, 3)
-                  .map((k) => k.kanji)
-                  .join("")}
-                …
-              </span>
-              <span className="text-xs text-slate-500">{p.length}</span>
-            </button>
-          ))}
-          <button
-            className={`${opt(false)} sm:col-span-2`}
-            disabled={pool.length === 0}
-            onClick={() => onStart(pool, mode, target, `Acak${lvlTag || " Semua"}`)}
-          >
-            <Shuffle className="size-4 shrink-0 text-indigo-500" />
-            <span className="flex-1">
-              Acak{lvlTag || " Semua"} ({pool.length} Kanji)
-            </span>
-          </button>
         </div>
       </section>
     </div>

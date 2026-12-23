@@ -1,68 +1,40 @@
 // Jalankan: npx tsx src/lib/quiz.check.ts
 import assert from "node:assert/strict";
-import { DATA_VER, kanjiData, LEVELS } from "@/data/kanjiData";
+import { DATA_VER, kanjiData } from "@/data/kanjiData";
 import {
   answerOf,
+  answerQuestion,
   byId,
-  checkTyped,
+  calcScore,
   createSession,
-  eligibleFor,
+  formatRemaining,
   isSessionValid,
   makeOptions,
-  packs,
-  recordStat,
-  weakKanji,
+  TIME_LIMIT_MS,
+  timeoutSession,
+  toWrongDetails,
   type Target,
 } from "./quiz";
 
-// 1. Integritas data: 500 kanji unik pas (N5=100, N4=200, N4+=200)
-assert.equal(kanjiData.length, 500);
-assert.equal(packs.length, 10);
+// 1. Integritas data: 600 kanji unik, semua punya arti unik & hiragana valid
+assert.equal(kanjiData.length, 600);
 assert.equal(new Set(kanjiData.map((k) => k.id)).size, kanjiData.length, "id duplikat");
 assert.equal(new Set(kanjiData.map((k) => k.kanji)).size, kanjiData.length, "kanji duplikat");
 assert.equal(new Set(kanjiData.map((k) => k.arti.toLowerCase())).size, kanjiData.length, "arti identik/ambigu");
 assert(DATA_VER.length > 0);
-assert.equal(byId.get(220)!.kanji, "家");
-assert.equal(byId.get(267)!.kanji, "気持ち");
-assert.equal(byId.get(500)!.onyomi, "ム");
-assert.equal(byId.get(500)!.kunyomi, "ゆめ");
-
-const sora = byId.get(93)!; // 空 digabung dari id 93 (N5) + id 436 (N4+)
-assert.equal(sora.kanji, "空");
-assert(checkTyped(sora, "arti", "langit") && checkTyped(sora, "arti", "terbuka"));
-assert(checkTyped(sora, "kunyomi", "aku") && checkTyped(sora, "kunyomi", "そら"));
+assert.equal(byId.get(1)!.hiragana, "いち, ひとつ");
+assert.equal(byId.get(686)!.kanji, "門");
+assert.equal(byId.get(686)!.hiragana, "もん, かど");
 
 for (const k of kanjiData) {
-  assert(k.kanji.length >= 1 && /^[a-z, ]+$/.test(k.romaji) && k.arti, `baris rusak: ${k.id} ${k.kanji}`);
-  assert(!k.onyomi || /^[\u30a1-\u30f6, ]+$/.test(k.onyomi), `onyomi bukan katakana: ${k.id} ${k.kanji}`);
-  assert(!k.kunyomi || /^[\u3041-\u3096(), ]+$/.test(k.kunyomi), `kunyomi bukan hiragana: ${k.id} ${k.kanji}`);
-  if (k.kanji.length === 1) assert(k.contohKata?.kata && k.contohKata.bacaan && k.contohKata.arti, `tanpa contoh: ${k.kanji}`);
+  assert(k.kanji.length >= 1 && k.arti, `baris rusak: ${k.id} ${k.kanji}`);
+  assert(/^[\u3041-\u3096, ]+$/.test(k.hiragana), `hiragana tidak valid: ${k.id} ${k.kanji} -> ${k.hiragana}`);
 }
 
-// 2. checkTyped untuk semua 5 target
-const nichi = byId.get(15)!;
-assert(checkTyped(nichi, "bacaan", "Nichi"));
-assert(checkTyped(nichi, "bacaan", "にち"));
-assert(checkTyped(nichi, "onyomi", "ニチ") && checkTyped(nichi, "onyomi", "nichi"));
-assert(!checkTyped(nichi, "onyomi", "hi"));
-assert(checkTyped(nichi, "kunyomi", "ひ") && checkTyped(nichi, "kunyomi", "hi"));
-assert(!checkTyped(nichi, "kunyomi", "nichi"));
-assert(checkTyped(nichi, "arti", " Matahari "));
-assert(!checkTyped(nichi, "arti", "bulan"));
-assert(checkTyped(nichi, "kanji", "日"));
-assert(checkTyped(byId.get(1)!, "bacaan", "ひとつ"));
-assert(checkTyped(byId.get(13)!, "arti", "puluh ribu"));
-assert(checkTyped(byId.get(207)!, "arti", "panas"));
-assert(checkTyped(byId.get(259)!, "arti", "turun"));
-assert(!checkTyped(byId.get(259)!, "arti", "hujan")); // tidak salah pecah '/' dalam kurung
-assert.equal(byId.get(347)!.romaji, "shusseki");
-
-// 3. makeOptions & filter target tanpa duplikat pengecoh
-const targets: Target[] = ["arti", "bacaan", "onyomi", "kunyomi", "kanji"];
+// 2. makeOptions untuk kedua mode (arti & hiragana) tanpa pengecoh duplikat
+const targets: Target[] = ["arti", "hiragana"];
 for (const t of targets) {
-  const pool = eligibleFor(kanjiData, t);
-  assert(pool.length >= 250, `pool ${t} terlalu kecil`);
-  for (const sample of pool) {
+  for (const sample of kanjiData) {
     const opts = makeOptions(sample, t);
     assert.equal(opts.length, 4);
     assert.equal(new Set(opts).size, 4);
@@ -70,17 +42,71 @@ for (const t of targets) {
   }
 }
 
-// 4. Validasi sesi basi
-const s = createSession(kanjiData, "pg", "arti", "x");
-assert(isSessionValid(s));
-assert(!isSessionValid({ ...s, ver: "stale" }));
-assert(!isSessionValid({ ...s, questions: [{ id: nichi.id, options: ["a", "b", "c", "d"] }] }));
+// 3. 1 paket acak 600 soal + batas waktu 60 menit
+const t0 = 1_700_000_000_000;
+const s1 = createSession("arti", t0);
+const s2 = createSession("arti", t0);
+assert.equal(s1.questions.length, 600);
+assert.equal(s1.expiresAt - s1.startedAt, TIME_LIMIT_MS);
+assert.equal(TIME_LIMIT_MS, 3_600_000);
+assert(
+  s1.questions.some((q, i) => q.id !== s2.questions[i].id),
+  "urutan soal harus acak per sesi",
+);
+assert(isSessionValid(s1));
+assert(!isSessionValid({ ...s1, ver: "stale" }));
 
-// 5. Pelacakan kanji lemah
-let st = recordStat(undefined, nichi.id, false);
-assert.equal(weakKanji(st).length, 1);
-st = recordStat(st, nichi.id, true);
-assert.equal(weakKanji(st).length, 0);
+// 4. Jawab soal langsung lanjut ke soal berikutnya & catat salah + pilihan
+const q0 = s1.questions[0];
+const k0 = byId.get(q0.id)!;
+const right0 = answerOf(k0, "arti");
+const wrong0 = q0.options.find((o) => o !== right0)!;
 
-console.log("total kanji:", kanjiData.length, LEVELS.map((l) => `${l}=${kanjiData.filter((k) => k.level === l).length}`).join(" "));
+const afterRight = answerQuestion(s1, right0);
+assert.equal(afterRight.index, 1);
+assert.equal(afterRight.correct, 1);
+assert.equal(afterRight.wrong.length, 0);
+assert.equal(afterRight.finished, false);
+
+const q1 = afterRight.questions[1];
+const k1 = byId.get(q1.id)!;
+const right1 = answerOf(k1, "arti");
+const wrong1 = q1.options.find((o) => o !== right1)!;
+
+const afterWrong = answerQuestion(afterRight, wrong1);
+assert.equal(afterWrong.index, 2);
+assert.equal(afterWrong.correct, 1);
+assert.equal(afterWrong.wrong.length, 1);
+assert.deepEqual(afterWrong.wrong[0], { id: k1.id, chosen: wrong1 });
+
+// 5. Waktu habis otomatis submit & menandai sisa soal sebagai tidak dijawab
+const timed = timeoutSession(afterWrong);
+assert.equal(timed.finished, true);
+assert.equal(timed.timedOut, true);
+assert.equal(timed.endReason, "time");
+assert.equal(timeoutSession(afterWrong, "away").endReason, "away");
+assert.equal(timed.index, 600);
+assert.equal(timed.wrong.length, 599); // 1 dijawab salah + 598 belum dijawab
+const details = toWrongDetails(timed);
+assert.equal(details.length, 599);
+assert.deepEqual(details[0], { kanji: k1.kanji, chosen: wrong1, correct: right1 });
+assert.equal(details[1].chosen, null);
+
+// 6. Jawab sampai soal terakhir selesai tanpa timedOut
+let small = { ...s1, questions: [q0] };
+small = answerQuestion(small, wrong0);
+assert.equal(small.finished, true);
+assert.equal(small.timedOut, false);
+assert.equal(small.correct, 0);
+assert.equal(small.wrong.length, 1);
+
+// 7. Helper nilai & format timer
+assert.equal(calcScore(300, 600), 50);
+assert.equal(calcScore(600, 600), 100);
+assert.equal(formatRemaining(TIME_LIMIT_MS), "60:00");
+assert.equal(formatRemaining(61_000), "01:01");
+assert.equal(formatRemaining(0), "00:00");
+assert.equal(formatRemaining(-500), "00:00");
+
+console.log("total kanji:", kanjiData.length);
 console.log("ok");

@@ -1,10 +1,19 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, Lock, LogOut, RefreshCw } from "lucide-react";
+import { ArrowLeft, ChevronDown, ChevronUp, Lock, LogOut, RefreshCw } from "lucide-react";
 import ThemeToggle from "@/components/ThemeToggle";
 
-type Row = { id: number; name: string; label: string; score: number; total: number; created_at: string };
+type WrongItem = { kanji: string; chosen: string | null; correct: string };
+type Row = {
+  id: number;
+  name: string;
+  label: string;
+  score: number;
+  total: number;
+  wrong_items?: WrongItem[];
+  created_at: string;
+};
 
 const toBase64 = (s: string) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 const fmtTime = (iso: string) =>
@@ -15,6 +24,7 @@ export default function HasilPage() {
   const [pass, setPass] = useState("");
   const [auth, setAuth] = useState("");
   const [rows, setRows] = useState<Row[] | null>(null);
+  const [openId, setOpenId] = useState<number | null>(null);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
@@ -51,7 +61,7 @@ export default function HasilPage() {
           >
             <ArrowLeft className="size-4" /> Kuis
           </Link>
-          <h1 className="text-xl font-bold">Hasil Kuis</h1>
+          <h1 className="text-xl font-bold">Hasil Kuis (Admin)</h1>
         </div>
         <ThemeToggle />
       </header>
@@ -119,6 +129,7 @@ export default function HasilPage() {
                   setAuth("");
                   setPass("");
                   setRows(null);
+                  setOpenId(null);
                 }}
                 className="flex items-center gap-1 rounded-lg px-3 py-1.5 font-medium text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-950"
               >
@@ -138,30 +149,83 @@ export default function HasilPage() {
               Belum ada data hasil kuis.
             </p>
           ) : (
-            <div className="overflow-x-auto rounded-2xl bg-white shadow-sm dark:bg-slate-900">
-              <table className="w-full text-left text-sm">
-                <thead className="border-b border-slate-200 text-xs text-slate-500 dark:border-slate-800">
-                  <tr>
-                    <th className="px-4 py-3">Nama</th>
-                    <th className="px-4 py-3">Sesi</th>
-                    <th className="px-4 py-3">Skor</th>
-                    <th className="px-4 py-3">Waktu</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-                  {rows.map((r) => (
-                    <tr key={r.id}>
-                      <td className="px-4 py-2.5 font-semibold">{r.name}</td>
-                      <td className="px-4 py-2.5 text-slate-600 dark:text-slate-300">{r.label}</td>
-                      <td className="px-4 py-2.5 whitespace-nowrap">
-                        {r.score}/{r.total} ({Math.round((r.score / r.total) * 100)}%)
-                      </td>
-                      <td className="px-4 py-2.5 whitespace-nowrap text-xs text-slate-500">{fmtTime(r.created_at)}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <ul className="space-y-3">
+              {rows.map((r) => {
+                const nilai = r.total > 0 ? Math.round((r.score / r.total) * 100) : 0;
+                const wrongs = Array.isArray(r.wrong_items) ? r.wrong_items : [];
+                const wrongCount = r.total - r.score;
+                const expanded = openId === r.id;
+
+                return (
+                  <li key={r.id} className="overflow-hidden rounded-2xl bg-white shadow-sm dark:bg-slate-900">
+                    <div className="flex flex-wrap items-center justify-between gap-3 p-4">
+                      <div className="min-w-0">
+                        <p className="font-bold">{r.name}</p>
+                        <p className="text-xs text-slate-500">
+                          {r.label} · {fmtTime(r.created_at)}
+                        </p>
+                      </div>
+                      <div className="flex items-center gap-3">
+                        <div className="text-right">
+                          <p className="text-lg font-extrabold text-indigo-600 dark:text-indigo-400">Nilai {nilai}</p>
+                          <p className="text-xs text-slate-500">
+                            Benar {r.score}/{r.total} · Salah {wrongCount}
+                          </p>
+                        </div>
+                        {wrongCount === 0 ? (
+                          <span className="rounded-lg bg-green-100 px-2.5 py-1.5 text-xs font-semibold text-green-700 dark:bg-green-950 dark:text-green-300">
+                            Sempurna
+                          </span>
+                        ) : (
+                          <button
+                            type="button"
+                            onClick={() => setOpenId(expanded ? null : r.id)}
+                            aria-expanded={expanded}
+                            className="flex items-center gap-1 rounded-lg bg-slate-100 px-2.5 py-1.5 text-xs font-medium hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700"
+                          >
+                            Detail salah ({wrongCount})
+                            {expanded ? <ChevronUp className="size-3.5" /> : <ChevronDown className="size-3.5" />}
+                          </button>
+                        )}
+                      </div>
+                    </div>
+
+                    {expanded && (
+                      <div className="border-t border-slate-100 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+                        {wrongs.length === 0 ? (
+                          <p className="text-sm text-slate-500">
+                            {wrongCount === 0
+                              ? "Tidak ada kesalahan."
+                              : "Detail salah belum tersimpan untuk sesi lama ini."}
+                          </p>
+                        ) : (
+                          <ul className="max-h-80 space-y-2 overflow-y-auto pr-1">
+                            {wrongs.map((w, i) => (
+                              <li
+                                key={`${r.id}-${w.kanji}-${i}`}
+                                className="flex items-start gap-3 rounded-xl bg-white p-2.5 text-sm shadow-2xs dark:bg-slate-900"
+                              >
+                                <span lang="ja" className="shrink-0 text-2xl leading-none font-bold">
+                                  {w.kanji}
+                                </span>
+                                <div className="min-w-0 flex-1">
+                                  <p className="text-red-600 dark:text-red-400">
+                                    Dijawab: <span className="font-medium">{w.chosen ?? "(tidak dijawab)"}</span>
+                                  </p>
+                                  <p className="text-green-700 dark:text-green-400">
+                                    Benar: <span className="font-semibold">{w.correct}</span>
+                                  </p>
+                                </div>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </div>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
           )}
         </div>
       )}

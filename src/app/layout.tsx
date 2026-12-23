@@ -5,8 +5,8 @@ import "./globals.css";
 const noto = Noto_Sans_JP({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-noto" });
 
 export const metadata: Metadata = {
-  title: "Kuis Kanji N5–N4",
-  description: "Belajar kanji JLPT N5 dan N4 satu per satu",
+  title: "Kuis Kanji",
+  description: "Belajar kanji satu per satu",
 };
 
 // Pasang tema sebelum paint agar tidak berkedip.

@@ -1,44 +1,35 @@
-import { DATA_VER, kanjiData, PACK_SIZE, type Kanji } from "@/data/kanjiData";
+import { DATA_VER, kanjiData, type Kanji } from "@/data/kanjiData";
 
-export type Mode = "pg" | "ketik";
-export type Target = "arti" | "bacaan" | "onyomi" | "kunyomi" | "kanji";
+export type Target = "arti" | "hiragana";
 export type Question = { id: number; options: string[] };
+export type WrongRecord = { id: number; chosen: string | null };
+export type WrongDetail = { kanji: string; chosen: string | null; correct: string };
+
 export type Session = {
-  ver?: string;
-  mode: Mode;
+  ver: string;
   target: Target;
   label: string;
+  startedAt: number;
+  expiresAt: number;
   questions: Question[];
   index: number;
   correct: number;
-  streak: number;
-  bestStreak: number;
-  wrong: number[];
-  answer: { correct: boolean; choice?: string } | null;
-};
-export type KanjiStat = { ok: number; ng: number; miss: number };
-export type History = {
-  answered: number;
-  correct: number;
-  bestStreak: number;
-  sessions: number;
-  stats?: Record<number, KanjiStat>;
+  wrong: WrongRecord[];
+  finished: boolean;
+  timedOut: boolean;
+  endReason?: "time" | "away";
+  submitted?: boolean;
 };
 
-export const EMPTY_HISTORY: History = { answered: 0, correct: 0, bestStreak: 0, sessions: 0, stats: {} };
+export const TIME_LIMIT_MS = 60 * 60 * 1000;
+export const AWAY_LIMIT_MS = 15 * 1000;
+
+export const TARGET_LABEL: Record<Target, string> = {
+  arti: "Tebak Arti",
+  hiragana: "Tebak Hiragana",
+};
 
 export const byId = new Map(kanjiData.map((k) => [k.id, k]));
-
-export const packsOf = (list: Kanji[]): Kanji[][] =>
-  Array.from({ length: Math.ceil(list.length / PACK_SIZE) }, (_, i) => list.slice(i * PACK_SIZE, (i + 1) * PACK_SIZE));
-
-export const packs: Kanji[][] = packsOf(kanjiData);
-
-export function eligibleFor(list: Kanji[], t: Target): Kanji[] {
-  if (t === "onyomi") return list.filter((k) => k.onyomi);
-  if (t === "kunyomi") return list.filter((k) => k.kunyomi);
-  return list;
-}
 
 export function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -49,22 +40,8 @@ export function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-export function answerOf(k: Kanji, t: Target): string {
-  switch (t) {
-    case "arti":
-      return k.arti;
-    case "bacaan":
-      return k.romaji;
-    case "onyomi":
-      return k.onyomi;
-    case "kunyomi":
-      return k.kunyomi;
-    case "kanji":
-      return k.kanji;
-  }
-}
+export const answerOf = (k: Kanji, t: Target): string => (t === "arti" ? k.arti : k.hiragana);
 
-// Katakana → hiragana, buang spasi/titik/strip/kurung agar "ニチ", "にち", "ひと(つ)", "Puluh Ribu" cocok.
 const norm = (s: string) =>
   s
     .toLowerCase()
@@ -74,20 +51,14 @@ const norm = (s: string) =>
 const splitOutsideParens = (s: string) => s.split(/[,;/、](?![^()]*\))/);
 const tokens = (s: string) => splitOutsideParens(s).map(norm).filter(Boolean);
 const meaningTokens = (s: string) => [...new Set([...tokens(s), ...tokens(s.replace(/\([^)]*\)/g, ""))])];
-
-const overlapTokens = (k: Kanji, t: Target) => {
-  if (t === "arti" || t === "kanji") return meaningTokens(k.arti);
-  if (t === "onyomi") return tokens(k.onyomi);
-  if (t === "kunyomi") return tokens(k.kunyomi);
-  return tokens(k.romaji);
-};
+const overlapTokens = (k: Kanji, t: Target) => (t === "arti" ? meaningTokens(k.arti) : tokens(k.hiragana));
 
 export function makeOptions(k: Kanji, t: Target): string[] {
   const right = answerOf(k, t);
   const rt = new Set(overlapTokens(k, t));
   const others = [
     ...new Set(
-      eligibleFor(kanjiData, t)
+      kanjiData
         .filter((x) => answerOf(x, t) !== right && !overlapTokens(x, t).some((tok) => rt.has(tok)))
         .map((x) => answerOf(x, t)),
     ),
@@ -95,75 +66,82 @@ export function makeOptions(k: Kanji, t: Target): string[] {
   return shuffle([right, ...shuffle(others).slice(0, 3)]);
 }
 
-export function createSession(list: Kanji[], mode: Mode, target: Target, label: string): Session {
-  const pool = eligibleFor(list, target);
+export function createSession(target: Target, now = Date.now()): Session {
   return {
     ver: DATA_VER,
-    mode,
     target,
-    label,
-    questions: shuffle(pool).map((k) => ({ id: k.id, options: mode === "pg" ? makeOptions(k, target) : [] })),
+    label: TARGET_LABEL[target],
+    startedAt: now,
+    expiresAt: now + TIME_LIMIT_MS,
+    questions: shuffle(kanjiData).map((k) => ({ id: k.id, options: makeOptions(k, target) })),
     index: 0,
     correct: 0,
-    streak: 0,
-    bestStreak: 0,
     wrong: [],
-    answer: null,
+    finished: false,
+    timedOut: false,
+    submitted: false,
   };
+}
+
+export function answerQuestion(s: Session, choice: string): Session {
+  if (s.finished || s.index >= s.questions.length) return s;
+  const q = s.questions[s.index];
+  const k = byId.get(q.id);
+  if (!k) return s;
+  const ok = choice === answerOf(k, s.target);
+  const index = s.index + 1;
+  return {
+    ...s,
+    index,
+    correct: s.correct + (ok ? 1 : 0),
+    wrong: ok ? s.wrong : [...s.wrong, { id: k.id, chosen: choice }],
+    finished: index >= s.questions.length,
+  };
+}
+
+export function timeoutSession(s: Session, reason: "time" | "away" = "time"): Session {
+  if (s.finished) return s;
+  const unanswered: WrongRecord[] = s.questions.slice(s.index).map((q) => ({ id: q.id, chosen: null }));
+  return {
+    ...s,
+    index: s.questions.length,
+    wrong: [...s.wrong, ...unanswered],
+    finished: true,
+    timedOut: true,
+    endReason: reason,
+  };
+}
+
+export function toWrongDetails(s: Session): WrongDetail[] {
+  const out: WrongDetail[] = [];
+  for (const w of s.wrong) {
+    const k = byId.get(w.id);
+    if (k) out.push({ kanji: k.kanji, chosen: w.chosen, correct: answerOf(k, s.target) });
+  }
+  return out;
+}
+
+export const calcScore = (correct: number, total: number): number => (total > 0 ? Math.round((correct / total) * 100) : 0);
+
+export function formatRemaining(ms: number): string {
+  const sec = Math.max(0, Math.ceil(ms / 1000));
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
 export function isSessionValid(s: Session): boolean {
-  if (s.ver !== DATA_VER || !s.questions.length) return false;
+  if (
+    s.ver !== DATA_VER ||
+    (s.target !== "arti" && s.target !== "hiragana") ||
+    typeof s.expiresAt !== "number" ||
+    !Array.isArray(s.questions) ||
+    !s.questions.length ||
+    !Array.isArray(s.wrong)
+  )
+    return false;
   return s.questions.every((q) => {
     const k = byId.get(q.id);
-    if (!k) return false;
-    const right = answerOf(k, s.target);
-    return !!right && (s.mode !== "pg" || q.options.includes(right));
+    return !!k && Array.isArray(q.options) && q.options.includes(answerOf(k, s.target));
   });
-}
-
-export function checkTyped(k: Kanji, t: Target, input: string): boolean {
-  const pool =
-    t === "arti"
-      ? meaningTokens(k.arti)
-      : t === "onyomi"
-        ? [...tokens(k.onyomi), ...tokens(k.onyomiRomaji)]
-        : t === "kunyomi"
-          ? [...tokens(k.kunyomi), ...tokens(k.kunyomiRomaji)]
-          : t === "kanji"
-            ? [norm(k.kanji)]
-            : [...tokens(k.romaji), ...tokens(k.onyomi), ...tokens(k.kunyomi)];
-  return pool.includes(norm(input));
-}
-
-export function recordStat(
-  stats: Record<number, KanjiStat> | undefined,
-  id: number,
-  correct: boolean,
-): Record<number, KanjiStat> {
-  const prev = stats?.[id] ?? { ok: 0, ng: 0, miss: 0 };
-  return {
-    ...stats,
-    [id]: {
-      ok: prev.ok + (correct ? 1 : 0),
-      ng: prev.ng + (correct ? 0 : 1),
-      miss: correct ? Math.max(0, prev.miss - 1) : prev.miss + 1,
-    },
-  };
-}
-
-export const weakKanji = (stats?: Record<number, KanjiStat>): Kanji[] =>
-  kanjiData.filter((k) => (stats?.[k.id]?.miss ?? 0) > 0);
-
-export const primaryReading = (k: Kanji) =>
-  k.kanji.length > 1
-    ? k.kanji
-    : (k.kunyomi.split(",")[0] || k.onyomi.split(",")[0] || k.kanji).replace(/[()]/g, "").trim();
-
-export function speakJa(text: string) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "ja-JP";
-  window.speechSynthesis.speak(u);
 }

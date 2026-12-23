@@ -8,8 +8,7 @@
     "kunyomi": [
       "ひと(つ)"
     ],
-    "meaning": "Satu",
-    "level": "N5"
+    "meaning": "Satu"
   },
   {
     "id": 2,
@@ -20,8 +19,7 @@
     "kunyomi": [
       "ふた(つ)"
     ],
-    "meaning": "Dua",
-    "level": "N5"
+    "meaning": "Dua"
   },
   {
     "id": 3,
@@ -32,8 +30,7 @@
     "kunyomi": [
       "みっ(つ)"
     ],
-    "meaning": "Tiga",
-    "level": "N5"
+    "meaning": "Tiga"
   },
   {
     "id": 4,
@@ -45,8 +42,7 @@
       "よん",
       "よっ(つ)"
     ],
-    "meaning": "Empat",
-    "level": "N5"
+    "meaning": "Empat"
   },
   {
     "id": 5,
@@ -57,8 +53,7 @@
     "kunyomi": [
       "いつ(つ)"
     ],
-    "meaning": "Lima",
-    "level": "N5"
+    "meaning": "Lima"
   },
   {
     "id": 6,
@@ -69,8 +64,7 @@
     "kunyomi": [
       "むっ(つ)"
     ],
-    "meaning": "Enam",
-    "level": "N5"
+    "meaning": "Enam"
   },
   {
     "id": 7,
@@ -81,8 +75,7 @@
     "kunyomi": [
       "なな(つ)"
     ],
-    "meaning": "Tujuh",
-    "level": "N5"
+    "meaning": "Tujuh"
   },
   {
     "id": 8,
@@ -93,8 +86,7 @@
     "kunyomi": [
       "やっ(つ)"
     ],
-    "meaning": "Delapan",
-    "level": "N5"
+    "meaning": "Delapan"
   },
   {
     "id": 9,
@@ -105,8 +97,7 @@
     "kunyomi": [
       "ここの(つ)"
     ],
-    "meaning": "Sembilan",
-    "level": "N5"
+    "meaning": "Sembilan"
   },
   {
     "id": 10,
@@ -117,8 +108,7 @@
     "kunyomi": [
       "とお"
     ],
-    "meaning": "Sepuluh",
-    "level": "N5"
+    "meaning": "Sepuluh"
   },
   {
     "id": 11,
@@ -127,8 +117,7 @@
       "ヒャク"
     ],
     "kunyomi": [],
-    "meaning": "Ratus",
-    "level": "N5"
+    "meaning": "Ratus"
   },
   {
     "id": 12,
@@ -137,8 +126,7 @@
       "セン"
     ],
     "kunyomi": [],
-    "meaning": "Ribu",
-    "level": "N5"
+    "meaning": "Ribu"
   },
   {
     "id": 13,
@@ -147,8 +135,7 @@
       "マン"
     ],
     "kunyomi": [],
-    "meaning": "Puluh ribu",
-    "level": "N5"
+    "meaning": "Puluh ribu"
   },
   {
     "id": 14,
@@ -159,8 +146,7 @@
     "kunyomi": [
       "まる(い)"
     ],
-    "meaning": "Yen / Bulat",
-    "level": "N5"
+    "meaning": "Yen / Bulat"
   },
   {
     "id": 15,
@@ -172,8 +158,7 @@
       "ひ",
       "か"
     ],
-    "meaning": "Hari / Matahari",
-    "level": "N5"
+    "meaning": "Hari / Matahari"
   },
   {
     "id": 16,
@@ -185,8 +170,7 @@
     "kunyomi": [
       "つき"
     ],
-    "meaning": "Bulan",
-    "level": "N5"
+    "meaning": "Bulan"
   },
   {
     "id": 17,
@@ -197,8 +181,7 @@
     "kunyomi": [
       "ひ"
     ],
-    "meaning": "Api",
-    "level": "N5"
+    "meaning": "Api"
   },
   {
     "id": 18,
@@ -209,8 +192,7 @@
     "kunyomi": [
       "みず"
     ],
-    "meaning": "Air",
-    "level": "N5"
+    "meaning": "Air"
   },
   {
     "id": 19,
@@ -221,8 +203,7 @@
     "kunyomi": [
       "き"
     ],
-    "meaning": "Pohon / Kayu",
-    "level": "N5"
+    "meaning": "Pohon / Kayu"
   },
   {
     "id": 20,
@@ -233,8 +214,7 @@
     "kunyomi": [
       "かね"
     ],
-    "meaning": "Emas / Uang",
-    "level": "N5"
+    "meaning": "Emas / Uang"
   },
   {
     "id": 21,
@@ -245,8 +225,7 @@
     "kunyomi": [
       "つち"
     ],
-    "meaning": "Tanah",
-    "level": "N5"
+    "meaning": "Tanah"
   },
   {
     "id": 22,
@@ -255,8 +234,7 @@
       "ヨウ"
     ],
     "kunyomi": [],
-    "meaning": "Hari dalam pekan",
-    "level": "N5"
+    "meaning": "Hari dalam pekan"
   },
   {
     "id": 23,
@@ -267,8 +245,7 @@
     "kunyomi": [
       "とし"
     ],
-    "meaning": "Tahun",
-    "level": "N5"
+    "meaning": "Tahun"
   },
   {
     "id": 24,
@@ -279,8 +256,7 @@
     "kunyomi": [
       "とき"
     ],
-    "meaning": "Waktu / Jam",
-    "level": "N5"
+    "meaning": "Waktu / Jam"
   },
   {
     "id": 25,
@@ -292,8 +268,7 @@
     "kunyomi": [
       "わ(かる)"
     ],
-    "meaning": "Menit / Mengerti",
-    "level": "N5"
+    "meaning": "Menit / Mengerti"
   },
   {
     "id": 26,
@@ -304,8 +279,7 @@
     "kunyomi": [
       "なか(ば)"
     ],
-    "meaning": "Setengah",
-    "level": "N5"
+    "meaning": "Setengah"
   },
   {
     "id": 27,
@@ -316,43 +290,25 @@
     "kunyomi": [
       "いま"
     ],
-    "meaning": "Sekarang",
-    "level": "N5"
-  },
-  {
-    "id": 28,
-    "kanji": "午",
-    "onyomi": [
-      "ゴ"
-    ],
-    "kunyomi": [],
-    "meaning": "Tengah hari",
-    "level": "N5"
+    "meaning": "Sekarang"
   },
   {
     "id": 29,
-    "kanji": "前",
+    "kanji": "午前",
     "onyomi": [
-      "ゼン"
+      "ゴゼン"
     ],
-    "kunyomi": [
-      "まえ"
-    ],
-    "meaning": "Depan / Sebelum",
-    "level": "N5"
+    "kunyomi": [],
+    "meaning": "Pagi (a.m.)"
   },
   {
     "id": 30,
-    "kanji": "後",
+    "kanji": "午後",
     "onyomi": [
-      "ゴ"
+      "ゴゴ"
     ],
-    "kunyomi": [
-      "うし(ろ)",
-      "あと"
-    ],
-    "meaning": "Belakang / Sesudah",
-    "level": "N5"
+    "kunyomi": [],
+    "meaning": "Siang / Sore (p.m.)"
   },
   {
     "id": 31,
@@ -361,8 +317,7 @@
       "マイ"
     ],
     "kunyomi": [],
-    "meaning": "Setiap",
-    "level": "N5"
+    "meaning": "Setiap"
   },
   {
     "id": 32,
@@ -371,8 +326,7 @@
       "シュウ"
     ],
     "kunyomi": [],
-    "meaning": "Minggu (Pekan)",
-    "level": "N5"
+    "meaning": "Minggu (Pekan)"
   },
   {
     "id": 33,
@@ -384,8 +338,7 @@
       "うえ",
       "あ(げる)"
     ],
-    "meaning": "Atas / Naik",
-    "level": "N5"
+    "meaning": "Atas / Naik"
   },
   {
     "id": 34,
@@ -397,8 +350,7 @@
       "した",
       "さ(げる)"
     ],
-    "meaning": "Bawah / Turun",
-    "level": "N5"
+    "meaning": "Bawah / Turun"
   },
   {
     "id": 35,
@@ -409,8 +361,7 @@
     "kunyomi": [
       "ひだり"
     ],
-    "meaning": "Kiri",
-    "level": "N5"
+    "meaning": "Kiri"
   },
   {
     "id": 36,
@@ -421,8 +372,7 @@
     "kunyomi": [
       "みぎ"
     ],
-    "meaning": "Kanan",
-    "level": "N5"
+    "meaning": "Kanan"
   },
   {
     "id": 37,
@@ -433,8 +383,7 @@
     "kunyomi": [
       "なか"
     ],
-    "meaning": "Dalam / Tengah",
-    "level": "N5"
+    "meaning": "Dalam / Tengah"
   },
   {
     "id": 38,
@@ -445,8 +394,7 @@
     "kunyomi": [
       "そと"
     ],
-    "meaning": "Luar",
-    "level": "N5"
+    "meaning": "Luar"
   },
   {
     "id": 39,
@@ -457,8 +405,7 @@
     "kunyomi": [
       "きた"
     ],
-    "meaning": "Utara",
-    "level": "N5"
+    "meaning": "Utara"
   },
   {
     "id": 40,
@@ -469,8 +416,7 @@
     "kunyomi": [
       "みなみ"
     ],
-    "meaning": "Selatan",
-    "level": "N5"
+    "meaning": "Selatan"
   },
   {
     "id": 41,
@@ -481,8 +427,7 @@
     "kunyomi": [
       "ひがし"
     ],
-    "meaning": "Timur",
-    "level": "N5"
+    "meaning": "Timur"
   },
   {
     "id": 42,
@@ -493,8 +438,7 @@
     "kunyomi": [
       "にし"
     ],
-    "meaning": "Barat",
-    "level": "N5"
+    "meaning": "Barat"
   },
   {
     "id": 43,
@@ -505,8 +449,7 @@
     "kunyomi": [
       "おお(きい)"
     ],
-    "meaning": "Besar",
-    "level": "N5"
+    "meaning": "Besar"
   },
   {
     "id": 44,
@@ -517,8 +460,7 @@
     "kunyomi": [
       "ちい(さい)"
     ],
-    "meaning": "Kecil",
-    "level": "N5"
+    "meaning": "Kecil"
   },
   {
     "id": 45,
@@ -529,8 +471,7 @@
     "kunyomi": [
       "なが(い)"
     ],
-    "meaning": "Panjang / Ketua",
-    "level": "N5"
+    "meaning": "Panjang / Ketua"
   },
   {
     "id": 46,
@@ -541,8 +482,7 @@
     "kunyomi": [
       "たか(い)"
     ],
-    "meaning": "Tinggi / Mahal",
-    "level": "N5"
+    "meaning": "Tinggi / Mahal"
   },
   {
     "id": 47,
@@ -553,8 +493,7 @@
     "kunyomi": [
       "やす(い)"
     ],
-    "meaning": "Murah / Aman",
-    "level": "N5"
+    "meaning": "Murah / Aman"
   },
   {
     "id": 48,
@@ -565,8 +504,7 @@
     "kunyomi": [
       "あたら(しい)"
     ],
-    "meaning": "Baru",
-    "level": "N5"
+    "meaning": "Baru"
   },
   {
     "id": 49,
@@ -577,8 +515,7 @@
     "kunyomi": [
       "ふる(い)"
     ],
-    "meaning": "Tua / Lama",
-    "level": "N5"
+    "meaning": "Tua / Lama"
   },
   {
     "id": 50,
@@ -590,8 +527,7 @@
     "kunyomi": [
       "ひと"
     ],
-    "meaning": "Orang",
-    "level": "N5"
+    "meaning": "Orang"
   },
   {
     "id": 51,
@@ -602,8 +538,7 @@
     "kunyomi": [
       "とも"
     ],
-    "meaning": "Teman",
-    "level": "N5"
+    "meaning": "Teman"
   },
   {
     "id": 52,
@@ -614,8 +549,7 @@
     "kunyomi": [
       "ちち"
     ],
-    "meaning": "Ayah",
-    "level": "N5"
+    "meaning": "Ayah"
   },
   {
     "id": 53,
@@ -626,8 +560,7 @@
     "kunyomi": [
       "はは"
     ],
-    "meaning": "Ibu",
-    "level": "N5"
+    "meaning": "Ibu"
   },
   {
     "id": 54,
@@ -638,8 +571,7 @@
     "kunyomi": [
       "おとこ"
     ],
-    "meaning": "Laki-laki",
-    "level": "N5"
+    "meaning": "Laki-laki"
   },
   {
     "id": 55,
@@ -650,8 +582,7 @@
     "kunyomi": [
       "おんな"
     ],
-    "meaning": "Perempuan",
-    "level": "N5"
+    "meaning": "Perempuan"
   },
   {
     "id": 56,
@@ -662,30 +593,16 @@
     "kunyomi": [
       "こ"
     ],
-    "meaning": "Anak",
-    "level": "N5"
+    "meaning": "Anak"
   },
   {
     "id": 57,
-    "kanji": "学",
+    "kanji": "学校",
     "onyomi": [
-      "ガク"
-    ],
-    "kunyomi": [
-      "まな(ぶ)"
-    ],
-    "meaning": "Belajar",
-    "level": "N5"
-  },
-  {
-    "id": 58,
-    "kanji": "校",
-    "onyomi": [
-      "コウ"
+      "ガッコウ"
     ],
     "kunyomi": [],
-    "meaning": "Sekolah",
-    "level": "N5"
+    "meaning": "Sekolah"
   },
   {
     "id": 59,
@@ -696,8 +613,7 @@
     "kunyomi": [
       "さき"
     ],
-    "meaning": "Dulu / Depan",
-    "level": "N5"
+    "meaning": "Dulu / Depan"
   },
   {
     "id": 60,
@@ -709,8 +625,7 @@
       "い(きる)",
       "う(まれる)"
     ],
-    "meaning": "Hidup / Lahir",
-    "level": "N5"
+    "meaning": "Hidup / Lahir"
   },
   {
     "id": 61,
@@ -722,8 +637,7 @@
       "なに",
       "なん"
     ],
-    "meaning": "Apa",
-    "level": "N5"
+    "meaning": "Apa"
   },
   {
     "id": 62,
@@ -734,8 +648,7 @@
     "kunyomi": [
       "な"
     ],
-    "meaning": "Nama",
-    "level": "N5"
+    "meaning": "Nama"
   },
   {
     "id": 63,
@@ -746,8 +659,7 @@
     "kunyomi": [
       "かた(る)"
     ],
-    "meaning": "Bahasa / Kata",
-    "level": "N5"
+    "meaning": "Bahasa / Kata"
   },
   {
     "id": 64,
@@ -759,8 +671,7 @@
       "はな(す)",
       "はなし"
     ],
-    "meaning": "Bicara / Cerita",
-    "level": "N5"
+    "meaning": "Bicara / Cerita"
   },
   {
     "id": 65,
@@ -771,8 +682,7 @@
     "kunyomi": [
       "き(く)"
     ],
-    "meaning": "Mendengar / Bertanya",
-    "level": "N5"
+    "meaning": "Mendengar / Bertanya"
   },
   {
     "id": 66,
@@ -783,8 +693,7 @@
     "kunyomi": [
       "み(る)"
     ],
-    "meaning": "Melihat",
-    "level": "N5"
+    "meaning": "Melihat"
   },
   {
     "id": 67,
@@ -795,8 +704,7 @@
     "kunyomi": [
       "よ(む)"
     ],
-    "meaning": "Membaca",
-    "level": "N5"
+    "meaning": "Membaca"
   },
   {
     "id": 68,
@@ -807,8 +715,7 @@
     "kunyomi": [
       "か(く)"
     ],
-    "meaning": "Menulis",
-    "level": "N5"
+    "meaning": "Menulis"
   },
   {
     "id": 69,
@@ -819,8 +726,7 @@
     "kunyomi": [
       "い(う)"
     ],
-    "meaning": "Berkata",
-    "level": "N5"
+    "meaning": "Berkata"
   },
   {
     "id": 70,
@@ -831,8 +737,7 @@
     "kunyomi": [
       "た(べる)"
     ],
-    "meaning": "Makan",
-    "level": "N5"
+    "meaning": "Makan"
   },
   {
     "id": 71,
@@ -843,8 +748,7 @@
     "kunyomi": [
       "の(む)"
     ],
-    "meaning": "Minum",
-    "level": "N5"
+    "meaning": "Minum"
   },
   {
     "id": 72,
@@ -855,8 +759,7 @@
     "kunyomi": [
       "か(う)"
     ],
-    "meaning": "Membeli",
-    "level": "N5"
+    "meaning": "Membeli"
   },
   {
     "id": 73,
@@ -868,8 +771,7 @@
       "い(く)",
       "おこな(う)"
     ],
-    "meaning": "Pergi",
-    "level": "N5"
+    "meaning": "Pergi"
   },
   {
     "id": 74,
@@ -880,8 +782,7 @@
     "kunyomi": [
       "く(る)"
     ],
-    "meaning": "Datang",
-    "level": "N5"
+    "meaning": "Datang"
   },
   {
     "id": 75,
@@ -892,8 +793,7 @@
     "kunyomi": [
       "かえ(る)"
     ],
-    "meaning": "Pulang",
-    "level": "N5"
+    "meaning": "Pulang"
   },
   {
     "id": 76,
@@ -905,8 +805,7 @@
       "で(る)",
       "だ(す)"
     ],
-    "meaning": "Keluar",
-    "level": "N5"
+    "meaning": "Keluar"
   },
   {
     "id": 77,
@@ -918,8 +817,7 @@
       "はい(る)",
       "い(れる)"
     ],
-    "meaning": "Masuk",
-    "level": "N5"
+    "meaning": "Masuk"
   },
   {
     "id": 78,
@@ -930,8 +828,7 @@
     "kunyomi": [
       "た(つ)"
     ],
-    "meaning": "Berdiri",
-    "level": "N5"
+    "meaning": "Berdiri"
   },
   {
     "id": 79,
@@ -942,32 +839,16 @@
     "kunyomi": [
       "やす(む)"
     ],
-    "meaning": "Istirahat / Libur",
-    "level": "N5"
+    "meaning": "Istirahat / Libur"
   },
   {
     "id": 80,
-    "kanji": "会",
+    "kanji": "会社",
     "onyomi": [
-      "カイ"
+      "カイシャ"
     ],
-    "kunyomi": [
-      "あ(う)"
-    ],
-    "meaning": "Bertemu",
-    "level": "N5"
-  },
-  {
-    "id": 81,
-    "kanji": "社",
-    "onyomi": [
-      "シャ"
-    ],
-    "kunyomi": [
-      "やしろ"
-    ],
-    "meaning": "Perusahaan / Kuil",
-    "level": "N5"
+    "kunyomi": [],
+    "meaning": "Perusahaan"
   },
   {
     "id": 82,
@@ -978,8 +859,7 @@
     "kunyomi": [
       "みせ"
     ],
-    "meaning": "Toko",
-    "level": "N5"
+    "meaning": "Toko"
   },
   {
     "id": 83,
@@ -988,8 +868,7 @@
       "エキ"
     ],
     "kunyomi": [],
-    "meaning": "Stasiun",
-    "level": "N5"
+    "meaning": "Stasiun"
   },
   {
     "id": 84,
@@ -1000,8 +879,7 @@
     "kunyomi": [
       "みち"
     ],
-    "meaning": "Jalan / Cara / Jalur",
-    "level": "N5"
+    "meaning": "Jalan / Cara / Jalur"
   },
   {
     "id": 85,
@@ -1012,18 +890,16 @@
     "kunyomi": [
       "くるま"
     ],
-    "meaning": "Mobil / Kendaraan",
-    "level": "N5"
+    "meaning": "Mobil / Kendaraan"
   },
   {
     "id": 86,
-    "kanji": "電",
+    "kanji": "電気",
     "onyomi": [
-      "デン"
+      "デンキ"
     ],
     "kunyomi": [],
-    "meaning": "Listrik",
-    "level": "N5"
+    "meaning": "Listrik"
   },
   {
     "id": 87,
@@ -1032,20 +908,16 @@
       "キ"
     ],
     "kunyomi": [],
-    "meaning": "Udara / Perasaan",
-    "level": "N5"
+    "meaning": "Udara / Perasaan"
   },
   {
     "id": 88,
-    "kanji": "天",
+    "kanji": "天気",
     "onyomi": [
-      "テン"
+      "テンキ"
     ],
-    "kunyomi": [
-      "あめ"
-    ],
-    "meaning": "Langit / Surga",
-    "level": "N5"
+    "kunyomi": [],
+    "meaning": "Cuaca"
   },
   {
     "id": 89,
@@ -1056,8 +928,7 @@
     "kunyomi": [
       "あめ"
     ],
-    "meaning": "Hujan",
-    "level": "N5"
+    "meaning": "Hujan"
   },
   {
     "id": 90,
@@ -1068,8 +939,7 @@
     "kunyomi": [
       "はな"
     ],
-    "meaning": "Bunga",
-    "level": "N5"
+    "meaning": "Bunga"
   },
   {
     "id": 91,
@@ -1080,8 +950,7 @@
     "kunyomi": [
       "やま"
     ],
-    "meaning": "Gunung",
-    "level": "N5"
+    "meaning": "Gunung"
   },
   {
     "id": 92,
@@ -1092,8 +961,7 @@
     "kunyomi": [
       "かわ"
     ],
-    "meaning": "Sungai",
-    "level": "N5"
+    "meaning": "Sungai"
   },
   {
     "id": 93,
@@ -1106,8 +974,7 @@
       "から",
       "あ(く)"
     ],
-    "meaning": "Langit / Kosong / Terbuka",
-    "level": "N5"
+    "meaning": "Langit / Kosong / Terbuka"
   },
   {
     "id": 94,
@@ -1118,8 +985,7 @@
     "kunyomi": [
       "うみ"
     ],
-    "meaning": "Laut",
-    "level": "N5"
+    "meaning": "Laut"
   },
   {
     "id": 95,
@@ -1130,8 +996,7 @@
     "kunyomi": [
       "しろ(い)"
     ],
-    "meaning": "Putih",
-    "level": "N5"
+    "meaning": "Putih"
   },
   {
     "id": 96,
@@ -1142,8 +1007,7 @@
     "kunyomi": [
       "さかな"
     ],
-    "meaning": "Ikan",
-    "level": "N5"
+    "meaning": "Ikan"
   },
   {
     "id": 97,
@@ -1152,8 +1016,7 @@
       "ニク"
     ],
     "kunyomi": [],
-    "meaning": "Daging",
-    "level": "N5"
+    "meaning": "Daging"
   },
   {
     "id": 98,
@@ -1164,8 +1027,7 @@
     "kunyomi": [
       "くに"
     ],
-    "meaning": "Negara",
-    "level": "N5"
+    "meaning": "Negara"
   },
   {
     "id": 99,
@@ -1176,8 +1038,7 @@
     "kunyomi": [
       "もと"
     ],
-    "meaning": "Buku / Asal",
-    "level": "N5"
+    "meaning": "Buku / Asal"
   },
   {
     "id": 100,
@@ -1189,8 +1050,7 @@
       "すく(ない)",
       "すこ(し)"
     ],
-    "meaning": "Sedikit",
-    "level": "N5"
+    "meaning": "Sedikit"
   },
   {
     "id": 101,
@@ -1201,8 +1061,7 @@
     "kunyomi": [
       "おお(い)"
     ],
-    "meaning": "Banyak",
-    "level": "N4"
+    "meaning": "Banyak"
   },
   {
     "id": 102,
@@ -1213,8 +1072,7 @@
     "kunyomi": [
       "はや(い)"
     ],
-    "meaning": "Cepat / Awal",
-    "level": "N4"
+    "meaning": "Cepat / Awal"
   },
   {
     "id": 103,
@@ -1226,8 +1084,7 @@
       "おそ(い)",
       "おく(れる)"
     ],
-    "meaning": "Lambat / Terlambat",
-    "level": "N4"
+    "meaning": "Lambat / Terlambat"
   },
   {
     "id": 104,
@@ -1238,8 +1095,7 @@
     "kunyomi": [
       "あか(るい)"
     ],
-    "meaning": "Terang / Jelas",
-    "level": "N4"
+    "meaning": "Terang / Jelas"
   },
   {
     "id": 105,
@@ -1250,8 +1106,7 @@
     "kunyomi": [
       "くら(い)"
     ],
-    "meaning": "Gelap",
-    "level": "N4"
+    "meaning": "Gelap"
   },
   {
     "id": 106,
@@ -1262,8 +1117,7 @@
     "kunyomi": [
       "つよ(い)"
     ],
-    "meaning": "Kuat",
-    "level": "N4"
+    "meaning": "Kuat"
   },
   {
     "id": 107,
@@ -1274,8 +1128,7 @@
     "kunyomi": [
       "よわ(い)"
     ],
-    "meaning": "Lemah",
-    "level": "N4"
+    "meaning": "Lemah"
   },
   {
     "id": 108,
@@ -1286,8 +1139,7 @@
     "kunyomi": [
       "わる(い)"
     ],
-    "meaning": "Buruk / Jahat",
-    "level": "N4"
+    "meaning": "Buruk / Jahat"
   },
   {
     "id": 109,
@@ -1298,8 +1150,7 @@
     "kunyomi": [
       "よ(い)"
     ],
-    "meaning": "Baik",
-    "level": "N4"
+    "meaning": "Baik"
   },
   {
     "id": 110,
@@ -1310,8 +1161,7 @@
     "kunyomi": [
       "ただ(しい)"
     ],
-    "meaning": "Benar / Tepat",
-    "level": "N4"
+    "meaning": "Benar / Tepat"
   },
   {
     "id": 111,
@@ -1322,8 +1172,7 @@
     "kunyomi": [
       "おな(じ)"
     ],
-    "meaning": "Sama",
-    "level": "N4"
+    "meaning": "Sama"
   },
   {
     "id": 112,
@@ -1334,8 +1183,7 @@
     "kunyomi": [
       "ちが(う)"
     ],
-    "meaning": "Berbeda / Salah",
-    "level": "N4"
+    "meaning": "Berbeda / Salah"
   },
   {
     "id": 113,
@@ -1344,19 +1192,16 @@
       "ベンリ"
     ],
     "kunyomi": [],
-    "meaning": "Praktis / Mudah",
-    "level": "N4"
+    "meaning": "Praktis / Mudah"
   },
   {
     "id": 114,
-    "kanji": "不",
+    "kanji": "不便",
     "onyomi": [
-      "フ",
-      "ブ"
+      "フベン"
     ],
     "kunyomi": [],
-    "meaning": "Tidak / Ketidak-",
-    "level": "N4"
+    "meaning": "Tidak praktis"
   },
   {
     "id": 115,
@@ -1368,8 +1213,7 @@
       "おや",
       "した(しい)"
     ],
-    "meaning": "Orang tua / Akrab",
-    "level": "N4"
+    "meaning": "Orang tua / Akrab"
   },
   {
     "id": 116,
@@ -1380,8 +1224,7 @@
     "kunyomi": [
       "あに"
     ],
-    "meaning": "Kakak laki-laki",
-    "level": "N4"
+    "meaning": "Kakak laki-laki"
   },
   {
     "id": 117,
@@ -1392,8 +1235,7 @@
     "kunyomi": [
       "おとうと"
     ],
-    "meaning": "Adik laki-laki",
-    "level": "N4"
+    "meaning": "Adik laki-laki"
   },
   {
     "id": 118,
@@ -1404,8 +1246,7 @@
     "kunyomi": [
       "あね"
     ],
-    "meaning": "Kakak perempuan",
-    "level": "N4"
+    "meaning": "Kakak perempuan"
   },
   {
     "id": 119,
@@ -1416,8 +1257,7 @@
     "kunyomi": [
       "いもうと"
     ],
-    "meaning": "Adik perempuan",
-    "level": "N4"
+    "meaning": "Adik perempuan"
   },
   {
     "id": 120,
@@ -1428,8 +1268,7 @@
     "kunyomi": [
       "おっと"
     ],
-    "meaning": "Suami",
-    "level": "N4"
+    "meaning": "Suami"
   },
   {
     "id": 121,
@@ -1440,8 +1279,7 @@
     "kunyomi": [
       "つま"
     ],
-    "meaning": "Istri",
-    "level": "N4"
+    "meaning": "Istri"
   },
   {
     "id": 122,
@@ -1453,8 +1291,7 @@
       "わたくし",
       "わたし"
     ],
-    "meaning": "Saya / Pribadi",
-    "level": "N4"
+    "meaning": "Saya / Pribadi"
   },
   {
     "id": 123,
@@ -1465,8 +1302,7 @@
     "kunyomi": [
       "みずか(ら)"
     ],
-    "meaning": "Sendiri / Otomatis",
-    "level": "N4"
+    "meaning": "Sendiri / Otomatis"
   },
   {
     "id": 124,
@@ -1475,8 +1311,7 @@
       "ジブン"
     ],
     "kunyomi": [],
-    "meaning": "Diri sendiri",
-    "level": "N4"
+    "meaning": "Diri sendiri"
   },
   {
     "id": 125,
@@ -1487,8 +1322,7 @@
     "kunyomi": [
       "からだ"
     ],
-    "meaning": "Tubuh",
-    "level": "N4"
+    "meaning": "Tubuh"
   },
   {
     "id": 126,
@@ -1499,8 +1333,7 @@
     "kunyomi": [
       "あたま"
     ],
-    "meaning": "Kepala",
-    "level": "N4"
+    "meaning": "Kepala"
   },
   {
     "id": 127,
@@ -1511,8 +1344,7 @@
     "kunyomi": [
       "かお"
     ],
-    "meaning": "Wajah",
-    "level": "N4"
+    "meaning": "Wajah"
   },
   {
     "id": 128,
@@ -1523,8 +1355,7 @@
     "kunyomi": [
       "め"
     ],
-    "meaning": "Mata",
-    "level": "N4"
+    "meaning": "Mata"
   },
   {
     "id": 129,
@@ -1535,8 +1366,7 @@
     "kunyomi": [
       "みみ"
     ],
-    "meaning": "Telinga",
-    "level": "N4"
+    "meaning": "Telinga"
   },
   {
     "id": 130,
@@ -1547,8 +1377,7 @@
     "kunyomi": [
       "くち"
     ],
-    "meaning": "Mulut",
-    "level": "N4"
+    "meaning": "Mulut"
   },
   {
     "id": 131,
@@ -1559,8 +1388,7 @@
     "kunyomi": [
       "て"
     ],
-    "meaning": "Tangan",
-    "level": "N4"
+    "meaning": "Tangan"
   },
   {
     "id": 132,
@@ -1572,8 +1400,7 @@
       "あし",
       "た(りる)"
     ],
-    "meaning": "Kaki / Cukup",
-    "level": "N4"
+    "meaning": "Kaki / Cukup"
   },
   {
     "id": 133,
@@ -1584,20 +1411,7 @@
     "kunyomi": [
       "こころ"
     ],
-    "meaning": "Hati / Pikiran",
-    "level": "N4"
-  },
-  {
-    "id": 134,
-    "kanji": "力",
-    "onyomi": [
-      "リョク"
-    ],
-    "kunyomi": [
-      "ちから"
-    ],
-    "meaning": "Kekuatan",
-    "level": "N4"
+    "meaning": "Hati / Pikiran"
   },
   {
     "id": 135,
@@ -1608,8 +1422,7 @@
     "kunyomi": [
       "こえ"
     ],
-    "meaning": "Suara",
-    "level": "N4"
+    "meaning": "Suara"
   },
   {
     "id": 136,
@@ -1620,8 +1433,7 @@
     "kunyomi": [
       "おと"
     ],
-    "meaning": "Bunyi",
-    "level": "N4"
+    "meaning": "Bunyi"
   },
   {
     "id": 137,
@@ -1633,8 +1445,7 @@
     "kunyomi": [
       "たの(しい)"
     ],
-    "meaning": "Menyenangkan / Musik",
-    "level": "N4"
+    "meaning": "Menyenangkan / Musik"
   },
   {
     "id": 138,
@@ -1646,32 +1457,16 @@
       "うた",
       "うた(う)"
     ],
-    "meaning": "Lagu / Menyanyi",
-    "level": "N4"
+    "meaning": "Lagu / Menyanyi"
   },
   {
     "id": 139,
-    "kanji": "写",
+    "kanji": "写真",
     "onyomi": [
-      "シャ"
+      "シャシン"
     ],
-    "kunyomi": [
-      "うつ(す)"
-    ],
-    "meaning": "Menyalin / Foto",
-    "level": "N4"
-  },
-  {
-    "id": 140,
-    "kanji": "真",
-    "onyomi": [
-      "シン"
-    ],
-    "kunyomi": [
-      "ま"
-    ],
-    "meaning": "Kebenaran / Asli",
-    "level": "N4"
+    "kunyomi": [],
+    "meaning": "Foto"
   },
   {
     "id": 141,
@@ -1681,8 +1476,7 @@
       "カク"
     ],
     "kunyomi": [],
-    "meaning": "Gambar / Rencana",
-    "level": "N4"
+    "meaning": "Gambar / Rencana"
   },
   {
     "id": 142,
@@ -1693,8 +1487,7 @@
     "kunyomi": [
       "うつ(る)"
     ],
-    "meaning": "Memantul / Film",
-    "level": "N4"
+    "meaning": "Memantul / Film"
   },
   {
     "id": 143,
@@ -1705,8 +1498,7 @@
     "kunyomi": [
       "たび"
     ],
-    "meaning": "Perjalanan",
-    "level": "N4"
+    "meaning": "Perjalanan"
   },
   {
     "id": 144,
@@ -1717,8 +1509,7 @@
     "kunyomi": [
       "あそ(ぶ)"
     ],
-    "meaning": "Bermain",
-    "level": "N4"
+    "meaning": "Bermain"
   },
   {
     "id": 145,
@@ -1729,8 +1520,7 @@
     "kunyomi": [
       "ある(く)"
     ],
-    "meaning": "Berjalan kaki",
-    "level": "N4"
+    "meaning": "Berjalan kaki"
   },
   {
     "id": 146,
@@ -1741,8 +1531,7 @@
     "kunyomi": [
       "はし(る)"
     ],
-    "meaning": "Berlari",
-    "level": "N4"
+    "meaning": "Berlari"
   },
   {
     "id": 147,
@@ -1754,8 +1543,7 @@
       "と(まる)",
       "と(める)"
     ],
-    "meaning": "Berhenti / Dilarang",
-    "level": "N4"
+    "meaning": "Berhenti / Dilarang"
   },
   {
     "id": 148,
@@ -1766,8 +1554,7 @@
     "kunyomi": [
       "うご(く)"
     ],
-    "meaning": "Bergerak",
-    "level": "N4"
+    "meaning": "Bergerak"
   },
   {
     "id": 149,
@@ -1778,8 +1565,7 @@
     "kunyomi": [
       "はたら(く)"
     ],
-    "meaning": "Bekerja",
-    "level": "N4"
+    "meaning": "Bekerja"
   },
   {
     "id": 150,
@@ -1790,8 +1576,7 @@
     "kunyomi": [
       "つか(える)"
     ],
-    "meaning": "Melayani / Cara",
-    "level": "N4"
+    "meaning": "Melayani / Cara"
   },
   {
     "id": 151,
@@ -1802,8 +1587,7 @@
     "kunyomi": [
       "こと"
     ],
-    "meaning": "Hal / Urusan",
-    "level": "N4"
+    "meaning": "Hal / Urusan"
   },
   {
     "id": 152,
@@ -1814,8 +1598,7 @@
     "kunyomi": [
       "わざ"
     ],
-    "meaning": "Bisnis / Industri",
-    "level": "N4"
+    "meaning": "Bisnis / Industri"
   },
   {
     "id": 153,
@@ -1824,8 +1607,7 @@
       "ベン"
     ],
     "kunyomi": [],
-    "meaning": "Berusaha",
-    "level": "N4"
+    "meaning": "Berusaha"
   },
   {
     "id": 154,
@@ -1834,8 +1616,7 @@
       "シケン"
     ],
     "kunyomi": [],
-    "meaning": "Ujian",
-    "level": "N4"
+    "meaning": "Ujian"
   },
   {
     "id": 155,
@@ -1844,8 +1625,7 @@
       "シツモン"
     ],
     "kunyomi": [],
-    "meaning": "Pertanyaan",
-    "level": "N4"
+    "meaning": "Pertanyaan"
   },
   {
     "id": 156,
@@ -1856,8 +1636,7 @@
     "kunyomi": [
       "こた(える)"
     ],
-    "meaning": "Menjawab",
-    "level": "N4"
+    "meaning": "Menjawab"
   },
   {
     "id": 157,
@@ -1866,8 +1645,7 @@
       "ダイ"
     ],
     "kunyomi": [],
-    "meaning": "Topik / Soal",
-    "level": "N4"
+    "meaning": "Topik / Soal"
   },
   {
     "id": 158,
@@ -1878,8 +1656,7 @@
     "kunyomi": [
       "かみ"
     ],
-    "meaning": "Kertas",
-    "level": "N4"
+    "meaning": "Kertas"
   },
   {
     "id": 159,
@@ -1888,8 +1665,7 @@
       "シンブン"
     ],
     "kunyomi": [],
-    "meaning": "Koran",
-    "level": "N4"
+    "meaning": "Koran"
   },
   {
     "id": 160,
@@ -1900,8 +1676,7 @@
     "kunyomi": [
       "き(る)"
     ],
-    "meaning": "Memotong",
-    "level": "N4"
+    "meaning": "Memotong"
   },
   {
     "id": 161,
@@ -1910,8 +1685,7 @@
     "kunyomi": [
       "てがみ"
     ],
-    "meaning": "Surat",
-    "level": "N4"
+    "meaning": "Surat"
   },
   {
     "id": 162,
@@ -1922,8 +1696,7 @@
     "kunyomi": [
       "おく(る)"
     ],
-    "meaning": "Mengirim",
-    "level": "N4"
+    "meaning": "Mengirim"
   },
   {
     "id": 163,
@@ -1934,8 +1707,7 @@
     "kunyomi": [
       "か(す)"
     ],
-    "meaning": "Meminjamkan",
-    "level": "N4"
+    "meaning": "Meminjamkan"
   },
   {
     "id": 164,
@@ -1946,8 +1718,7 @@
     "kunyomi": [
       "か(りる)"
     ],
-    "meaning": "Meminjam",
-    "level": "N4"
+    "meaning": "Meminjam"
   },
   {
     "id": 165,
@@ -1958,8 +1729,7 @@
     "kunyomi": [
       "かえ(す)"
     ],
-    "meaning": "Mengembalikan",
-    "level": "N4"
+    "meaning": "Mengembalikan"
   },
   {
     "id": 166,
@@ -1970,8 +1740,7 @@
     "kunyomi": [
       "う(る)"
     ],
-    "meaning": "Menjual",
-    "level": "N4"
+    "meaning": "Menjual"
   },
   {
     "id": 167,
@@ -1982,8 +1751,7 @@
     "kunyomi": [
       "はら(う)"
     ],
-    "meaning": "Membayar",
-    "level": "N4"
+    "meaning": "Membayar"
   },
   {
     "id": 168,
@@ -1994,8 +1762,7 @@
     "kunyomi": [
       "も(つ)"
     ],
-    "meaning": "Membawa / Memegang / Memiliki",
-    "level": "N4"
+    "meaning": "Membawa / Memegang / Memiliki"
   },
   {
     "id": 169,
@@ -2006,8 +1773,7 @@
     "kunyomi": [
       "ま(つ)"
     ],
-    "meaning": "Menunggu",
-    "level": "N4"
+    "meaning": "Menunggu"
   },
   {
     "id": 170,
@@ -2018,8 +1784,7 @@
     "kunyomi": [
       "と(る)"
     ],
-    "meaning": "Mengambil",
-    "level": "N4"
+    "meaning": "Mengambil"
   },
   {
     "id": 171,
@@ -2030,8 +1795,7 @@
     "kunyomi": [
       "つか(う)"
     ],
-    "meaning": "Menggunakan",
-    "level": "N4"
+    "meaning": "Menggunakan"
   },
   {
     "id": 172,
@@ -2042,8 +1806,7 @@
     "kunyomi": [
       "つく(る)"
     ],
-    "meaning": "Membuat",
-    "level": "N4"
+    "meaning": "Membuat"
   },
   {
     "id": 173,
@@ -2054,8 +1817,7 @@
     "kunyomi": [
       "た(てる)"
     ],
-    "meaning": "Membangun / Bangunan",
-    "level": "N4"
+    "meaning": "Membangun / Bangunan"
   },
   {
     "id": 174,
@@ -2066,8 +1828,7 @@
     "kunyomi": [
       "す(む)"
     ],
-    "meaning": "Menghuni / Tinggal",
-    "level": "N4"
+    "meaning": "Menghuni / Tinggal"
   },
   {
     "id": 175,
@@ -2078,8 +1839,7 @@
     "kunyomi": [
       "お(く)"
     ],
-    "meaning": "Meletakkan",
-    "level": "N4"
+    "meaning": "Meletakkan"
   },
   {
     "id": 176,
@@ -2090,8 +1850,7 @@
     "kunyomi": [
       "お(きる)"
     ],
-    "meaning": "Bangun",
-    "level": "N4"
+    "meaning": "Bangun"
   },
   {
     "id": 177,
@@ -2102,8 +1861,7 @@
     "kunyomi": [
       "ね(る)"
     ],
-    "meaning": "Tidur",
-    "level": "N4"
+    "meaning": "Tidur"
   },
   {
     "id": 178,
@@ -2114,8 +1872,7 @@
     "kunyomi": [
       "し(ぬ)"
     ],
-    "meaning": "Mati",
-    "level": "N4"
+    "meaning": "Mati"
   },
   {
     "id": 179,
@@ -2124,8 +1881,7 @@
       "カツ"
     ],
     "kunyomi": [],
-    "meaning": "Aktivitas / Hidup",
-    "level": "N4"
+    "meaning": "Aktivitas / Hidup"
   },
   {
     "id": 180,
@@ -2136,8 +1892,7 @@
     "kunyomi": [
       "あさ"
     ],
-    "meaning": "Pagi",
-    "level": "N4"
+    "meaning": "Pagi"
   },
   {
     "id": 181,
@@ -2148,8 +1903,7 @@
     "kunyomi": [
       "ひる"
     ],
-    "meaning": "Siang",
-    "level": "N4"
+    "meaning": "Siang"
   },
   {
     "id": 182,
@@ -2158,8 +1912,7 @@
       "バン"
     ],
     "kunyomi": [],
-    "meaning": "Malam (Petang)",
-    "level": "N4"
+    "meaning": "Malam (Petang)"
   },
   {
     "id": 183,
@@ -2170,8 +1923,7 @@
     "kunyomi": [
       "よる"
     ],
-    "meaning": "Malam",
-    "level": "N4"
+    "meaning": "Malam"
   },
   {
     "id": 184,
@@ -2182,8 +1934,7 @@
     "kunyomi": [
       "はる"
     ],
-    "meaning": "Musim semi",
-    "level": "N4"
+    "meaning": "Musim semi"
   },
   {
     "id": 185,
@@ -2194,8 +1945,7 @@
     "kunyomi": [
       "なつ"
     ],
-    "meaning": "Musim panas",
-    "level": "N4"
+    "meaning": "Musim panas"
   },
   {
     "id": 186,
@@ -2206,8 +1956,7 @@
     "kunyomi": [
       "あき"
     ],
-    "meaning": "Musim gugur",
-    "level": "N4"
+    "meaning": "Musim gugur"
   },
   {
     "id": 187,
@@ -2218,8 +1967,7 @@
     "kunyomi": [
       "ふゆ"
     ],
-    "meaning": "Musim dingin",
-    "level": "N4"
+    "meaning": "Musim dingin"
   },
   {
     "id": 188,
@@ -2228,8 +1976,7 @@
       "キ"
     ],
     "kunyomi": [],
-    "meaning": "Musim",
-    "level": "N4"
+    "meaning": "Musim"
   },
   {
     "id": 189,
@@ -2240,8 +1987,7 @@
     "kunyomi": [
       "ふし"
     ],
-    "meaning": "Musim / Bagian",
-    "level": "N4"
+    "meaning": "Musim / Bagian"
   },
   {
     "id": 190,
@@ -2252,8 +1998,7 @@
     "kunyomi": [
       "かぜ"
     ],
-    "meaning": "Angin / Gaya",
-    "level": "N4"
+    "meaning": "Angin / Gaya"
   },
   {
     "id": 191,
@@ -2264,8 +2009,7 @@
     "kunyomi": [
       "ゆき"
     ],
-    "meaning": "Salju",
-    "level": "N4"
+    "meaning": "Salju"
   },
   {
     "id": 192,
@@ -2276,8 +2020,7 @@
     "kunyomi": [
       "くも"
     ],
-    "meaning": "Awan",
-    "level": "N4"
+    "meaning": "Awan"
   },
   {
     "id": 193,
@@ -2288,8 +2031,7 @@
     "kunyomi": [
       "ほし"
     ],
-    "meaning": "Bintang",
-    "level": "N4"
+    "meaning": "Bintang"
   },
   {
     "id": 194,
@@ -2300,8 +2042,7 @@
     "kunyomi": [
       "ひかり"
     ],
-    "meaning": "Cahaya",
-    "level": "N4"
+    "meaning": "Cahaya"
   },
   {
     "id": 195,
@@ -2312,8 +2053,7 @@
     "kunyomi": [
       "いろ"
     ],
-    "meaning": "Warna",
-    "level": "N4"
+    "meaning": "Warna"
   },
   {
     "id": 196,
@@ -2324,8 +2064,7 @@
     "kunyomi": [
       "あか(い)"
     ],
-    "meaning": "Merah",
-    "level": "N4"
+    "meaning": "Merah"
   },
   {
     "id": 197,
@@ -2336,8 +2075,7 @@
     "kunyomi": [
       "あお(い)"
     ],
-    "meaning": "Biru",
-    "level": "N4"
+    "meaning": "Biru"
   },
   {
     "id": 198,
@@ -2348,8 +2086,7 @@
     "kunyomi": [
       "くろ(い)"
     ],
-    "meaning": "Hitam",
-    "level": "N4"
+    "meaning": "Hitam"
   },
   {
     "id": 199,
@@ -2358,8 +2095,7 @@
     "kunyomi": [
       "きいろ"
     ],
-    "meaning": "Kuning",
-    "level": "N4"
+    "meaning": "Kuning"
   },
   {
     "id": 200,
@@ -2370,8 +2106,7 @@
     "kunyomi": [
       "みどり"
     ],
-    "meaning": "Hijau",
-    "level": "N4"
+    "meaning": "Hijau"
   },
   {
     "id": 201,
@@ -2382,8 +2117,7 @@
     "kunyomi": [
       "ひろ(い)"
     ],
-    "meaning": "Luas",
-    "level": "N4"
+    "meaning": "Luas"
   },
   {
     "id": 202,
@@ -2394,8 +2128,7 @@
     "kunyomi": [
       "せま(い)"
     ],
-    "meaning": "Sempit",
-    "level": "N4"
+    "meaning": "Sempit"
   },
   {
     "id": 203,
@@ -2406,8 +2139,7 @@
     "kunyomi": [
       "とお(い)"
     ],
-    "meaning": "Jauh",
-    "level": "N4"
+    "meaning": "Jauh"
   },
   {
     "id": 204,
@@ -2418,8 +2150,7 @@
     "kunyomi": [
       "ちか(い)"
     ],
-    "meaning": "Dekat",
-    "level": "N4"
+    "meaning": "Dekat"
   },
   {
     "id": 205,
@@ -2431,8 +2162,7 @@
       "おも(い)",
       "かさ(ねる)"
     ],
-    "meaning": "Berat / Bertumpuk / Penting",
-    "level": "N4"
+    "meaning": "Berat / Bertumpuk / Penting"
   },
   {
     "id": 206,
@@ -2443,8 +2173,7 @@
     "kunyomi": [
       "かる(い)"
     ],
-    "meaning": "Ringan",
-    "level": "N4"
+    "meaning": "Ringan"
   },
   {
     "id": 207,
@@ -2455,8 +2184,7 @@
     "kunyomi": [
       "あつ(い)"
     ],
-    "meaning": "Panas (Cuaca)",
-    "level": "N4"
+    "meaning": "Panas (Cuaca)"
   },
   {
     "id": 208,
@@ -2467,8 +2195,7 @@
     "kunyomi": [
       "さむ(い)"
     ],
-    "meaning": "Dingin (Cuaca)",
-    "level": "N4"
+    "meaning": "Dingin (Cuaca)"
   },
   {
     "id": 209,
@@ -2479,8 +2206,7 @@
     "kunyomi": [
       "あたた(かい)"
     ],
-    "meaning": "Hangat (Cuaca)",
-    "level": "N4"
+    "meaning": "Hangat (Cuaca)"
   },
   {
     "id": 210,
@@ -2491,8 +2217,7 @@
     "kunyomi": [
       "すず(しい)"
     ],
-    "meaning": "Sejuk",
-    "level": "N4"
+    "meaning": "Sejuk"
   },
   {
     "id": 211,
@@ -2503,8 +2228,7 @@
     "kunyomi": [
       "や(む)"
     ],
-    "meaning": "Penyakit / Sakit",
-    "level": "N4"
+    "meaning": "Penyakit / Sakit"
   },
   {
     "id": 212,
@@ -2513,8 +2237,7 @@
       "イン"
     ],
     "kunyomi": [],
-    "meaning": "Institusi / RS",
-    "level": "N4"
+    "meaning": "Institusi / RS"
   },
   {
     "id": 213,
@@ -2525,8 +2248,7 @@
     "kunyomi": [
       "くすり"
     ],
-    "meaning": "Obat",
-    "level": "N4"
+    "meaning": "Obat"
   },
   {
     "id": 214,
@@ -2535,8 +2257,7 @@
       "イ"
     ],
     "kunyomi": [],
-    "meaning": "Medis / Dokter",
-    "level": "N4"
+    "meaning": "Medis / Dokter"
   },
   {
     "id": 215,
@@ -2547,8 +2268,7 @@
     "kunyomi": [
       "もの"
     ],
-    "meaning": "Orang (Profesi)",
-    "level": "N4"
+    "meaning": "Orang (Profesi)"
   },
   {
     "id": 216,
@@ -2557,8 +2277,7 @@
       "イン"
     ],
     "kunyomi": [],
-    "meaning": "Anggota / Staf",
-    "level": "N4"
+    "meaning": "Anggota / Staf"
   },
   {
     "id": 217,
@@ -2567,8 +2286,7 @@
       "キャク"
     ],
     "kunyomi": [],
-    "meaning": "Tamu / Pelanggan",
-    "level": "N4"
+    "meaning": "Tamu / Pelanggan"
   },
   {
     "id": 218,
@@ -2580,8 +2298,7 @@
       "おも",
       "ぬし"
     ],
-    "meaning": "Utama / Pemilik",
-    "level": "N4"
+    "meaning": "Utama / Pemilik"
   },
   {
     "id": 219,
@@ -2590,8 +2307,7 @@
       "カゾク"
     ],
     "kunyomi": [],
-    "meaning": "Keluarga",
-    "level": "N4"
+    "meaning": "Keluarga"
   },
   {
     "id": 220,
@@ -2604,8 +2320,7 @@
       "いえ",
       "うち"
     ],
-    "meaning": "Rumah / Keluarga",
-    "level": "N4"
+    "meaning": "Rumah / Keluarga"
   },
   {
     "id": 221,
@@ -2616,8 +2331,7 @@
     "kunyomi": [
       "ところ"
     ],
-    "meaning": "Tempat",
-    "level": "N4"
+    "meaning": "Tempat"
   },
   {
     "id": 222,
@@ -2628,8 +2342,7 @@
     "kunyomi": [
       "ば"
     ],
-    "meaning": "Tempat / Lokasi / Pabrik",
-    "level": "N4"
+    "meaning": "Tempat / Lokasi / Pabrik"
   },
   {
     "id": 223,
@@ -2640,8 +2353,7 @@
     "kunyomi": [
       "むろ"
     ],
-    "meaning": "Ruangan",
-    "level": "N4"
+    "meaning": "Ruangan"
   },
   {
     "id": 224,
@@ -2652,8 +2364,7 @@
     "kunyomi": [
       "や"
     ],
-    "meaning": "Toko / Atap",
-    "level": "N4"
+    "meaning": "Toko / Atap"
   },
   {
     "id": 225,
@@ -2662,8 +2373,7 @@
       "ドウ"
     ],
     "kunyomi": [],
-    "meaning": "Aula / Kantin",
-    "level": "N4"
+    "meaning": "Aula / Kantin"
   },
   {
     "id": 226,
@@ -2674,8 +2384,7 @@
     "kunyomi": [
       "やかた"
     ],
-    "meaning": "Gedung",
-    "level": "N4"
+    "meaning": "Gedung"
   },
   {
     "id": 227,
@@ -2686,8 +2395,7 @@
     "kunyomi": [
       "はか(る)"
     ],
-    "meaning": "Gambar / Peta",
-    "level": "N4"
+    "meaning": "Gambar / Peta"
   },
   {
     "id": 228,
@@ -2696,8 +2404,7 @@
       "ギン"
     ],
     "kunyomi": [],
-    "meaning": "Perak",
-    "level": "N4"
+    "meaning": "Perak"
   },
   {
     "id": 229,
@@ -2706,8 +2413,7 @@
       "ギンコウ"
     ],
     "kunyomi": [],
-    "meaning": "Bank",
-    "level": "N4"
+    "meaning": "Bank"
   },
   {
     "id": 230,
@@ -2716,8 +2422,7 @@
       "ユウビン"
     ],
     "kunyomi": [],
-    "meaning": "Pos",
-    "level": "N4"
+    "meaning": "Pos"
   },
   {
     "id": 231,
@@ -2726,8 +2431,7 @@
       "キョク"
     ],
     "kunyomi": [],
-    "meaning": "Kantor / Biro",
-    "level": "N4"
+    "meaning": "Kantor / Biro"
   },
   {
     "id": 232,
@@ -2736,8 +2440,7 @@
       "コウエン"
     ],
     "kunyomi": [],
-    "meaning": "Taman",
-    "level": "N4"
+    "meaning": "Taman"
   },
   {
     "id": 233,
@@ -2748,8 +2451,7 @@
     "kunyomi": [
       "まち"
     ],
-    "meaning": "Kota kecil",
-    "level": "N4"
+    "meaning": "Kota kecil"
   },
   {
     "id": 234,
@@ -2760,8 +2462,7 @@
     "kunyomi": [
       "いち"
     ],
-    "meaning": "Kota / Pasar",
-    "level": "N4"
+    "meaning": "Kota / Pasar"
   },
   {
     "id": 235,
@@ -2772,8 +2473,7 @@
     "kunyomi": [
       "むら"
     ],
-    "meaning": "Desa",
-    "level": "N4"
+    "meaning": "Desa"
   },
   {
     "id": 236,
@@ -2785,8 +2485,7 @@
     "kunyomi": [
       "みやこ"
     ],
-    "meaning": "Metropolis / Ibu kota (Sekarang)",
-    "level": "N4"
+    "meaning": "Metropolis / Ibu kota (Sekarang)"
   },
   {
     "id": 237,
@@ -2795,8 +2494,7 @@
       "キョウ"
     ],
     "kunyomi": [],
-    "meaning": "Ibu kota (Klasik/Tokyo)",
-    "level": "N4"
+    "meaning": "Ibu kota (Klasik/Tokyo)"
   },
   {
     "id": 238,
@@ -2805,8 +2503,7 @@
       "ケン"
     ],
     "kunyomi": [],
-    "meaning": "Prefektur",
-    "level": "N4"
+    "meaning": "Prefektur"
   },
   {
     "id": 239,
@@ -2815,18 +2512,7 @@
       "ク"
     ],
     "kunyomi": [],
-    "meaning": "Distrik / Bangsal",
-    "level": "N4"
-  },
-  {
-    "id": 240,
-    "kanji": "界",
-    "onyomi": [
-      "カイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Dunia / Batas",
-    "level": "N4"
+    "meaning": "Distrik / Bangsal"
   },
   {
     "id": 241,
@@ -2838,8 +2524,7 @@
     "kunyomi": [
       "よ"
     ],
-    "meaning": "Dunia / Generasi",
-    "level": "N4"
+    "meaning": "Dunia / Generasi"
   },
   {
     "id": 242,
@@ -2848,8 +2533,7 @@
       "ガイコク"
     ],
     "kunyomi": [],
-    "meaning": "Luar negeri",
-    "level": "N4"
+    "meaning": "Luar negeri"
   },
   {
     "id": 243,
@@ -2858,8 +2542,7 @@
       "エイゴ"
     ],
     "kunyomi": [],
-    "meaning": "Bahasa Inggris",
-    "level": "N4"
+    "meaning": "Bahasa Inggris"
   },
   {
     "id": 244,
@@ -2868,8 +2551,7 @@
       "カン"
     ],
     "kunyomi": [],
-    "meaning": "Han / Tiongkok",
-    "level": "N4"
+    "meaning": "Han / Tiongkok"
   },
   {
     "id": 245,
@@ -2880,8 +2562,7 @@
     "kunyomi": [
       "あざ"
     ],
-    "meaning": "Huruf / Karakter",
-    "level": "N4"
+    "meaning": "Huruf / Karakter"
   },
   {
     "id": 246,
@@ -2892,8 +2573,7 @@
     "kunyomi": [
       "ふみ"
     ],
-    "meaning": "Kalimat / Sastra",
-    "level": "N4"
+    "meaning": "Kalimat / Sastra"
   },
   {
     "id": 247,
@@ -2902,8 +2582,7 @@
       "イ"
     ],
     "kunyomi": [],
-    "meaning": "Makna / Pikiran / Waspada / Niat",
-    "level": "N4"
+    "meaning": "Makna / Pikiran / Waspada / Niat"
   },
   {
     "id": 248,
@@ -2914,8 +2593,7 @@
     "kunyomi": [
       "あじ"
     ],
-    "meaning": "Rasa",
-    "level": "N4"
+    "meaning": "Rasa"
   },
   {
     "id": 249,
@@ -2926,8 +2604,7 @@
     "kunyomi": [
       "かんが(える)"
     ],
-    "meaning": "Berpikir",
-    "level": "N4"
+    "meaning": "Berpikir"
   },
   {
     "id": 250,
@@ -2938,8 +2615,7 @@
     "kunyomi": [
       "し(る)"
     ],
-    "meaning": "Tahu / Mengenal",
-    "level": "N4"
+    "meaning": "Tahu / Mengenal"
   },
   {
     "id": 251,
@@ -2950,8 +2626,7 @@
     "kunyomi": [
       "おも(う)"
     ],
-    "meaning": "Berpikir / Merasa",
-    "level": "N4"
+    "meaning": "Berpikir / Merasa"
   },
   {
     "id": 252,
@@ -2962,8 +2637,7 @@
     "kunyomi": [
       "おし(える)"
     ],
-    "meaning": "Mengajar",
-    "level": "N4"
+    "meaning": "Mengajar"
   },
   {
     "id": 253,
@@ -2974,8 +2648,7 @@
     "kunyomi": [
       "なら(う)"
     ],
-    "meaning": "Belajar / Berlatih",
-    "level": "N4"
+    "meaning": "Belajar / Berlatih"
   },
   {
     "id": 254,
@@ -2986,8 +2659,7 @@
     "kunyomi": [
       "と(ぐ)"
     ],
-    "meaning": "Meneliti / Mengasah",
-    "level": "N4"
+    "meaning": "Meneliti / Mengasah"
   },
   {
     "id": 255,
@@ -2998,8 +2670,7 @@
     "kunyomi": [
       "きわ(める)"
     ],
-    "meaning": "Menyelidiki",
-    "level": "N4"
+    "meaning": "Menyelidiki"
   },
   {
     "id": 256,
@@ -3008,8 +2679,7 @@
       "ハツ"
     ],
     "kunyomi": [],
-    "meaning": "Memancarkan / Berangkat",
-    "level": "N4"
+    "meaning": "Memancarkan / Berangkat"
   },
   {
     "id": 257,
@@ -3021,8 +2691,7 @@
       "き(る)",
       "つ(く)"
     ],
-    "meaning": "Memakai (Baju) / Tiba",
-    "level": "N4"
+    "meaning": "Memakai (Baju) / Tiba"
   },
   {
     "id": 258,
@@ -3033,8 +2702,7 @@
     "kunyomi": [
       "の(る)"
     ],
-    "meaning": "Naik (Kendaraan)",
-    "level": "N4"
+    "meaning": "Naik (Kendaraan)"
   },
   {
     "id": 259,
@@ -3046,8 +2714,7 @@
       "お(りる)",
       "ふ(る)"
     ],
-    "meaning": "Turun (Kendaraan/Hujan)",
-    "level": "N4"
+    "meaning": "Turun (Kendaraan/Hujan)"
   },
   {
     "id": 260,
@@ -3058,8 +2725,7 @@
     "kunyomi": [
       "はこ(ぶ)"
     ],
-    "meaning": "Mengangkut / Nasib",
-    "level": "N4"
+    "meaning": "Mengangkut / Nasib"
   },
   {
     "id": 261,
@@ -3070,8 +2736,7 @@
     "kunyomi": [
       "ころ(ぶ)"
     ],
-    "meaning": "Berguling / Berpindah",
-    "level": "N4"
+    "meaning": "Berguling / Berpindah"
   },
   {
     "id": 262,
@@ -3081,8 +2746,7 @@
       "とど(ける)",
       "とど(け)"
     ],
-    "meaning": "Mengantar / Sampai / Pemberitahuan / Laporan",
-    "level": "N4"
+    "meaning": "Mengantar / Sampai / Pemberitahuan / Laporan"
   },
   {
     "id": 263,
@@ -3093,8 +2757,7 @@
     "kunyomi": [
       "いそ(ぐ)"
     ],
-    "meaning": "Terburu-buru / Darurat",
-    "level": "N4"
+    "meaning": "Terburu-buru / Darurat"
   },
   {
     "id": 264,
@@ -3105,8 +2768,7 @@
     "kunyomi": [
       "あぶ(ない)"
     ],
-    "meaning": "Bahaya / Berbahaya",
-    "level": "N4"
+    "meaning": "Bahaya / Berbahaya"
   },
   {
     "id": 265,
@@ -3117,8 +2779,7 @@
     "kunyomi": [
       "けわ(しい)"
     ],
-    "meaning": "Curam / Risiko",
-    "level": "N4"
+    "meaning": "Curam / Risiko"
   },
   {
     "id": 266,
@@ -3127,8 +2788,7 @@
       "アンシン"
     ],
     "kunyomi": [],
-    "meaning": "Tenang / Lega",
-    "level": "N4"
+    "meaning": "Tenang / Lega"
   },
   {
     "id": 267,
@@ -3137,8 +2797,7 @@
     "kunyomi": [
       "きもち"
     ],
-    "meaning": "Perasaan",
-    "level": "N4"
+    "meaning": "Perasaan"
   },
   {
     "id": 268,
@@ -3150,8 +2809,7 @@
     "kunyomi": [
       "もの"
     ],
-    "meaning": "Benda",
-    "level": "N4"
+    "meaning": "Benda"
   },
   {
     "id": 269,
@@ -3162,8 +2820,7 @@
     "kunyomi": [
       "はじ(める)"
     ],
-    "meaning": "Mulai",
-    "level": "N4"
+    "meaning": "Mulai"
   },
   {
     "id": 270,
@@ -3174,8 +2831,7 @@
     "kunyomi": [
       "お(わる)"
     ],
-    "meaning": "Selesai",
-    "level": "N4"
+    "meaning": "Selesai"
   },
   {
     "id": 271,
@@ -3187,8 +2843,7 @@
       "あ(ける)",
       "ひら(く)"
     ],
-    "meaning": "Membuka",
-    "level": "N4"
+    "meaning": "Membuka"
   },
   {
     "id": 272,
@@ -3200,8 +2855,7 @@
       "し(める)",
       "と(じる)"
     ],
-    "meaning": "Menutup",
-    "level": "N4"
+    "meaning": "Menutup"
   },
   {
     "id": 273,
@@ -3212,8 +2866,7 @@
     "kunyomi": [
       "あつ(まる)"
     ],
-    "meaning": "Berkumpul",
-    "level": "N4"
+    "meaning": "Berkumpul"
   },
   {
     "id": 274,
@@ -3224,8 +2877,7 @@
     "kunyomi": [
       "ち(る)"
     ],
-    "meaning": "Tersebar / Jalan-jalan",
-    "level": "N4"
+    "meaning": "Tersebar / Jalan-jalan"
   },
   {
     "id": 275,
@@ -3236,8 +2888,7 @@
     "kunyomi": [
       "あら(う)"
     ],
-    "meaning": "Mencuci",
-    "level": "N4"
+    "meaning": "Mencuci"
   },
   {
     "id": 276,
@@ -3248,8 +2899,7 @@
     "kunyomi": [
       "は(く)"
     ],
-    "meaning": "Menyapu",
-    "level": "N4"
+    "meaning": "Menyapu"
   },
   {
     "id": 277,
@@ -3260,8 +2910,7 @@
     "kunyomi": [
       "のぞ(く)"
     ],
-    "meaning": "Menghapus / Membersihkan",
-    "level": "N4"
+    "meaning": "Menghapus / Membersihkan"
   },
   {
     "id": 278,
@@ -3270,8 +2919,7 @@
       "リョウ"
     ],
     "kunyomi": [],
-    "meaning": "Bahan / Biaya / Upah",
-    "level": "N4"
+    "meaning": "Bahan / Biaya / Upah"
   },
   {
     "id": 279,
@@ -3280,8 +2928,7 @@
       "リ"
     ],
     "kunyomi": [],
-    "meaning": "Alasan / Logika",
-    "level": "N4"
+    "meaning": "Alasan / Logika"
   },
   {
     "id": 280,
@@ -3290,8 +2937,7 @@
       "リョウリ"
     ],
     "kunyomi": [],
-    "meaning": "Masakan",
-    "level": "N4"
+    "meaning": "Masakan"
   },
   {
     "id": 281,
@@ -3302,8 +2948,7 @@
     "kunyomi": [
       "めし"
     ],
-    "meaning": "Nasi / Makanan",
-    "level": "N4"
+    "meaning": "Nasi / Makanan"
   },
   {
     "id": 282,
@@ -3312,8 +2957,7 @@
     "kunyomi": [
       "ひるめし"
     ],
-    "meaning": "Makan siang",
-    "level": "N4"
+    "meaning": "Makan siang"
   },
   {
     "id": 283,
@@ -3323,8 +2967,7 @@
       "サ"
     ],
     "kunyomi": [],
-    "meaning": "Teh",
-    "level": "N4"
+    "meaning": "Teh"
   },
   {
     "id": 284,
@@ -3335,8 +2978,7 @@
     "kunyomi": [
       "さけ"
     ],
-    "meaning": "Minuman keras / Sake",
-    "level": "N4"
+    "meaning": "Minuman keras / Sake"
   },
   {
     "id": 285,
@@ -3347,8 +2989,7 @@
     "kunyomi": [
       "うし"
     ],
-    "meaning": "Sapi",
-    "level": "N4"
+    "meaning": "Sapi"
   },
   {
     "id": 286,
@@ -3359,8 +3000,7 @@
     "kunyomi": [
       "とり"
     ],
-    "meaning": "Burung / Ayam",
-    "level": "N4"
+    "meaning": "Burung / Ayam"
   },
   {
     "id": 287,
@@ -3371,8 +3011,7 @@
     "kunyomi": [
       "いぬ"
     ],
-    "meaning": "Anjing",
-    "level": "N4"
+    "meaning": "Anjing"
   },
   {
     "id": 288,
@@ -3383,8 +3022,7 @@
     "kunyomi": [
       "ねこ"
     ],
-    "meaning": "Kucing",
-    "level": "N4"
+    "meaning": "Kucing"
   },
   {
     "id": 289,
@@ -3395,8 +3033,7 @@
     "kunyomi": [
       "むし"
     ],
-    "meaning": "Serangga",
-    "level": "N4"
+    "meaning": "Serangga"
   },
   {
     "id": 290,
@@ -3407,8 +3044,7 @@
     "kunyomi": [
       "はやし"
     ],
-    "meaning": "Hutan kecil",
-    "level": "N4"
+    "meaning": "Hutan kecil"
   },
   {
     "id": 291,
@@ -3419,8 +3055,7 @@
     "kunyomi": [
       "もり"
     ],
-    "meaning": "Hutan lebat",
-    "level": "N4"
+    "meaning": "Hutan lebat"
   },
   {
     "id": 292,
@@ -3431,8 +3066,7 @@
     "kunyomi": [
       "いけ"
     ],
-    "meaning": "Kolam",
-    "level": "N4"
+    "meaning": "Kolam"
   },
   {
     "id": 293,
@@ -3443,8 +3077,7 @@
     "kunyomi": [
       "いし"
     ],
-    "meaning": "Batu",
-    "level": "N4"
+    "meaning": "Batu"
   },
   {
     "id": 294,
@@ -3453,8 +3086,7 @@
       "テツ"
     ],
     "kunyomi": [],
-    "meaning": "Besi",
-    "level": "N4"
+    "meaning": "Besi"
   },
   {
     "id": 295,
@@ -3465,8 +3097,7 @@
     "kunyomi": [
       "あぶら"
     ],
-    "meaning": "Minyak",
-    "level": "N4"
+    "meaning": "Minyak"
   },
   {
     "id": 296,
@@ -3477,8 +3108,7 @@
     "kunyomi": [
       "いと"
     ],
-    "meaning": "Benang",
-    "level": "N4"
+    "meaning": "Benang"
   },
   {
     "id": 297,
@@ -3487,8 +3117,7 @@
       "フク"
     ],
     "kunyomi": [],
-    "meaning": "Pakaian",
-    "level": "N4"
+    "meaning": "Pakaian"
   },
   {
     "id": 298,
@@ -3497,8 +3126,7 @@
       "ヨウ"
     ],
     "kunyomi": [],
-    "meaning": "Barat / Samudra",
-    "level": "N4"
+    "meaning": "Barat / Samudra"
   },
   {
     "id": 299,
@@ -3507,8 +3135,7 @@
       "ワ"
     ],
     "kunyomi": [],
-    "meaning": "Jepang / Harmoni",
-    "level": "N4"
+    "meaning": "Jepang / Harmoni"
   },
   {
     "id": 300,
@@ -3519,8 +3146,7 @@
     "kunyomi": [
       "しな"
     ],
-    "meaning": "Barang / Produk",
-    "level": "N4"
+    "meaning": "Barang / Produk"
   },
   {
     "id": 301,
@@ -3531,18 +3157,7 @@
     "kunyomi": [
       "はた"
     ],
-    "meaning": "Mesin / Peluang",
-    "level": "N4+"
-  },
-  {
-    "id": 302,
-    "kanji": "械",
-    "onyomi": [
-      "カイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Alat / Mesin",
-    "level": "N4+"
+    "meaning": "Mesin / Peluang"
   },
   {
     "id": 303,
@@ -3552,21 +3167,7 @@
       "ク"
     ],
     "kunyomi": [],
-    "meaning": "Konstruksi / Teknik",
-    "level": "N4+"
-  },
-  {
-    "id": 304,
-    "kanji": "元",
-    "onyomi": [
-      "ゲン",
-      "ガン"
-    ],
-    "kunyomi": [
-      "もと"
-    ],
-    "meaning": "Asal / Awal",
-    "level": "N4+"
+    "meaning": "Konstruksi / Teknik"
   },
   {
     "id": 305,
@@ -3575,8 +3176,7 @@
       "グ"
     ],
     "kunyomi": [],
-    "meaning": "Alat / Perlengkapan",
-    "level": "N4+"
+    "meaning": "Alat / Perlengkapan"
   },
   {
     "id": 306,
@@ -3588,8 +3188,7 @@
       "す(き)",
       "この(む)"
     ],
-    "meaning": "Suka",
-    "level": "N4+"
+    "meaning": "Suka"
   },
   {
     "id": 307,
@@ -3598,30 +3197,7 @@
       "ザイ"
     ],
     "kunyomi": [],
-    "meaning": "Material / Bahan",
-    "level": "N4+"
-  },
-  {
-    "id": 308,
-    "kanji": "製",
-    "onyomi": [
-      "セイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Buatan / Produksi",
-    "level": "N4+"
-  },
-  {
-    "id": 309,
-    "kanji": "造",
-    "onyomi": [
-      "ゾウ"
-    ],
-    "kunyomi": [
-      "つく(る)"
-    ],
-    "meaning": "Manufaktur",
-    "level": "N4+"
+    "meaning": "Material / Bahan"
   },
   {
     "id": 310,
@@ -3632,51 +3208,7 @@
     "kunyomi": [
       "う(む)"
     ],
-    "meaning": "Menghasilkan",
-    "level": "N4+"
-  },
-  {
-    "id": 311,
-    "kanji": "農",
-    "onyomi": [
-      "ノウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Pertanian",
-    "level": "N4+"
-  },
-  {
-    "id": 312,
-    "kanji": "漁",
-    "onyomi": [
-      "ギョ",
-      "リョウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Perikanan",
-    "level": "N4+"
-  },
-  {
-    "id": 313,
-    "kanji": "介",
-    "onyomi": [
-      "カイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Perawatan / Perantara",
-    "level": "N4+"
-  },
-  {
-    "id": 314,
-    "kanji": "護",
-    "onyomi": [
-      "ゴ"
-    ],
-    "kunyomi": [
-      "まも(る)"
-    ],
-    "meaning": "Melindungi / Merawat",
-    "level": "N4+"
+    "meaning": "Menghasilkan"
   },
   {
     "id": 315,
@@ -3687,8 +3219,7 @@
     "kunyomi": [
       "かた"
     ],
-    "meaning": "Arah / Cara",
-    "level": "N4+"
+    "meaning": "Arah / Cara"
   },
   {
     "id": 316,
@@ -3699,8 +3230,7 @@
     "kunyomi": [
       "もう(ける)"
     ],
-    "meaning": "Mendirikan / Mengatur",
-    "level": "N4+"
+    "meaning": "Mendirikan / Mengatur"
   },
   {
     "id": 317,
@@ -3711,52 +3241,7 @@
     "kunyomi": [
       "そな(える)"
     ],
-    "meaning": "Mempersiapkan",
-    "level": "N4+"
-  },
-  {
-    "id": 318,
-    "kanji": "整",
-    "onyomi": [
-      "セイ"
-    ],
-    "kunyomi": [
-      "ととの(える)"
-    ],
-    "meaning": "Merapikan",
-    "level": "N4+"
-  },
-  {
-    "id": 319,
-    "kanji": "頓",
-    "onyomi": [
-      "トン"
-    ],
-    "kunyomi": [],
-    "meaning": "Menata rapi (Seiton)",
-    "level": "N4+"
-  },
-  {
-    "id": 320,
-    "kanji": "潔",
-    "onyomi": [
-      "ケツ"
-    ],
-    "kunyomi": [
-      "いさぎよ(い)"
-    ],
-    "meaning": "Bersih / Murni",
-    "level": "N4+"
-  },
-  {
-    "id": 321,
-    "kanji": "躾",
-    "onyomi": [],
-    "kunyomi": [
-      "しつけ"
-    ],
-    "meaning": "Kedisiplinan",
-    "level": "N4+"
+    "meaning": "Mempersiapkan"
   },
   {
     "id": 322,
@@ -3765,74 +3250,7 @@
       "レイ"
     ],
     "kunyomi": [],
-    "meaning": "Salam / Sopan santun",
-    "level": "N4+"
-  },
-  {
-    "id": 323,
-    "kanji": "儀",
-    "onyomi": [
-      "ギ"
-    ],
-    "kunyomi": [],
-    "meaning": "Upacara / Tata krama",
-    "level": "N4+"
-  },
-  {
-    "id": 324,
-    "kanji": "挨",
-    "onyomi": [
-      "アイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Mendorong / Sapa (Bagian 1 Aisatsu)",
-    "level": "N4+"
-  },
-  {
-    "id": 325,
-    "kanji": "拶",
-    "onyomi": [
-      "サツ"
-    ],
-    "kunyomi": [],
-    "meaning": "Mendekati / Sapa (Bagian 2 Aisatsu)",
-    "level": "N4+"
-  },
-  {
-    "id": 326,
-    "kanji": "謝",
-    "onyomi": [
-      "シャ"
-    ],
-    "kunyomi": [
-      "あやま(る)"
-    ],
-    "meaning": "Meminta maaf / Berterima kasih",
-    "level": "N4+"
-  },
-  {
-    "id": 327,
-    "kanji": "罪",
-    "onyomi": [
-      "ザイ"
-    ],
-    "kunyomi": [
-      "つみ"
-    ],
-    "meaning": "Kesalahan / Kejahatan",
-    "level": "N4+"
-  },
-  {
-    "id": 328,
-    "kanji": "許",
-    "onyomi": [
-      "キョ"
-    ],
-    "kunyomi": [
-      "ゆる(す)"
-    ],
-    "meaning": "Mengizinkan / Memaafkan",
-    "level": "N4+"
+    "meaning": "Salam / Sopan santun"
   },
   {
     "id": 329,
@@ -3841,8 +3259,7 @@
       "キン"
     ],
     "kunyomi": [],
-    "meaning": "Larangan",
-    "level": "N4+"
+    "meaning": "Larangan"
   },
   {
     "id": 330,
@@ -3853,8 +3270,7 @@
     "kunyomi": [
       "あ(う)"
     ],
-    "meaning": "Cocok / Gabung",
-    "level": "N4+"
+    "meaning": "Cocok / Gabung"
   },
   {
     "id": 331,
@@ -3865,8 +3281,7 @@
     "kunyomi": [
       "そそ(ぐ)"
     ],
-    "meaning": "Perhatian / Menuang",
-    "level": "N4+"
+    "meaning": "Perhatian / Menuang"
   },
   {
     "id": 332,
@@ -3877,8 +3292,7 @@
     "kunyomi": [
       "まわ(る)"
     ],
-    "meaning": "Kali / Berputar",
-    "level": "N4+"
+    "meaning": "Kali / Berputar"
   },
   {
     "id": 333,
@@ -3889,85 +3303,34 @@
     "kunyomi": [
       "まも(る)"
     ],
-    "meaning": "Mematuhi / Menjaga",
-    "level": "N4+"
+    "meaning": "Mematuhi / Menjaga"
   },
   {
     "id": 334,
-    "kanji": "規",
+    "kanji": "規則",
     "onyomi": [
-      "キ"
+      "キソク"
     ],
     "kunyomi": [],
-    "meaning": "Aturan / Standar",
-    "level": "N4+"
-  },
-  {
-    "id": 335,
-    "kanji": "則",
-    "onyomi": [
-      "ソク"
-    ],
-    "kunyomi": [
-      "のっと(る)"
-    ],
-    "meaning": "Peraturan",
-    "level": "N4+"
+    "meaning": "Peraturan"
   },
   {
     "id": 336,
-    "kanji": "約",
+    "kanji": "約束",
     "onyomi": [
-      "ヤク"
+      "ヤクソク"
     ],
     "kunyomi": [],
-    "meaning": "Janji / Sekitar",
-    "level": "N4+"
-  },
-  {
-    "id": 337,
-    "kanji": "束",
-    "onyomi": [
-      "ソク"
-    ],
-    "kunyomi": [
-      "たば"
-    ],
-    "meaning": "Ikat / Janji",
-    "level": "N4+"
+    "meaning": "Janji"
   },
   {
     "id": 338,
-    "kanji": "予",
+    "kanji": "予定",
     "onyomi": [
-      "ヨ"
+      "ヨテイ"
     ],
     "kunyomi": [],
-    "meaning": "Sebelumnya / Rencana",
-    "level": "N4+"
-  },
-  {
-    "id": 339,
-    "kanji": "定",
-    "onyomi": [
-      "テイ"
-    ],
-    "kunyomi": [
-      "さだ(める)"
-    ],
-    "meaning": "Jadwal / Pasti / Menetapkan",
-    "level": "N4+"
-  },
-  {
-    "id": 340,
-    "kanji": "期",
-    "onyomi": [
-      "キ",
-      "ゴ"
-    ],
-    "kunyomi": [],
-    "meaning": "Periode / Masa",
-    "level": "N4+"
+    "meaning": "Jadwal / Rencana"
   },
   {
     "id": 341,
@@ -3979,8 +3342,7 @@
       "あいだ",
       "ま"
     ],
-    "meaning": "Antara / Waktu",
-    "level": "N4+"
+    "meaning": "Antara / Waktu"
   },
   {
     "id": 342,
@@ -3991,8 +3353,7 @@
     "kunyomi": [
       "かぎ(る)"
     ],
-    "meaning": "Batas",
-    "level": "N4+"
+    "meaning": "Batas"
   },
   {
     "id": 343,
@@ -4003,8 +3364,7 @@
     "kunyomi": [
       "の(びる)"
     ],
-    "meaning": "Memperpanjang / Menunda",
-    "level": "N4+"
+    "meaning": "Memperpanjang / Menunda"
   },
   {
     "id": 344,
@@ -4016,20 +3376,7 @@
     "kunyomi": [
       "さ(る)"
     ],
-    "meaning": "Pergi / Lampau",
-    "level": "N4+"
-  },
-  {
-    "id": 345,
-    "kanji": "欠",
-    "onyomi": [
-      "ケツ"
-    ],
-    "kunyomi": [
-      "か(ける)"
-    ],
-    "meaning": "Absen / Kurang",
-    "level": "N4+"
+    "meaning": "Pergi / Lampau"
   },
   {
     "id": 346,
@@ -4038,8 +3385,7 @@
       "セキ"
     ],
     "kunyomi": [],
-    "meaning": "Kursi / Kehadiran",
-    "level": "N4+"
+    "meaning": "Kursi / Kehadiran"
   },
   {
     "id": 347,
@@ -4048,8 +3394,7 @@
       "シュッセキ"
     ],
     "kunyomi": [],
-    "meaning": "Hadir",
-    "level": "N4+"
+    "meaning": "Hadir"
   },
   {
     "id": 348,
@@ -4058,28 +3403,7 @@
       "チコク"
     ],
     "kunyomi": [],
-    "meaning": "Terlambat datang",
-    "level": "N4+"
-  },
-  {
-    "id": 349,
-    "kanji": "早退",
-    "onyomi": [
-      "ソウタイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Pulang lebih awal",
-    "level": "N4+"
-  },
-  {
-    "id": 350,
-    "kanji": "交代",
-    "onyomi": [
-      "コウタイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Shift / Pergantian",
-    "level": "N4+"
+    "meaning": "Terlambat datang"
   },
   {
     "id": 351,
@@ -4088,8 +3412,7 @@
       "ザンギョウ"
     ],
     "kunyomi": [],
-    "meaning": "Lembur",
-    "level": "N4+"
+    "meaning": "Lembur"
   },
   {
     "id": 352,
@@ -4098,8 +3421,7 @@
       "キュウ"
     ],
     "kunyomi": [],
-    "meaning": "Pasokan / Gaji",
-    "level": "N4+"
+    "meaning": "Pasokan / Gaji"
   },
   {
     "id": 353,
@@ -4108,52 +3430,7 @@
       "イ"
     ],
     "kunyomi": [],
-    "meaning": "Dengan / Sejak",
-    "level": "N4+"
-  },
-  {
-    "id": 354,
-    "kanji": "賞",
-    "onyomi": [
-      "ショウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Penghargaan / Bonus",
-    "level": "N4+"
-  },
-  {
-    "id": 355,
-    "kanji": "与",
-    "onyomi": [
-      "ヨ"
-    ],
-    "kunyomi": [
-      "あた(える)"
-    ],
-    "meaning": "Memberikan",
-    "level": "N4+"
-  },
-  {
-    "id": 356,
-    "kanji": "税",
-    "onyomi": [
-      "ゼイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Pajak",
-    "level": "N4+"
-  },
-  {
-    "id": 357,
-    "kanji": "保",
-    "onyomi": [
-      "ホ"
-    ],
-    "kunyomi": [
-      "たも(つ)"
-    ],
-    "meaning": "Menjaga / Jaminan",
-    "level": "N4+"
+    "meaning": "Dengan / Sejak"
   },
   {
     "id": 358,
@@ -4164,8 +3441,7 @@
     "kunyomi": [
       "すす(む)"
     ],
-    "meaning": "Maju",
-    "level": "N4+"
+    "meaning": "Maju"
   },
   {
     "id": 359,
@@ -4174,8 +3450,7 @@
       "ネンキン"
     ],
     "kunyomi": [],
-    "meaning": "Uang pensiun",
-    "level": "N4+"
+    "meaning": "Uang pensiun"
   },
   {
     "id": 360,
@@ -4186,54 +3461,7 @@
     "kunyomi": [
       "た(める)"
     ],
-    "meaning": "Menyimpan / Menabung",
-    "level": "N4+"
-  },
-  {
-    "id": 361,
-    "kanji": "蓄",
-    "onyomi": [
-      "チク"
-    ],
-    "kunyomi": [
-      "たくわ(える)"
-    ],
-    "meaning": "Menimbun / Tabungan",
-    "level": "N4+"
-  },
-  {
-    "id": 362,
-    "kanji": "費",
-    "onyomi": [
-      "ヒ"
-    ],
-    "kunyomi": [
-      "つい(やす)"
-    ],
-    "meaning": "Pengeluaran / Biaya",
-    "level": "N4+"
-  },
-  {
-    "id": 363,
-    "kanji": "領",
-    "onyomi": [
-      "リョウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Wilayah / Menerima (Kuitansi)",
-    "level": "N4+"
-  },
-  {
-    "id": 364,
-    "kanji": "収",
-    "onyomi": [
-      "シュウ"
-    ],
-    "kunyomi": [
-      "おさ(める)"
-    ],
-    "meaning": "Pendapatan / Mengumpulkan",
-    "level": "N4+"
+    "meaning": "Menyimpan / Menabung"
   },
   {
     "id": 365,
@@ -4242,8 +3470,7 @@
       "ショウ"
     ],
     "kunyomi": [],
-    "meaning": "Bukti / Sertifikat",
-    "level": "N4+"
+    "meaning": "Bukti / Sertifikat"
   },
   {
     "id": 366,
@@ -4252,52 +3479,7 @@
       "ケン"
     ],
     "kunyomi": [],
-    "meaning": "Tiket / Kupon",
-    "level": "N4+"
-  },
-  {
-    "id": 367,
-    "kanji": "旅券",
-    "onyomi": [
-      "リョケン"
-    ],
-    "kunyomi": [],
-    "meaning": "Paspor",
-    "level": "N4+"
-  },
-  {
-    "id": 368,
-    "kanji": "査証",
-    "onyomi": [
-      "サショウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Visa",
-    "level": "N4+"
-  },
-  {
-    "id": 369,
-    "kanji": "滞",
-    "onyomi": [
-      "タイ"
-    ],
-    "kunyomi": [
-      "とどこお(る)"
-    ],
-    "meaning": "Tinggal / Tertahan",
-    "level": "N4+"
-  },
-  {
-    "id": 370,
-    "kanji": "在",
-    "onyomi": [
-      "ザイ"
-    ],
-    "kunyomi": [
-      "あ(る)"
-    ],
-    "meaning": "Berada / Tinggal",
-    "level": "N4+"
+    "meaning": "Tiket / Kupon"
   },
   {
     "id": 371,
@@ -4308,18 +3490,7 @@
     "kunyomi": [
       "と(める)"
     ],
-    "meaning": "Tinggal sementara",
-    "level": "N4+"
-  },
-  {
-    "id": 372,
-    "kanji": "資",
-    "onyomi": [
-      "シ"
-    ],
-    "kunyomi": [],
-    "meaning": "Sumber daya / Modal",
-    "level": "N4+"
+    "meaning": "Tinggal sementara"
   },
   {
     "id": 373,
@@ -4328,8 +3499,7 @@
       "カク"
     ],
     "kunyomi": [],
-    "meaning": "Status / Kualifikasi",
-    "level": "N4+"
+    "meaning": "Status / Kualifikasi"
   },
   {
     "id": 374,
@@ -4340,21 +3510,7 @@
     "kunyomi": [
       "もう(す)"
     ],
-    "meaning": "Mengajukan / Berkata",
-    "level": "N4+"
-  },
-  {
-    "id": 375,
-    "kanji": "請",
-    "onyomi": [
-      "セイ"
-    ],
-    "kunyomi": [
-      "こ(う)",
-      "う(ける)"
-    ],
-    "meaning": "Memohon",
-    "level": "N4+"
+    "meaning": "Mengajukan / Berkata"
   },
   {
     "id": 376,
@@ -4365,40 +3521,7 @@
     "kunyomi": [
       "と(く)"
     ],
-    "meaning": "Menjelaskan",
-    "level": "N4+"
-  },
-  {
-    "id": 377,
-    "kanji": "済",
-    "onyomi": [
-      "サイ"
-    ],
-    "kunyomi": [
-      "す(む)"
-    ],
-    "meaning": "Lunas / Selesai (Urusan)",
-    "level": "N4+"
-  },
-  {
-    "id": 378,
-    "kanji": "完",
-    "onyomi": [
-      "カン"
-    ],
-    "kunyomi": [],
-    "meaning": "Sempurna / Rampung",
-    "level": "N4+"
-  },
-  {
-    "id": 379,
-    "kanji": "了",
-    "onyomi": [
-      "リョウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Tuntas / Paham",
-    "level": "N4+"
+    "meaning": "Menjelaskan"
   },
   {
     "id": 380,
@@ -4409,8 +3532,7 @@
     "kunyomi": [
       "つづ(く)"
     ],
-    "meaning": "Berlanjut",
-    "level": "N4+"
+    "meaning": "Berlanjut"
   },
   {
     "id": 381,
@@ -4421,18 +3543,7 @@
     "kunyomi": [
       "ことわ(る)"
     ],
-    "meaning": "Menolak / Memutus",
-    "level": "N4+"
-  },
-  {
-    "id": 382,
-    "kanji": "賛",
-    "onyomi": [
-      "サン"
-    ],
-    "kunyomi": [],
-    "meaning": "Setuju / Mendukung",
-    "level": "N4+"
+    "meaning": "Menolak / Memutus"
   },
   {
     "id": 383,
@@ -4443,8 +3554,7 @@
     "kunyomi": [
       "な(る)"
     ],
-    "meaning": "Menjadi / Berhasil",
-    "level": "N4+"
+    "meaning": "Menjadi / Berhasil"
   },
   {
     "id": 384,
@@ -4453,18 +3563,7 @@
       "ハン"
     ],
     "kunyomi": [],
-    "meaning": "Berlawanan",
-    "level": "N4+"
-  },
-  {
-    "id": 385,
-    "kanji": "対",
-    "onyomi": [
-      "タイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Terhadap / Pasangan",
-    "level": "N4+"
+    "meaning": "Berlawanan"
   },
   {
     "id": 386,
@@ -4475,8 +3574,7 @@
     "kunyomi": [
       "くら(べる)"
     ],
-    "meaning": "Membandingkan",
-    "level": "N4+"
+    "meaning": "Membandingkan"
   },
   {
     "id": 387,
@@ -4487,8 +3585,7 @@
     "kunyomi": [
       "に(る)"
     ],
-    "meaning": "Mirip",
-    "level": "N4+"
+    "meaning": "Mirip"
   },
   {
     "id": 388,
@@ -4501,18 +3598,7 @@
       "か(わる)",
       "よ"
     ],
-    "meaning": "Zaman / Ganti / Biaya",
-    "level": "N4+"
-  },
-  {
-    "id": 389,
-    "kanji": "適",
-    "onyomi": [
-      "テキ"
-    ],
-    "kunyomi": [],
-    "meaning": "Cocok / Sesuai",
-    "level": "N4+"
+    "meaning": "Zaman / Ganti / Biaya"
   },
   {
     "id": 390,
@@ -4523,8 +3609,7 @@
     "kunyomi": [
       "あ(たる)"
     ],
-    "meaning": "Mengenai / Benar-benar",
-    "level": "N4+"
+    "meaning": "Mengenai / Benar-benar"
   },
   {
     "id": 391,
@@ -4534,28 +3619,7 @@
       "ネン"
     ],
     "kunyomi": [],
-    "meaning": "Alami / Begitu",
-    "level": "N4+"
-  },
-  {
-    "id": 392,
-    "kanji": "態",
-    "onyomi": [
-      "タイ"
-    ],
-    "kunyomi": [],
-    "meaning": "Kondisi / Sikap",
-    "level": "N4+"
-  },
-  {
-    "id": 393,
-    "kanji": "況",
-    "onyomi": [
-      "キョウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Situasi",
-    "level": "N4+"
+    "meaning": "Alami / Begitu"
   },
   {
     "id": 394,
@@ -4564,8 +3628,7 @@
       "ジョウ"
     ],
     "kunyomi": [],
-    "meaning": "Keadaan / Surat",
-    "level": "N4+"
+    "meaning": "Keadaan / Surat"
   },
   {
     "id": 395,
@@ -4574,68 +3637,34 @@
       "リユウ"
     ],
     "kunyomi": [],
-    "meaning": "Alasan",
-    "level": "N4+"
+    "meaning": "Alasan"
   },
   {
     "id": 396,
-    "kanji": "原",
+    "kanji": "原因",
     "onyomi": [
-      "ゲン"
+      "ゲンイン"
     ],
-    "kunyomi": [
-      "はら"
-    ],
-    "meaning": "Asal / Padang",
-    "level": "N4+"
-  },
-  {
-    "id": 397,
-    "kanji": "因",
-    "onyomi": [
-      "イン"
-    ],
-    "kunyomi": [
-      "よ(る)"
-    ],
-    "meaning": "Penyebab",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Penyebab"
   },
   {
     "id": 398,
-    "kanji": "結",
+    "kanji": "結婚",
     "onyomi": [
-      "ケツ"
+      "ケッコン"
     ],
-    "kunyomi": [
-      "むす(ぶ)"
-    ],
-    "meaning": "Mengikat / Hasil",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Menikah"
   },
   {
     "id": 399,
-    "kanji": "果",
+    "kanji": "結果",
     "onyomi": [
-      "カ"
+      "ケッカ"
     ],
-    "kunyomi": [
-      "は(たす)"
-    ],
-    "meaning": "Buah / Hasil",
-    "level": "N4+"
-  },
-  {
-    "id": 400,
-    "kanji": "積",
-    "onyomi": [
-      "セキ"
-    ],
-    "kunyomi": [
-      "つ(む)"
-    ],
-    "meaning": "Menumpuk / Luas",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Hasil"
   },
   {
     "id": 401,
@@ -4646,8 +3675,7 @@
     "kunyomi": [
       "き(める)"
     ],
-    "meaning": "Memutuskan",
-    "level": "N4+"
+    "meaning": "Memutuskan"
   },
   {
     "id": 402,
@@ -4658,8 +3686,7 @@
     "kunyomi": [
       "みじか(い)"
     ],
-    "meaning": "Pendek",
-    "level": "N4+"
+    "meaning": "Pendek"
   },
   {
     "id": 403,
@@ -4670,32 +3697,16 @@
     "kunyomi": [
       "えら(ぶ)"
     ],
-    "meaning": "Memilih",
-    "level": "N4+"
+    "meaning": "Memilih"
   },
   {
     "id": 404,
-    "kanji": "変",
+    "kanji": "変化",
     "onyomi": [
-      "ヘン"
+      "ヘンカ"
     ],
-    "kunyomi": [
-      "か(わる)"
-    ],
-    "meaning": "Berubah / Aneh",
-    "level": "N4+"
-  },
-  {
-    "id": 405,
-    "kanji": "化",
-    "onyomi": [
-      "カ"
-    ],
-    "kunyomi": [
-      "ば(ける)"
-    ],
-    "meaning": "Berubah bentuk",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Perubahan"
   },
   {
     "id": 406,
@@ -4706,42 +3717,7 @@
     "kunyomi": [
       "ひく(い)"
     ],
-    "meaning": "Rendah",
-    "level": "N4+"
-  },
-  {
-    "id": 407,
-    "kanji": "功",
-    "onyomi": [
-      "コウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Jasa / Sukses",
-    "level": "N4+"
-  },
-  {
-    "id": 408,
-    "kanji": "失",
-    "onyomi": [
-      "シツ"
-    ],
-    "kunyomi": [
-      "うしな(う)"
-    ],
-    "meaning": "Kehilangan / Gagal",
-    "level": "N4+"
-  },
-  {
-    "id": 409,
-    "kanji": "敗",
-    "onyomi": [
-      "ハイ"
-    ],
-    "kunyomi": [
-      "やぶ(れる)"
-    ],
-    "meaning": "Kalah / Gagal",
-    "level": "N4+"
+    "meaning": "Rendah"
   },
   {
     "id": 410,
@@ -4752,8 +3728,7 @@
     "kunyomi": [
       "か(つ)"
     ],
-    "meaning": "Menang",
-    "level": "N4+"
+    "meaning": "Menang"
   },
   {
     "id": 411,
@@ -4765,8 +3740,7 @@
       "ま(ける)",
       "お(う)"
     ],
-    "meaning": "Kalah / Menanggung",
-    "level": "N4+"
+    "meaning": "Kalah / Menanggung"
   },
   {
     "id": 412,
@@ -4777,8 +3751,7 @@
     "kunyomi": [
       "かなら(ず)"
     ],
-    "meaning": "Pasti / Wajib",
-    "level": "N4+"
+    "meaning": "Pasti / Wajib"
   },
   {
     "id": 413,
@@ -4789,8 +3762,7 @@
     "kunyomi": [
       "い(る)"
     ],
-    "meaning": "Perlu / Penting",
-    "level": "N4+"
+    "meaning": "Perlu / Penting"
   },
   {
     "id": 414,
@@ -4800,8 +3772,7 @@
       "ジ"
     ],
     "kunyomi": [],
-    "meaning": "Tanah / Bumi",
-    "level": "N4+"
+    "meaning": "Tanah / Bumi"
   },
   {
     "id": 415,
@@ -4810,8 +3781,7 @@
       "タイセツ"
     ],
     "kunyomi": [],
-    "meaning": "Penting / Berharga",
-    "level": "N4+"
+    "meaning": "Penting / Berharga"
   },
   {
     "id": 416,
@@ -4820,8 +3790,7 @@
       "トクベツ"
     ],
     "kunyomi": [],
-    "meaning": "Spesial / Khusus",
-    "level": "N4+"
+    "meaning": "Spesial / Khusus"
   },
   {
     "id": 417,
@@ -4832,8 +3801,7 @@
     "kunyomi": [
       "わか(れる)"
     ],
-    "meaning": "Berpisah / Lain",
-    "level": "N4+"
+    "meaning": "Berpisah / Lain"
   },
   {
     "id": 418,
@@ -4842,8 +3810,7 @@
       "フ"
     ],
     "kunyomi": [],
-    "meaning": "Umum / Biasa",
-    "level": "N4+"
+    "meaning": "Umum / Biasa"
   },
   {
     "id": 419,
@@ -4855,78 +3822,34 @@
       "とお(る)",
       "かよ(う)"
     ],
-    "meaning": "Melintas / Pulang-pergi",
-    "level": "N4+"
+    "meaning": "Melintas / Pulang-pergi"
   },
   {
     "id": 420,
-    "kanji": "連",
+    "kanji": "連絡",
     "onyomi": [
-      "レン"
+      "レンラク"
     ],
-    "kunyomi": [
-      "つ(れる)"
-    ],
-    "meaning": "Menghubungkan / Mengajak",
-    "level": "N4+"
-  },
-  {
-    "id": 421,
-    "kanji": "絡",
-    "onyomi": [
-      "ラク"
-    ],
-    "kunyomi": [
-      "から(む)"
-    ],
-    "meaning": "Terhubung / Kontak",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Menghubungi"
   },
   {
     "id": 422,
-    "kanji": "報",
+    "kanji": "報告",
     "onyomi": [
-      "ホウ"
+      "ホウコク"
     ],
-    "kunyomi": [
-      "むく(いる)"
-    ],
-    "meaning": "Laporan / Kabar",
-    "level": "N4+"
-  },
-  {
-    "id": 423,
-    "kanji": "告",
-    "onyomi": [
-      "コク"
-    ],
-    "kunyomi": [
-      "つ(げる)"
-    ],
-    "meaning": "Memberitahu",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Laporan"
   },
   {
     "id": 424,
-    "kanji": "相",
+    "kanji": "相談",
     "onyomi": [
-      "ソウ"
-    ],
-    "kunyomi": [
-      "あい"
-    ],
-    "meaning": "Saling / Konsultasi",
-    "level": "N4+"
-  },
-  {
-    "id": 425,
-    "kanji": "談",
-    "onyomi": [
-      "ダン"
+      "ソウダン"
     ],
     "kunyomi": [],
-    "meaning": "Berbicara / Diskusi",
-    "level": "N4+"
+    "meaning": "Diskusi"
   },
   {
     "id": 426,
@@ -4937,8 +3860,7 @@
     "kunyomi": [
       "たの(む)"
     ],
-    "meaning": "Meminta / Mengandalkan",
-    "level": "N4+"
+    "meaning": "Meminta / Mengandalkan"
   },
   {
     "id": 427,
@@ -4949,42 +3871,16 @@
     "kunyomi": [
       "たす(ける)"
     ],
-    "meaning": "Menolong",
-    "level": "N4+"
-  },
-  {
-    "id": 428,
-    "kanji": "協",
-    "onyomi": [
-      "キョウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Kerja sama",
-    "level": "N4+"
+    "meaning": "Menolong"
   },
   {
     "id": 429,
-    "kanji": "参",
+    "kanji": "参加",
     "onyomi": [
-      "サン"
+      "サンカ"
     ],
-    "kunyomi": [
-      "まい(る)"
-    ],
-    "meaning": "Ikut serta / Berkunjung",
-    "level": "N4+"
-  },
-  {
-    "id": 430,
-    "kanji": "加",
-    "onyomi": [
-      "カ"
-    ],
-    "kunyomi": [
-      "くわ(える)"
-    ],
-    "meaning": "Menambah / Bergabung",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Ikut serta"
   },
   {
     "id": 431,
@@ -4995,8 +3891,7 @@
     "kunyomi": [
       "へ(る)"
     ],
-    "meaning": "Berkurang",
-    "level": "N4+"
+    "meaning": "Berkurang"
   },
   {
     "id": 432,
@@ -5007,8 +3902,7 @@
     "kunyomi": [
       "ふ(える)"
     ],
-    "meaning": "Bertambah",
-    "level": "N4+"
+    "meaning": "Bertambah"
   },
   {
     "id": 433,
@@ -5019,55 +3913,16 @@
     "kunyomi": [
       "のこ(る)"
     ],
-    "meaning": "Tersisa",
-    "level": "N4+"
-  },
-  {
-    "id": 434,
-    "kanji": "余",
-    "onyomi": [
-      "ヨ"
-    ],
-    "kunyomi": [
-      "あま(る)"
-    ],
-    "meaning": "Berlebih",
-    "level": "N4+"
-  },
-  {
-    "id": 435,
-    "kanji": "満",
-    "onyomi": [
-      "マン"
-    ],
-    "kunyomi": [
-      "み(ちる)"
-    ],
-    "meaning": "Penuh",
-    "level": "N4+"
-  },
-  {
-    "id": 436,
-    "kanji": "有",
-    "onyomi": [
-      "ユウ",
-      "ウ"
-    ],
-    "kunyomi": [
-      "あ(る)"
-    ],
-    "meaning": "Ada / Memiliki",
-    "level": "N4+"
+    "meaning": "Tersisa"
   },
   {
     "id": 437,
-    "kanji": "込",
+    "kanji": "申し込む",
     "onyomi": [],
     "kunyomi": [
-      "こ(む)"
+      "もうしこむ"
     ],
-    "meaning": "Padat / Masuk ke dalam",
-    "level": "N4+"
+    "meaning": "Mendaftar"
   },
   {
     "id": 438,
@@ -5078,8 +3933,7 @@
     "kunyomi": [
       "ま(ざる)"
     ],
-    "meaning": "Bercampur / Macet",
-    "level": "N4+"
+    "meaning": "Bercampur / Macet"
   },
   {
     "id": 439,
@@ -5090,20 +3944,7 @@
     "kunyomi": [
       "しず(か)"
     ],
-    "meaning": "Tenang / Sepi",
-    "level": "N4+"
-  },
-  {
-    "id": 440,
-    "kanji": "騒",
-    "onyomi": [
-      "ソウ"
-    ],
-    "kunyomi": [
-      "さわ(ぐ)"
-    ],
-    "meaning": "Berisik / Ribut",
-    "level": "N4+"
+    "meaning": "Tenang / Sepi"
   },
   {
     "id": 441,
@@ -5114,20 +3955,7 @@
     "kunyomi": [
       "いそが(しい)"
     ],
-    "meaning": "Sibuk",
-    "level": "N4+"
-  },
-  {
-    "id": 442,
-    "kanji": "暇",
-    "onyomi": [
-      "カ"
-    ],
-    "kunyomi": [
-      "ひま"
-    ],
-    "meaning": "Waktu luang",
-    "level": "N4+"
+    "meaning": "Sibuk"
   },
   {
     "id": 443,
@@ -5138,8 +3966,7 @@
     "kunyomi": [
       "つか(れる)"
     ],
-    "meaning": "Lelah",
-    "level": "N4+"
+    "meaning": "Lelah"
   },
   {
     "id": 444,
@@ -5150,8 +3977,7 @@
     "kunyomi": [
       "いた(い)"
     ],
-    "meaning": "Nyeri / Sakit",
-    "level": "N4+"
+    "meaning": "Nyeri / Sakit"
   },
   {
     "id": 445,
@@ -5162,8 +3988,7 @@
     "kunyomi": [
       "あつ(い)"
     ],
-    "meaning": "Demam / Panas (Benda)",
-    "level": "N4+"
+    "meaning": "Demam / Panas (Benda)"
   },
   {
     "id": 446,
@@ -5175,8 +4000,7 @@
       "つめ(たい)",
       "ひ(える)"
     ],
-    "meaning": "Dingin (Benda)",
-    "level": "N4+"
+    "meaning": "Dingin (Benda)"
   },
   {
     "id": 447,
@@ -5187,8 +4011,7 @@
     "kunyomi": [
       "あたた(かい)"
     ],
-    "meaning": "Suhu / Hangat (Benda)",
-    "level": "N4+"
+    "meaning": "Suhu / Hangat (Benda)"
   },
   {
     "id": 448,
@@ -5199,32 +4022,16 @@
     "kunyomi": [
       "たび"
     ],
-    "meaning": "Derajat / Kali",
-    "level": "N4+"
+    "meaning": "Derajat / Kali"
   },
   {
     "id": 449,
-    "kanji": "計",
+    "kanji": "時計",
     "onyomi": [
-      "ケイ"
+      "トケイ"
     ],
-    "kunyomi": [
-      "はか(る)"
-    ],
-    "meaning": "Mengukur / Rencana",
-    "level": "N4+"
-  },
-  {
-    "id": 450,
-    "kanji": "測",
-    "onyomi": [
-      "ソク"
-    ],
-    "kunyomi": [
-      "はか(る)"
-    ],
-    "meaning": "Mengukur (Ukuran/jarak)",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Jam"
   },
   {
     "id": 451,
@@ -5235,18 +4042,7 @@
     "kunyomi": [
       "はか(る)"
     ],
-    "meaning": "Kuantitas / Jumlah",
-    "level": "N4+"
-  },
-  {
-    "id": 452,
-    "kanji": "質",
-    "onyomi": [
-      "シツ"
-    ],
-    "kunyomi": [],
-    "meaning": "Kualitas / Sifat",
-    "level": "N4+"
+    "meaning": "Kuantitas / Jumlah"
   },
   {
     "id": 453,
@@ -5258,28 +4054,16 @@
       "かず",
       "かぞ(える)"
     ],
-    "meaning": "Angka / Menghitung",
-    "level": "N4+"
+    "meaning": "Angka / Menghitung"
   },
   {
     "id": 454,
-    "kanji": "番",
+    "kanji": "番号",
     "onyomi": [
-      "バン"
+      "バンゴウ"
     ],
     "kunyomi": [],
-    "meaning": "Nomor / Giliran",
-    "level": "N4+"
-  },
-  {
-    "id": 455,
-    "kanji": "号",
-    "onyomi": [
-      "ゴウ"
-    ],
-    "kunyomi": [],
-    "meaning": "Nomor / Tanda",
-    "level": "N4+"
+    "meaning": "Nomor"
   },
   {
     "id": 456,
@@ -5288,20 +4072,16 @@
       "ダイ"
     ],
     "kunyomi": [],
-    "meaning": "Urutan ke-",
-    "level": "N4+"
+    "meaning": "Urutan ke-"
   },
   {
     "id": 457,
-    "kanji": "最",
+    "kanji": "最近",
     "onyomi": [
-      "サイ"
+      "サイキン"
     ],
-    "kunyomi": [
-      "もっと(も)"
-    ],
-    "meaning": "Paling",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Akhir-akhir ini"
   },
   {
     "id": 458,
@@ -5313,8 +4093,7 @@
       "はじ(め)",
       "はつ"
     ],
-    "meaning": "Pertama kali",
-    "level": "N4+"
+    "meaning": "Pertama kali"
   },
   {
     "id": 459,
@@ -5325,8 +4104,7 @@
     "kunyomi": [
       "つぎ"
     ],
-    "meaning": "Berikutnya",
-    "level": "N4+"
+    "meaning": "Berikutnya"
   },
   {
     "id": 460,
@@ -5335,76 +4113,34 @@
       "サイゴ"
     ],
     "kunyomi": [],
-    "meaning": "Terakhir",
-    "level": "N4+"
+    "meaning": "Terakhir"
   },
   {
     "id": 461,
-    "kanji": "順",
+    "kanji": "順番",
     "onyomi": [
-      "ジュン"
+      "ジュンバン"
     ],
     "kunyomi": [],
-    "meaning": "Urutan",
-    "level": "N4+"
+    "meaning": "Urutan"
   },
   {
     "id": 462,
-    "kanji": "用",
+    "kanji": "用意",
     "onyomi": [
-      "ヨウ"
-    ],
-    "kunyomi": [
-      "もち(いる)"
-    ],
-    "meaning": "Keperluan / Memakai",
-    "level": "N4+"
-  },
-  {
-    "id": 463,
-    "kanji": "調",
-    "onyomi": [
-      "チョウ"
-    ],
-    "kunyomi": [
-      "しら(べる)"
-    ],
-    "meaning": "Memeriksa / Nada",
-    "level": "N4+"
-  },
-  {
-    "id": 464,
-    "kanji": "査",
-    "onyomi": [
-      "サ"
+      "ヨウイ"
     ],
     "kunyomi": [],
-    "meaning": "Investigasi / Cek",
-    "level": "N4+"
+    "meaning": "Persiapan / Menyiapkan"
   },
   {
     "id": 465,
-    "kanji": "確",
+    "kanji": "確認",
     "onyomi": [
-      "カク"
+      "カクニン"
     ],
-    "kunyomi": [
-      "たし(か)"
-    ],
-    "meaning": "Pasti / Memastikan",
-    "level": "N4+"
-  },
-  {
-    "id": 466,
-    "kanji": "認",
-    "onyomi": [
-      "ニン"
-    ],
-    "kunyomi": [
-      "みと(める)"
-    ],
-    "meaning": "Mengakui / Konfirmasi",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Konfirmasi / Memastikan"
   },
   {
     "id": 467,
@@ -5415,8 +4151,7 @@
     "kunyomi": [
       "おぼ(える)"
     ],
-    "meaning": "Mengingat",
-    "level": "N4+"
+    "meaning": "Mengingat"
   },
   {
     "id": 468,
@@ -5427,8 +4162,7 @@
     "kunyomi": [
       "わす(れる)"
     ],
-    "meaning": "Lupa",
-    "level": "N4+"
+    "meaning": "Lupa"
   },
   {
     "id": 469,
@@ -5439,18 +4173,7 @@
     "kunyomi": [
       "しる(す)"
     ],
-    "meaning": "Mencatat",
-    "level": "N4+"
-  },
-  {
-    "id": 470,
-    "kanji": "録",
-    "onyomi": [
-      "ロク"
-    ],
-    "kunyomi": [],
-    "meaning": "Merekam / Catatan",
-    "level": "N4+"
+    "meaning": "Mencatat"
   },
   {
     "id": 471,
@@ -5461,8 +4184,7 @@
     "kunyomi": [
       "しるし"
     ],
-    "meaning": "Stempel / Tanda",
-    "level": "N4+"
+    "meaning": "Stempel / Tanda"
   },
   {
     "id": 472,
@@ -5473,8 +4195,7 @@
     "kunyomi": [
       "お(す)"
     ],
-    "meaning": "Menekan / Mengecap",
-    "level": "N4+"
+    "meaning": "Menekan / Mengecap"
   },
   {
     "id": 473,
@@ -5485,8 +4206,7 @@
     "kunyomi": [
       "ひ(く)"
     ],
-    "meaning": "Menarik / Mengurangi",
-    "level": "N4+"
+    "meaning": "Menarik / Mengurangi"
   },
   {
     "id": 474,
@@ -5497,20 +4217,7 @@
     "kunyomi": [
       "ぬ(く)"
     ],
-    "meaning": "Mencabut / Melewati",
-    "level": "N4+"
-  },
-  {
-    "id": 475,
-    "kanji": "差",
-    "onyomi": [
-      "サ"
-    ],
-    "kunyomi": [
-      "さ(す)"
-    ],
-    "meaning": "Perbedaan / Menyisipkan",
-    "level": "N4+"
+    "meaning": "Mencabut / Melewati"
   },
   {
     "id": 476,
@@ -5521,20 +4228,7 @@
     "kunyomi": [
       "か(える)"
     ],
-    "meaning": "Menukar (Barang/Uang)",
-    "level": "N4+"
-  },
-  {
-    "id": 477,
-    "kanji": "替",
-    "onyomi": [
-      "タイ"
-    ],
-    "kunyomi": [
-      "か(える)"
-    ],
-    "meaning": "Mengganti (Cadangan/Ganti)",
-    "level": "N4+"
+    "meaning": "Menukar (Barang/Uang)"
   },
   {
     "id": 478,
@@ -5543,8 +4237,7 @@
       "シュウリ"
     ],
     "kunyomi": [],
-    "meaning": "Perbaikan / Servis",
-    "level": "N4+"
+    "meaning": "Perbaikan / Servis"
   },
   {
     "id": 479,
@@ -5553,8 +4246,7 @@
       "コショウ"
     ],
     "kunyomi": [],
-    "meaning": "Kerusakan (Mesin)",
-    "level": "N4+"
+    "meaning": "Kerusakan (Mesin)"
   },
   {
     "id": 480,
@@ -5563,8 +4255,7 @@
       "サク"
     ],
     "kunyomi": [],
-    "meaning": "Kemarin / Yang lalu",
-    "level": "N4+"
+    "meaning": "Kemarin / Yang lalu"
   },
   {
     "id": 481,
@@ -5573,119 +4264,34 @@
       "ジコ"
     ],
     "kunyomi": [],
-    "meaning": "Kecelakaan",
-    "level": "N4+"
+    "meaning": "Kecelakaan"
   },
   {
     "id": 482,
-    "kanji": "災",
+    "kanji": "災害",
     "onyomi": [
-      "サイ"
-    ],
-    "kunyomi": [
-      "わざわ(い)"
-    ],
-    "meaning": "Bencana",
-    "level": "N4+"
-  },
-  {
-    "id": 483,
-    "kanji": "害",
-    "onyomi": [
-      "ガイ"
+      "サイガイ"
     ],
     "kunyomi": [],
-    "meaning": "Kerugian / Bahaya",
-    "level": "N4+"
+    "meaning": "Bencana / Bencana alam"
   },
   {
     "id": 484,
-    "kanji": "避",
+    "kanji": "避難",
     "onyomi": [
-      "ヒ"
+      "ヒナン"
     ],
-    "kunyomi": [
-      "さ(ける)"
-    ],
-    "meaning": "Menghindari / Mengungsi",
-    "level": "N4+"
-  },
-  {
-    "id": 485,
-    "kanji": "難",
-    "onyomi": [
-      "ナン"
-    ],
-    "kunyomi": [
-      "むずか(しい)"
-    ],
-    "meaning": "Sulit / Kesulitan",
-    "level": "N4+"
-  },
-  {
-    "id": 486,
-    "kanji": "易",
-    "onyomi": [
-      "イ",
-      "エキ"
-    ],
-    "kunyomi": [
-      "やさ(しい)"
-    ],
-    "meaning": "Mudah",
-    "level": "N4+"
+    "kunyomi": [],
+    "meaning": "Evakuasi / Mengungsi"
   },
   {
     "id": 487,
-    "kanji": "簡",
+    "kanji": "簡単",
     "onyomi": [
-      "カン"
+      "カンタン"
     ],
     "kunyomi": [],
-    "meaning": "Sederhana",
-    "level": "N4+"
-  },
-  {
-    "id": 488,
-    "kanji": "単",
-    "onyomi": [
-      "タン"
-    ],
-    "kunyomi": [],
-    "meaning": "Tunggal / Sederhana",
-    "level": "N4+"
-  },
-  {
-    "id": 489,
-    "kanji": "複",
-    "onyomi": [
-      "フク"
-    ],
-    "kunyomi": [],
-    "meaning": "Ganda / Kompleks",
-    "level": "N4+"
-  },
-  {
-    "id": 490,
-    "kanji": "雑",
-    "onyomi": [
-      "ザツ"
-    ],
-    "kunyomi": [],
-    "meaning": "Campuran / Rumit",
-    "level": "N4+"
-  },
-  {
-    "id": 491,
-    "kanji": "詳",
-    "onyomi": [
-      "ショウ"
-    ],
-    "kunyomi": [
-      "くわ(しい)"
-    ],
-    "meaning": "Detail / Rinci",
-    "level": "N4+"
+    "meaning": "Sederhana / Mudah"
   },
   {
     "id": 492,
@@ -5697,8 +4303,7 @@
       "ほそ(い)",
       "こま(かい)"
     ],
-    "meaning": "Ramping / Halus / Rinci",
-    "level": "N4+"
+    "meaning": "Ramping / Halus / Rinci"
   },
   {
     "id": 493,
@@ -5709,8 +4314,7 @@
     "kunyomi": [
       "ふと(い)"
     ],
-    "meaning": "Gemuk / Tebal",
-    "level": "N4+"
+    "meaning": "Gemuk / Tebal"
   },
   {
     "id": 494,
@@ -5721,8 +4325,7 @@
     "kunyomi": [
       "こ(い)"
     ],
-    "meaning": "Pekat / Kental",
-    "level": "N4+"
+    "meaning": "Pekat / Kental"
   },
   {
     "id": 495,
@@ -5733,8 +4336,7 @@
     "kunyomi": [
       "うす(い)"
     ],
-    "meaning": "Tipis / Encer",
-    "level": "N4+"
+    "meaning": "Tipis / Encer"
   },
   {
     "id": 496,
@@ -5745,8 +4347,7 @@
     "kunyomi": [
       "かた(い)"
     ],
-    "meaning": "Keras / Padat",
-    "level": "N4+"
+    "meaning": "Keras / Padat"
   },
   {
     "id": 497,
@@ -5757,8 +4358,7 @@
     "kunyomi": [
       "やわ(らかい)"
     ],
-    "meaning": "Lunak",
-    "level": "N4+"
+    "meaning": "Lunak"
   },
   {
     "id": 498,
@@ -5769,20 +4369,7 @@
     "kunyomi": [
       "かわ(く)"
     ],
-    "meaning": "Kering",
-    "level": "N4+"
-  },
-  {
-    "id": 499,
-    "kanji": "湿",
-    "onyomi": [
-      "シツ"
-    ],
-    "kunyomi": [
-      "しめ(る)"
-    ],
-    "meaning": "Lembap / Basah",
-    "level": "N4+"
+    "meaning": "Kering"
   },
   {
     "id": 500,
@@ -5793,7 +4380,1704 @@
     "kunyomi": [
       "ゆめ"
     ],
-    "meaning": "Mimpi / Cita-cita",
-    "level": "N4+"
+    "meaning": "Mimpi / Cita-cita"
+  },
+  {
+    "id": 501,
+    "kanji": "島",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "しま"
+    ],
+    "meaning": "Pulau"
+  },
+  {
+    "id": 502,
+    "kanji": "観光地",
+    "onyomi": [
+      "カンコウチ"
+    ],
+    "kunyomi": [],
+    "meaning": "Tempat wisata"
+  },
+  {
+    "id": 503,
+    "kanji": "意味",
+    "onyomi": [
+      "イミ"
+    ],
+    "kunyomi": [],
+    "meaning": "Arti kata"
+  },
+  {
+    "id": 504,
+    "kanji": "経験",
+    "onyomi": [
+      "ケイケン"
+    ],
+    "kunyomi": [],
+    "meaning": "Pengalaman"
+  },
+  {
+    "id": 505,
+    "kanji": "歌手",
+    "onyomi": [
+      "カシュ"
+    ],
+    "kunyomi": [],
+    "meaning": "Penyanyi"
+  },
+  {
+    "id": 506,
+    "kanji": "上手",
+    "onyomi": [
+      "ジョウズ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pandai / Mahir"
+  },
+  {
+    "id": 507,
+    "kanji": "明るい",
+    "onyomi": [],
+    "kunyomi": [
+      "あかるい"
+    ],
+    "meaning": "Terang / Ceria"
+  },
+  {
+    "id": 508,
+    "kanji": "長い",
+    "onyomi": [],
+    "kunyomi": [
+      "ながい"
+    ],
+    "meaning": "Panjang"
+  },
+  {
+    "id": 509,
+    "kanji": "短い",
+    "onyomi": [],
+    "kunyomi": [
+      "みじかい"
+    ],
+    "meaning": "Pendek (Sifat)"
+  },
+  {
+    "id": 510,
+    "kanji": "着る",
+    "onyomi": [],
+    "kunyomi": [
+      "きる"
+    ],
+    "meaning": "Memakai (Pakaian)"
+  },
+  {
+    "id": 511,
+    "kanji": "泣く",
+    "onyomi": [],
+    "kunyomi": [
+      "なく"
+    ],
+    "meaning": "Menangis"
+  },
+  {
+    "id": 512,
+    "kanji": "注文",
+    "onyomi": [
+      "チュウモン"
+    ],
+    "kunyomi": [],
+    "meaning": "Pesanan"
+  },
+  {
+    "id": 513,
+    "kanji": "会計",
+    "onyomi": [
+      "カイケイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kasir / Pembayaran"
+  },
+  {
+    "id": 514,
+    "kanji": "予約",
+    "onyomi": [
+      "ヨヤク"
+    ],
+    "kunyomi": [],
+    "meaning": "Reservasi"
+  },
+  {
+    "id": 515,
+    "kanji": "電話番号",
+    "onyomi": [
+      "デンワバンゴウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Nomor telepon"
+  },
+  {
+    "id": 516,
+    "kanji": "様",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "さま"
+    ],
+    "meaning": "Tuan / Nyonya"
+  },
+  {
+    "id": 517,
+    "kanji": "ご飯",
+    "onyomi": [],
+    "kunyomi": [
+      "ごはん"
+    ],
+    "meaning": "Nasi / Makan"
+  },
+  {
+    "id": 518,
+    "kanji": "牛肉",
+    "onyomi": [
+      "ギュウニク"
+    ],
+    "kunyomi": [],
+    "meaning": "Daging sapi"
+  },
+  {
+    "id": 519,
+    "kanji": "禁煙",
+    "onyomi": [
+      "キンエン"
+    ],
+    "kunyomi": [],
+    "meaning": "Dilarang merokok"
+  },
+  {
+    "id": 520,
+    "kanji": "自由",
+    "onyomi": [
+      "ジユウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Bebas"
+  },
+  {
+    "id": 521,
+    "kanji": "塩",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "しお"
+    ],
+    "meaning": "Garam"
+  },
+  {
+    "id": 522,
+    "kanji": "満足",
+    "onyomi": [
+      "マンゾク"
+    ],
+    "kunyomi": [],
+    "meaning": "Puas"
+  },
+  {
+    "id": 523,
+    "kanji": "焼く",
+    "onyomi": [],
+    "kunyomi": [
+      "やく"
+    ],
+    "meaning": "Membakar / Memanggang"
+  },
+  {
+    "id": 524,
+    "kanji": "入れる",
+    "onyomi": [],
+    "kunyomi": [
+      "いれる"
+    ],
+    "meaning": "Memasukkan"
+  },
+  {
+    "id": 525,
+    "kanji": "自然",
+    "onyomi": [
+      "シゼン"
+    ],
+    "kunyomi": [],
+    "meaning": "Alam"
+  },
+  {
+    "id": 526,
+    "kanji": "交通",
+    "onyomi": [
+      "コウツウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Lalu lintas"
+  },
+  {
+    "id": 527,
+    "kanji": "船",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "ふね"
+    ],
+    "meaning": "Kapal"
+  },
+  {
+    "id": 528,
+    "kanji": "自転車",
+    "onyomi": [
+      "ジテンシャ"
+    ],
+    "kunyomi": [],
+    "meaning": "Sepeda"
+  },
+  {
+    "id": 529,
+    "kanji": "旅館",
+    "onyomi": [
+      "リョカン"
+    ],
+    "kunyomi": [],
+    "meaning": "Penginapan Jepang"
+  },
+  {
+    "id": 530,
+    "kanji": "東京",
+    "onyomi": [
+      "トウキョウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Tokyo"
+  },
+  {
+    "id": 531,
+    "kanji": "計画",
+    "onyomi": [
+      "ケイカク"
+    ],
+    "kunyomi": [],
+    "meaning": "Rencana (Kegiatan)"
+  },
+  {
+    "id": 532,
+    "kanji": "調べる",
+    "onyomi": [],
+    "kunyomi": [
+      "しらべる"
+    ],
+    "meaning": "Memeriksa"
+  },
+  {
+    "id": 533,
+    "kanji": "出発",
+    "onyomi": [
+      "シュッパツ"
+    ],
+    "kunyomi": [],
+    "meaning": "Keberangkatan"
+  },
+  {
+    "id": 534,
+    "kanji": "運転",
+    "onyomi": [
+      "ウンテン"
+    ],
+    "kunyomi": [],
+    "meaning": "Mengemudi"
+  },
+  {
+    "id": 535,
+    "kanji": "指定席",
+    "onyomi": [
+      "シテイセキ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kursi reservasi"
+  },
+  {
+    "id": 536,
+    "kanji": "週末",
+    "onyomi": [
+      "シュウマツ"
+    ],
+    "kunyomi": [],
+    "meaning": "Akhir pekan"
+  },
+  {
+    "id": 537,
+    "kanji": "絵",
+    "onyomi": [
+      "エ",
+      "カイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Gambar / Lukisan"
+  },
+  {
+    "id": 538,
+    "kanji": "泳ぐ",
+    "onyomi": [],
+    "kunyomi": [
+      "およぐ"
+    ],
+    "meaning": "Berenang"
+  },
+  {
+    "id": 539,
+    "kanji": "光る",
+    "onyomi": [],
+    "kunyomi": [
+      "ひかる"
+    ],
+    "meaning": "Bersinar"
+  },
+  {
+    "id": 540,
+    "kanji": "到着",
+    "onyomi": [
+      "トウチャク"
+    ],
+    "kunyomi": [],
+    "meaning": "Kedatangan"
+  },
+  {
+    "id": 541,
+    "kanji": "お知らせ",
+    "onyomi": [],
+    "kunyomi": [
+      "おしらせ"
+    ],
+    "meaning": "Pemberitahuan"
+  },
+  {
+    "id": 542,
+    "kanji": "今月",
+    "onyomi": [
+      "コンゲツ"
+    ],
+    "kunyomi": [],
+    "meaning": "Bulan ini"
+  },
+  {
+    "id": 543,
+    "kanji": "水道",
+    "onyomi": [
+      "スイドウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Saluran air"
+  },
+  {
+    "id": 544,
+    "kanji": "工事",
+    "onyomi": [
+      "コウジ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pekerjaan konstruksi"
+  },
+  {
+    "id": 545,
+    "kanji": "広場",
+    "onyomi": [],
+    "kunyomi": [
+      "ひろば"
+    ],
+    "meaning": "Alun-alun"
+  },
+  {
+    "id": 546,
+    "kanji": "場合",
+    "onyomi": [],
+    "kunyomi": [
+      "ばあい"
+    ],
+    "meaning": "Apabila"
+  },
+  {
+    "id": 547,
+    "kanji": "中止",
+    "onyomi": [
+      "チュウシ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pembatalan"
+  },
+  {
+    "id": 548,
+    "kanji": "条件",
+    "onyomi": [
+      "ジョウケン"
+    ],
+    "kunyomi": [],
+    "meaning": "Syarat"
+  },
+  {
+    "id": 549,
+    "kanji": "以上",
+    "onyomi": [
+      "イジョウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Lebih dari / Di atas"
+  },
+  {
+    "id": 550,
+    "kanji": "開く",
+    "onyomi": [],
+    "kunyomi": [
+      "あく",
+      "ひらく"
+    ],
+    "meaning": "Terbuka / Membuka"
+  },
+  {
+    "id": 551,
+    "kanji": "生産",
+    "onyomi": [
+      "セイサン"
+    ],
+    "kunyomi": [],
+    "meaning": "Produksi"
+  },
+  {
+    "id": 552,
+    "kanji": "来年",
+    "onyomi": [
+      "ライネン"
+    ],
+    "kunyomi": [],
+    "meaning": "Tahun depan"
+  },
+  {
+    "id": 553,
+    "kanji": "会場",
+    "onyomi": [
+      "カイジョウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Tempat acara"
+  },
+  {
+    "id": 554,
+    "kanji": "体験",
+    "onyomi": [
+      "タイケン"
+    ],
+    "kunyomi": [],
+    "meaning": "Pengalaman langsung"
+  },
+  {
+    "id": 555,
+    "kanji": "国際交流",
+    "onyomi": [
+      "コクサイコウリュウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pertukaran internasional"
+  },
+  {
+    "id": 556,
+    "kanji": "禁止",
+    "onyomi": [
+      "キンシ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pelarangan"
+  },
+  {
+    "id": 557,
+    "kanji": "始まる",
+    "onyomi": [],
+    "kunyomi": [
+      "はじまる"
+    ],
+    "meaning": "Dimulai"
+  },
+  {
+    "id": 558,
+    "kanji": "今年",
+    "onyomi": [],
+    "kunyomi": [
+      "ことし"
+    ],
+    "meaning": "Tahun ini"
+  },
+  {
+    "id": 559,
+    "kanji": "昨年",
+    "onyomi": [
+      "サクネン"
+    ],
+    "kunyomi": [],
+    "meaning": "Tahun lalu"
+  },
+  {
+    "id": 560,
+    "kanji": "毎年",
+    "onyomi": [
+      "マイネン"
+    ],
+    "kunyomi": [
+      "まいとし"
+    ],
+    "meaning": "Setiap tahun"
+  },
+  {
+    "id": 561,
+    "kanji": "文化",
+    "onyomi": [
+      "ブンカ"
+    ],
+    "kunyomi": [],
+    "meaning": "Budaya"
+  },
+  {
+    "id": 562,
+    "kanji": "祭り",
+    "onyomi": [],
+    "kunyomi": [
+      "まつり"
+    ],
+    "meaning": "Festival"
+  },
+  {
+    "id": 563,
+    "kanji": "正月",
+    "onyomi": [
+      "ショウガツ"
+    ],
+    "kunyomi": [],
+    "meaning": "Tahun baru"
+  },
+  {
+    "id": 564,
+    "kanji": "式",
+    "onyomi": [
+      "シキ"
+    ],
+    "kunyomi": [],
+    "meaning": "Upacara / Acara"
+  },
+  {
+    "id": 565,
+    "kanji": "大人",
+    "onyomi": [],
+    "kunyomi": [
+      "おとな"
+    ],
+    "meaning": "Orang dewasa"
+  },
+  {
+    "id": 566,
+    "kanji": "米",
+    "onyomi": [
+      "ベイ"
+    ],
+    "kunyomi": [
+      "こめ"
+    ],
+    "meaning": "Beras"
+  },
+  {
+    "id": 567,
+    "kanji": "袋",
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "ふくろ"
+    ],
+    "meaning": "Kantong"
+  },
+  {
+    "id": 568,
+    "kanji": "店長",
+    "onyomi": [
+      "テンチョウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kepala toko"
+  },
+  {
+    "id": 569,
+    "kanji": "店員",
+    "onyomi": [
+      "テンイン"
+    ],
+    "kunyomi": [],
+    "meaning": "Pegawai toko"
+  },
+  {
+    "id": 570,
+    "kanji": "習慣",
+    "onyomi": [
+      "シュウカン"
+    ],
+    "kunyomi": [],
+    "meaning": "Kebiasaan"
+  },
+  {
+    "id": 571,
+    "kanji": "普通",
+    "onyomi": [
+      "フツウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Biasa / Umum"
+  },
+  {
+    "id": 572,
+    "kanji": "怒る",
+    "onyomi": [],
+    "kunyomi": [
+      "おこる"
+    ],
+    "meaning": "Marah"
+  },
+  {
+    "id": 573,
+    "kanji": "入院",
+    "onyomi": [
+      "ニュウイン"
+    ],
+    "kunyomi": [],
+    "meaning": "Rawat inap"
+  },
+  {
+    "id": 574,
+    "kanji": "女性",
+    "onyomi": [
+      "ジョセイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Wanita"
+  },
+  {
+    "id": 575,
+    "kanji": "男性",
+    "onyomi": [
+      "ダンセイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pria"
+  },
+  {
+    "id": 576,
+    "kanji": "急に",
+    "onyomi": [],
+    "kunyomi": [
+      "きゅうに"
+    ],
+    "meaning": "Tiba-tiba"
+  },
+  {
+    "id": 577,
+    "kanji": "営業",
+    "onyomi": [
+      "エイギョウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Berjualan / Operasional"
+  },
+  {
+    "id": 578,
+    "kanji": "案内",
+    "onyomi": [
+      "アンナイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Panduan / Memandu"
+  },
+  {
+    "id": 579,
+    "kanji": "商品",
+    "onyomi": [
+      "ショウヒン"
+    ],
+    "kunyomi": [],
+    "meaning": "Barang dagangan"
+  },
+  {
+    "id": 580,
+    "kanji": "値段",
+    "onyomi": [
+      "ネダン"
+    ],
+    "kunyomi": [],
+    "meaning": "Harga"
+  },
+  {
+    "id": 581,
+    "kanji": "価格",
+    "onyomi": [
+      "カカク"
+    ],
+    "kunyomi": [],
+    "meaning": "Harga (Resmi)"
+  },
+  {
+    "id": 582,
+    "kanji": "消費税",
+    "onyomi": [
+      "ショウヒゼイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pajak konsumsi"
+  },
+  {
+    "id": 583,
+    "kanji": "税別",
+    "onyomi": [
+      "ゼイベツ"
+    ],
+    "kunyomi": [],
+    "meaning": "Belum termasuk pajak"
+  },
+  {
+    "id": 584,
+    "kanji": "親切",
+    "onyomi": [
+      "シンセツ"
+    ],
+    "kunyomi": [],
+    "meaning": "Ramah / Baik hati"
+  },
+  {
+    "id": 585,
+    "kanji": "重い",
+    "onyomi": [],
+    "kunyomi": [
+      "おもい"
+    ],
+    "meaning": "Berat (Benda)"
+  },
+  {
+    "id": 586,
+    "kanji": "変わる",
+    "onyomi": [],
+    "kunyomi": [
+      "かわる"
+    ],
+    "meaning": "Berubah"
+  },
+  {
+    "id": 587,
+    "kanji": "料金",
+    "onyomi": [
+      "リョウキン"
+    ],
+    "kunyomi": [],
+    "meaning": "Tarif"
+  },
+  {
+    "id": 588,
+    "kanji": "図書館",
+    "onyomi": [
+      "トショカン"
+    ],
+    "kunyomi": [],
+    "meaning": "Perpustakaan"
+  },
+  {
+    "id": 589,
+    "kanji": "道具",
+    "onyomi": [
+      "ドウグ"
+    ],
+    "kunyomi": [],
+    "meaning": "Alat / Perkakas"
+  },
+  {
+    "id": 590,
+    "kanji": "閉まる",
+    "onyomi": [],
+    "kunyomi": [
+      "しまる"
+    ],
+    "meaning": "Tertutup"
+  },
+  {
+    "id": 591,
+    "kanji": "利用",
+    "onyomi": [
+      "リヨウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Penggunaan"
+  },
+  {
+    "id": 592,
+    "kanji": "情報",
+    "onyomi": [
+      "ジョウホウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Informasi"
+  },
+  {
+    "id": 593,
+    "kanji": "窓口",
+    "onyomi": [],
+    "kunyomi": [
+      "まどぐち"
+    ],
+    "meaning": "Loket"
+  },
+  {
+    "id": 594,
+    "kanji": "郵便局",
+    "onyomi": [
+      "ユウビンキョク"
+    ],
+    "kunyomi": [],
+    "meaning": "Kantor pos"
+  },
+  {
+    "id": 595,
+    "kanji": "近所",
+    "onyomi": [
+      "キンジョ"
+    ],
+    "kunyomi": [],
+    "meaning": "Lingkungan sekitar"
+  },
+  {
+    "id": 596,
+    "kanji": "自動",
+    "onyomi": [
+      "ジドウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Otomatis"
+  },
+  {
+    "id": 597,
+    "kanji": "入力",
+    "onyomi": [
+      "ニュウリョク"
+    ],
+    "kunyomi": [],
+    "meaning": "Memasukkan data"
+  },
+  {
+    "id": 598,
+    "kanji": "温度",
+    "onyomi": [
+      "オンド"
+    ],
+    "kunyomi": [],
+    "meaning": "Suhu udara"
+  },
+  {
+    "id": 599,
+    "kanji": "危険",
+    "onyomi": [
+      "キケン"
+    ],
+    "kunyomi": [],
+    "meaning": "Risiko / Bahaya"
+  },
+  {
+    "id": 600,
+    "kanji": "種類",
+    "onyomi": [
+      "シュルイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Jenis"
+  },
+  {
+    "id": 601,
+    "kanji": "消す",
+    "onyomi": [],
+    "kunyomi": [
+      "けす"
+    ],
+    "meaning": "Menghapus / Mematikan"
+  },
+  {
+    "id": 602,
+    "kanji": "捨てる",
+    "onyomi": [],
+    "kunyomi": [
+      "すてる"
+    ],
+    "meaning": "Membuang"
+  },
+  {
+    "id": 603,
+    "kanji": "出す",
+    "onyomi": [],
+    "kunyomi": [
+      "だす"
+    ],
+    "meaning": "Mengeluarkan"
+  },
+  {
+    "id": 604,
+    "kanji": "分ける",
+    "onyomi": [],
+    "kunyomi": [
+      "わける"
+    ],
+    "meaning": "Membagi / Memilah"
+  },
+  {
+    "id": 605,
+    "kanji": "燃える",
+    "onyomi": [],
+    "kunyomi": [
+      "もえる"
+    ],
+    "meaning": "Terbakar"
+  },
+  {
+    "id": 606,
+    "kanji": "決める",
+    "onyomi": [],
+    "kunyomi": [
+      "きめる"
+    ],
+    "meaning": "Menentukan"
+  },
+  {
+    "id": 607,
+    "kanji": "設定",
+    "onyomi": [
+      "セッテイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pengaturan"
+  },
+  {
+    "id": 608,
+    "kanji": "地震",
+    "onyomi": [
+      "ジシン"
+    ],
+    "kunyomi": [],
+    "meaning": "Gempa bumi"
+  },
+  {
+    "id": 609,
+    "kanji": "台風",
+    "onyomi": [
+      "タイフウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Topan"
+  },
+  {
+    "id": 610,
+    "kanji": "危ない",
+    "onyomi": [],
+    "kunyomi": [
+      "あぶない"
+    ],
+    "meaning": "Berbahaya"
+  },
+  {
+    "id": 611,
+    "kanji": "心配",
+    "onyomi": [
+      "シンパイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Khawatir"
+  },
+  {
+    "id": 612,
+    "kanji": "進む",
+    "onyomi": [],
+    "kunyomi": [
+      "すすむ"
+    ],
+    "meaning": "Maju (Berjalan)"
+  },
+  {
+    "id": 613,
+    "kanji": "授業",
+    "onyomi": [
+      "ジュギョウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pelajaran"
+  },
+  {
+    "id": 614,
+    "kanji": "問題",
+    "onyomi": [
+      "モンダイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Masalah / Soal"
+  },
+  {
+    "id": 615,
+    "kanji": "大変",
+    "onyomi": [
+      "タイヘン"
+    ],
+    "kunyomi": [],
+    "meaning": "Gawat / Sulit"
+  },
+  {
+    "id": 616,
+    "kanji": "困る",
+    "onyomi": [],
+    "kunyomi": [
+      "こまる"
+    ],
+    "meaning": "Kesulitan / Repot"
+  },
+  {
+    "id": 617,
+    "kanji": "慣れる",
+    "onyomi": [],
+    "kunyomi": [
+      "なれる"
+    ],
+    "meaning": "Terbiasa"
+  },
+  {
+    "id": 618,
+    "kanji": "増える",
+    "onyomi": [],
+    "kunyomi": [
+      "ふえる"
+    ],
+    "meaning": "Meningkat"
+  },
+  {
+    "id": 619,
+    "kanji": "笑う",
+    "onyomi": [],
+    "kunyomi": [
+      "わらう"
+    ],
+    "meaning": "Tertawa"
+  },
+  {
+    "id": 620,
+    "kanji": "苦労",
+    "onyomi": [
+      "クロウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kerja keras / Susah payah"
+  },
+  {
+    "id": 621,
+    "kanji": "希望",
+    "onyomi": [
+      "キボウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Harapan"
+  },
+  {
+    "id": 622,
+    "kanji": "募集",
+    "onyomi": [
+      "ボシュウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Rekrutmen"
+  },
+  {
+    "id": 623,
+    "kanji": "特に",
+    "onyomi": [],
+    "kunyomi": [
+      "とくに"
+    ],
+    "meaning": "Terutama"
+  },
+  {
+    "id": 624,
+    "kanji": "住む",
+    "onyomi": [],
+    "kunyomi": [
+      "すむ"
+    ],
+    "meaning": "Tinggal (Rumah)"
+  },
+  {
+    "id": 625,
+    "kanji": "建てる",
+    "onyomi": [],
+    "kunyomi": [
+      "たてる"
+    ],
+    "meaning": "Mendirikan"
+  },
+  {
+    "id": 626,
+    "kanji": "続ける",
+    "onyomi": [],
+    "kunyomi": [
+      "つづける"
+    ],
+    "meaning": "Melanjutkan"
+  },
+  {
+    "id": 627,
+    "kanji": "役に立つ",
+    "onyomi": [],
+    "kunyomi": [
+      "やくにたつ"
+    ],
+    "meaning": "Berguna"
+  },
+  {
+    "id": 628,
+    "kanji": "卒業",
+    "onyomi": [
+      "ソツギョウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kelulusan"
+  },
+  {
+    "id": 629,
+    "kanji": "留学",
+    "onyomi": [
+      "リュウガク"
+    ],
+    "kunyomi": [],
+    "meaning": "Belajar di luar negeri"
+  },
+  {
+    "id": 630,
+    "kanji": "世界",
+    "onyomi": [
+      "セカイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Dunia"
+  },
+  {
+    "id": 631,
+    "kanji": "主任",
+    "onyomi": [
+      "シュニン"
+    ],
+    "kunyomi": [],
+    "meaning": "Kepala bagian / Pengawas"
+  },
+  {
+    "id": 632,
+    "kanji": "担当",
+    "onyomi": [
+      "タントウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Penanggung jawab"
+  },
+  {
+    "id": 633,
+    "kanji": "呼ぶ",
+    "onyomi": [],
+    "kunyomi": [
+      "よぶ"
+    ],
+    "meaning": "Memanggil"
+  },
+  {
+    "id": 634,
+    "kanji": "都会",
+    "onyomi": [
+      "トカイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kota besar / Perkotaan"
+  },
+  {
+    "id": 635,
+    "kanji": "畑",
+    "onyomi": [],
+    "kunyomi": [
+      "はたけ"
+    ],
+    "meaning": "Ladang / Kebun"
+  },
+  {
+    "id": 636,
+    "kanji": "大勢",
+    "onyomi": [
+      "オオゼイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Banyak orang"
+  },
+  {
+    "id": 637,
+    "kanji": "髪",
+    "onyomi": [
+      "ハツ"
+    ],
+    "kunyomi": [
+      "かみ"
+    ],
+    "meaning": "Rambut"
+  },
+  {
+    "id": 638,
+    "kanji": "座る",
+    "onyomi": [],
+    "kunyomi": [
+      "すわる"
+    ],
+    "meaning": "Duduk"
+  },
+  {
+    "id": 639,
+    "kanji": "恋人",
+    "onyomi": [],
+    "kunyomi": [
+      "こいびと"
+    ],
+    "meaning": "Pacar / Kekasih"
+  },
+  {
+    "id": 640,
+    "kanji": "今度",
+    "onyomi": [
+      "コンド"
+    ],
+    "kunyomi": [],
+    "meaning": "Lain kali / Kali ini"
+  },
+  {
+    "id": 641,
+    "kanji": "交流",
+    "onyomi": [
+      "コウリュウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pertukaran / Interaksi"
+  },
+  {
+    "id": 642,
+    "kanji": "定食",
+    "onyomi": [
+      "テイショク"
+    ],
+    "kunyomi": [],
+    "meaning": "Paket makan"
+  },
+  {
+    "id": 643,
+    "kanji": "平日",
+    "onyomi": [
+      "ヘイジツ"
+    ],
+    "kunyomi": [],
+    "meaning": "Hari kerja"
+  },
+  {
+    "id": 644,
+    "kanji": "座敷",
+    "onyomi": [],
+    "kunyomi": [
+      "ざしき"
+    ],
+    "meaning": "Ruangan tatami"
+  },
+  {
+    "id": 645,
+    "kanji": "次回",
+    "onyomi": [
+      "ジカイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kesempatan berikutnya"
+  },
+  {
+    "id": 646,
+    "kanji": "本物",
+    "onyomi": [],
+    "kunyomi": [
+      "ほんもの"
+    ],
+    "meaning": "Barang asli"
+  },
+  {
+    "id": 647,
+    "kanji": "彼女",
+    "onyomi": [],
+    "kunyomi": [
+      "かのじょ"
+    ],
+    "meaning": "Dia (perempuan) / Pacar wanita"
+  },
+  {
+    "id": 648,
+    "kanji": "看板",
+    "onyomi": [
+      "カンバン"
+    ],
+    "kunyomi": [],
+    "meaning": "Papan nama / Reklame"
+  },
+  {
+    "id": 649,
+    "kanji": "地図",
+    "onyomi": [
+      "チズ"
+    ],
+    "kunyomi": [],
+    "meaning": "Peta"
+  },
+  {
+    "id": 650,
+    "kanji": "皮",
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "かわ"
+    ],
+    "meaning": "Kulit"
+  },
+  {
+    "id": 651,
+    "kanji": "調味料",
+    "onyomi": [
+      "チョウミリョウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Bumbu dapur"
+  },
+  {
+    "id": 652,
+    "kanji": "砂糖",
+    "onyomi": [
+      "サトウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Gula pasir"
+  },
+  {
+    "id": 653,
+    "kanji": "煮る",
+    "onyomi": [],
+    "kunyomi": [
+      "にる"
+    ],
+    "meaning": "Merebus"
+  },
+  {
+    "id": 654,
+    "kanji": "揚げる",
+    "onyomi": [],
+    "kunyomi": [
+      "あげる"
+    ],
+    "meaning": "Menggoreng"
+  },
+  {
+    "id": 655,
+    "kanji": "餃子",
+    "onyomi": [
+      "ギョウザ"
+    ],
+    "kunyomi": [],
+    "meaning": "Gyoza / Pangsit goreng"
+  },
+  {
+    "id": 656,
+    "kanji": "家庭",
+    "onyomi": [
+      "カテイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Rumah tangga"
+  },
+  {
+    "id": 657,
+    "kanji": "豊か",
+    "onyomi": [],
+    "kunyomi": [
+      "ゆたか"
+    ],
+    "meaning": "Kaya / Melimpah"
+  },
+  {
+    "id": 658,
+    "kanji": "暖かい",
+    "onyomi": [],
+    "kunyomi": [
+      "あたたかい"
+    ],
+    "meaning": "Terasa hangat (Cuaca)"
+  },
+  {
+    "id": 659,
+    "kanji": "番組",
+    "onyomi": [
+      "バングミ"
+    ],
+    "kunyomi": [],
+    "meaning": "Acara TV / Radio"
+  },
+  {
+    "id": 660,
+    "kanji": "水族館",
+    "onyomi": [
+      "スイゾクカン"
+    ],
+    "kunyomi": [],
+    "meaning": "Akuarium"
+  },
+  {
+    "id": 661,
+    "kanji": "温泉",
+    "onyomi": [
+      "オンセン"
+    ],
+    "kunyomi": [],
+    "meaning": "Pemandian air panas"
+  },
+  {
+    "id": 662,
+    "kanji": "湖",
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "みずうみ"
+    ],
+    "meaning": "Danau"
+  },
+  {
+    "id": 663,
+    "kanji": "先輩",
+    "onyomi": [
+      "センパイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Senior"
+  },
+  {
+    "id": 664,
+    "kanji": "飛行機",
+    "onyomi": [
+      "ヒコウキ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pesawat terbang"
+  },
+  {
+    "id": 665,
+    "kanji": "電車",
+    "onyomi": [
+      "デンシャ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kereta listrik"
+  },
+  {
+    "id": 666,
+    "kanji": "準備",
+    "onyomi": [
+      "ジュンビ"
+    ],
+    "kunyomi": [],
+    "meaning": "Persiapan"
+  },
+  {
+    "id": 667,
+    "kanji": "手袋",
+    "onyomi": [],
+    "kunyomi": [
+      "てぶくろ"
+    ],
+    "meaning": "Sarung tangan"
+  },
+  {
+    "id": 668,
+    "kanji": "日光",
+    "onyomi": [
+      "ニッコウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Sinar matahari / Nikko"
+  },
+  {
+    "id": 669,
+    "kanji": "並ぶ",
+    "onyomi": [],
+    "kunyomi": [
+      "ならぶ"
+    ],
+    "meaning": "Berbaris / Mengantre"
+  },
+  {
+    "id": 670,
+    "kanji": "美術館",
+    "onyomi": [
+      "ビジュツカン"
+    ],
+    "kunyomi": [],
+    "meaning": "Museum seni"
+  },
+  {
+    "id": 671,
+    "kanji": "日帰り",
+    "onyomi": [],
+    "kunyomi": [
+      "ひがえり"
+    ],
+    "meaning": "Pulang-pergi sehari"
+  },
+  {
+    "id": 672,
+    "kanji": "意外",
+    "onyomi": [
+      "イガイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Tak terduga"
+  },
+  {
+    "id": 673,
+    "kanji": "名物",
+    "onyomi": [
+      "メイブツ"
+    ],
+    "kunyomi": [],
+    "meaning": "Produk / Makanan khas"
+  },
+  {
+    "id": 674,
+    "kanji": "自由席",
+    "onyomi": [
+      "ジユウセキ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kursi bebas"
+  },
+  {
+    "id": 675,
+    "kanji": "特急",
+    "onyomi": [
+      "トッキュウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kereta ekspres terbatas"
+  },
+  {
+    "id": 676,
+    "kanji": "出口",
+    "onyomi": [],
+    "kunyomi": [
+      "でぐち"
+    ],
+    "meaning": "Pintu keluar"
+  },
+  {
+    "id": 677,
+    "kanji": "入り口",
+    "onyomi": [],
+    "kunyomi": [
+      "いりぐち"
+    ],
+    "meaning": "Pintu masuk"
+  },
+  {
+    "id": 678,
+    "kanji": "信号",
+    "onyomi": [
+      "シンゴウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Lampu lalu lintas / Sinyal"
+  },
+  {
+    "id": 679,
+    "kanji": "影響",
+    "onyomi": [
+      "エイキョウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pengaruh / Dampak"
+  },
+  {
+    "id": 680,
+    "kanji": "全然",
+    "onyomi": [
+      "ゼンゼン"
+    ],
+    "kunyomi": [],
+    "meaning": "Sama sekali (tidak)"
+  },
+  {
+    "id": 681,
+    "kanji": "感動",
+    "onyomi": [
+      "カンドウ"
+    ],
+    "kunyomi": [],
+    "meaning": "Terharu / Terkesan"
+  },
+  {
+    "id": 682,
+    "kanji": "残念",
+    "onyomi": [
+      "ザンネン"
+    ],
+    "kunyomi": [],
+    "meaning": "Sayang sekali / Kecewa"
+  },
+  {
+    "id": 683,
+    "kanji": "海岸",
+    "onyomi": [
+      "カイガン"
+    ],
+    "kunyomi": [],
+    "meaning": "Pantai / Pesisir"
+  },
+  {
+    "id": 684,
+    "kanji": "火事",
+    "onyomi": [
+      "カジ"
+    ],
+    "kunyomi": [],
+    "meaning": "Kebakaran"
+  },
+  {
+    "id": 685,
+    "kanji": "断水",
+    "onyomi": [
+      "ダンスイ"
+    ],
+    "kunyomi": [],
+    "meaning": "Mati air / Pemutusan air"
+  },
+  {
+    "id": 686,
+    "kanji": "門",
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "かど"
+    ],
+    "meaning": "Gerbang"
   }
 ]
