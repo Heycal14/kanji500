@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, ChevronDown, ChevronUp, Lock, LogOut, RefreshCw } from "lucide-react";
+import { ArrowLeft, ChevronDown, ChevronUp, Lock, LogOut, RefreshCw, Trophy } from "lucide-react";
 import ThemeToggle from "@/components/ThemeToggle";
 
 type WrongItem = { kanji: string; chosen: string | null; correct: string };
@@ -18,6 +18,7 @@ type Row = {
 const toBase64 = (s: string) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 const fmtTime = (iso: string) =>
   new Intl.DateTimeFormat("id-ID", { dateStyle: "short", timeStyle: "short" }).format(new Date(iso));
+const nilaiOf = (r: Row) => (r.total > 0 ? Math.round((r.score / r.total) * 100) : 0);
 
 export default function HasilPage() {
   const [user, setUser] = useState("");
@@ -43,7 +44,9 @@ export default function HasilPage() {
         return;
       }
       setAuth(header);
-      setRows(data.rows ?? []);
+      const list = (data.rows ?? []) as Row[];
+      list.sort((a, b) => nilaiOf(b) - nilaiOf(a) || b.score - a.score);
+      setRows(list);
     } catch {
       setError("Koneksi gagal");
     } finally {
@@ -149,18 +152,47 @@ export default function HasilPage() {
               Belum ada data hasil kuis.
             </p>
           ) : (
-            <ul className="space-y-3">
-              {rows.map((r) => {
-                const nilai = r.total > 0 ? Math.round((r.score / r.total) * 100) : 0;
-                const wrongs = Array.isArray(r.wrong_items) ? r.wrong_items : [];
-                const wrongCount = r.total - r.score;
-                const expanded = openId === r.id;
+            <>
+              <section className="rounded-2xl border border-amber-200 bg-amber-50/80 p-4 shadow-sm dark:border-amber-900/60 dark:bg-amber-950/30">
+                <h2 className="flex items-center gap-2 font-bold text-amber-900 dark:text-amber-200">
+                  <Trophy className="size-5 text-amber-500" />
+                  Selamat kepada 5 Peserta Nilai Tertinggi!
+                </h2>
+                <ol className="mt-3 space-y-2">
+                  {rows.slice(0, 5).map((r, i) => (
+                    <li
+                      key={r.id}
+                      className="flex items-center justify-between gap-3 rounded-xl bg-white/90 px-3 py-2 text-sm dark:bg-slate-900/80"
+                    >
+                      <span className="flex min-w-0 items-center gap-2.5">
+                        <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-amber-500 text-xs font-bold text-white">
+                          {i + 1}
+                        </span>
+                        <span className="truncate font-semibold">{r.name}</span>
+                      </span>
+                      <span className="shrink-0 font-semibold text-indigo-600 dark:text-indigo-400">
+                        Benar {r.score}/{r.total} · Nilai {nilaiOf(r)}
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              </section>
 
-                return (
-                  <li key={r.id} className="overflow-hidden rounded-2xl bg-white shadow-sm dark:bg-slate-900">
-                    <div className="flex flex-wrap items-center justify-between gap-3 p-4">
-                      <div className="min-w-0">
-                        <p className="font-bold">{r.name}</p>
+              <ul className="space-y-3">
+                {rows.map((r, idx) => {
+                  const nilai = nilaiOf(r);
+                  const wrongs = Array.isArray(r.wrong_items) ? r.wrong_items : [];
+                  const wrongCount = r.total - r.score;
+                  const expanded = openId === r.id;
+
+                  return (
+                    <li key={r.id} className="overflow-hidden rounded-2xl bg-white shadow-sm dark:bg-slate-900">
+                      <div className="flex flex-wrap items-center justify-between gap-3 p-4">
+                        <div className="min-w-0">
+                          <p className="font-bold">
+                            <span className="mr-1.5 text-xs font-semibold text-slate-400">#{idx + 1}</span>
+                            {r.name}
+                          </p>
                         <p className="text-xs text-slate-500">
                           {r.label} · {fmtTime(r.created_at)}
                         </p>
@@ -226,6 +258,7 @@ export default function HasilPage() {
                 );
               })}
             </ul>
+            </>
           )}
         </div>
       )}

@@ -71,6 +71,6 @@ export async function GET(req: Request) {
 
   const sql = await openDb(url);
   const rows =
-    await sql`SELECT id, name, label, score, total, wrong_items, created_at FROM results ORDER BY created_at DESC LIMIT 200`;
+    await sql`SELECT id, name, label, score, total, wrong_items, created_at FROM results ORDER BY (score::float / total) DESC, score DESC, created_at ASC LIMIT 200`;
   return Response.json({ rows }, { headers: { "Cache-Control": "no-store" } });
 }
