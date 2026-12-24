@@ -1,7 +1,8 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, ChevronDown, ChevronUp, Lock, LogOut, RefreshCw, Trophy } from "lucide-react";
+import { ArrowLeft, ChevronDown, ChevronUp, Download, Lock, LogOut, RefreshCw, Trophy } from "lucide-react";
+import type { Row as ExcelRow } from "write-excel-file/browser";
 import ThemeToggle from "@/components/ThemeToggle";
 
 type WrongItem = { kanji: string; chosen: string | null; correct: string };
@@ -29,6 +30,26 @@ const ratioOf = (r: Row) => (r.total > 0 ? r.score / r.total : 0);
 const compareRows = (a: Row, b: Row) =>
   ratioOf(b) - ratioOf(a) || b.score - a.score || a.created_at.localeCompare(b.created_at);
 
+const safeFileName = (s: string) => s.replace(/[\\/:*?"<>|]+/g, "_").trim() || "hasil";
+
+async function downloadWrongExcel(row: Row, items: WrongItem[]) {
+  const { default: writeXlsxFile } = await import("write-excel-file/browser");
+  const rows: ExcelRow[] = [
+    ["No", "Kanji", "Jawaban Salah", "Jawaban Benar"].map((value) => ({ value, fontWeight: "bold" as const })),
+    ...items.map((w, i) => [
+      { type: Number, value: i + 1 },
+      { type: String, value: w.kanji },
+      { type: String, value: w.chosen ?? "(tidak dijawab)" },
+      { type: String, value: w.correct },
+    ]),
+  ];
+  const fileName = `${safeFileName(row.name)} - ${safeFileName(row.label)} - Jawaban Salah.xlsx`;
+  await writeXlsxFile(rows, {
+    sheet: "Jawaban Salah",
+    columns: [{ width: 6 }, { width: 12 }, { width: 32 }, { width: 32 }],
+  }).toFile(fileName);
+}
+
 export default function HasilPage() {
   const [user, setUser] = useState("");
   const [pass, setPass] = useState("");
@@ -38,6 +59,8 @@ export default function HasilPage() {
   const [details, setDetails] = useState<Record<number, WrongItem[]>>({});
   const [loadingDetail, setLoadingDetail] = useState<number | null>(null);
   const [detailErrors, setDetailErrors] = useState<Record<number, string>>({});
+  const [exportingId, setExportingId] = useState<number | null>(null);
+  const [exportErrors, setExportErrors] = useState<Record<number, string>>({});
   const [modeFilter, setModeFilter] = useState<ModeFilter>("all");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
@@ -57,6 +80,7 @@ export default function HasilPage() {
           setOpenId(null);
           setDetails({});
           setDetailErrors({});
+          setExportErrors({});
           setPass("");
           setModeFilter("all");
         }
@@ -68,6 +92,7 @@ export default function HasilPage() {
       setOpenId(null);
       setDetails({});
       setDetailErrors({});
+      setExportErrors({});
       const list = ((data.rows ?? []) as Row[]).sort(compareRows);
       setRows(list);
     } catch {
@@ -95,6 +120,7 @@ export default function HasilPage() {
           setOpenId(null);
           setDetails({});
           setDetailErrors({});
+          setExportErrors({});
           setPass("");
           setModeFilter("all");
         }
@@ -107,6 +133,62 @@ export default function HasilPage() {
       setDetailErrors((prev) => ({ ...prev, [id]: "Koneksi gagal memuat detail kesalahan" }));
     } finally {
       setLoadingDetail((cur) => (cur === id ? null : cur));
+    }
+  }
+
+  async function exportWrong(r: Row) {
+    if (exportingId !== null) return;
+    setExportingId(r.id);
+    setExportErrors((prev) => {
+      if (!(r.id in prev)) return prev;
+      const next = { ...prev };
+      delete next[r.id];
+      return next;
+    });
+    try {
+      let items = details[r.id];
+      if (!items) {
+        const res = await fetch(`/api/results?detail=${r.id}`, {
+          headers: { Authorization: auth },
+          cache: "no-store",
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          if (res.status === 401) {
+            setAuth("");
+            setRows(null);
+            setOpenId(null);
+            setDetails({});
+            setDetailErrors({});
+            setExportErrors({});
+            setPass("");
+            setModeFilter("all");
+            return;
+          }
+          throw new Error(data.error ?? "Gagal memuat detail kesalahan");
+        }
+        const list = Array.isArray(data.wrong_items) ? (data.wrong_items as WrongItem[]) : [];
+        items = list;
+        setDetails((prev) => ({ ...prev, [r.id]: list }));
+      }
+      if (items.length === 0) {
+        setExportErrors((prev) => ({
+          ...prev,
+          [r.id]: "Detail salah belum tersimpan untuk sesi lama ini.",
+        }));
+        return;
+      }
+      await downloadWrongExcel(r, items);
+    } catch (err) {
+      setExportErrors((prev) => ({
+        ...prev,
+        [r.id]:
+          err instanceof Error && err.message && !/fetch/i.test(err.message)
+            ? err.message
+            : "Koneksi gagal mengekspor data",
+      }));
+    } finally {
+      setExportingId((cur) => (cur === r.id ? null : cur));
     }
   }
 
@@ -203,6 +285,7 @@ export default function HasilPage() {
                   setOpenId(null);
                   setDetails({});
                   setDetailErrors({});
+                  setExportErrors({});
                   setModeFilter("all");
                 }}
                 className="flex items-center gap-1 rounded-lg px-3 py-1.5 font-medium text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-950"
@@ -291,7 +374,7 @@ export default function HasilPage() {
                             {r.label} · {fmtTime(r.created_at)}
                           </p>
                         </div>
-                        <div className="flex items-center gap-3">
+                        <div className="flex flex-wrap items-center justify-end gap-3">
                           <div className="text-right">
                             <p className="text-lg font-extrabold text-indigo-600 dark:text-indigo-400">Nilai {nilai}</p>
                             <p className="text-xs text-slate-500">
@@ -303,25 +386,46 @@ export default function HasilPage() {
                               Sempurna
                             </span>
                           ) : (
-                            <button
-                              type="button"
-                              onClick={() => {
-                                if (expanded) {
-                                  setOpenId(null);
-                                  return;
-                                }
-                                setOpenId(r.id);
-                                if (!details[r.id] && loadingDetail !== r.id) void loadDetail(r.id, auth);
-                              }}
-                              aria-expanded={expanded}
-                              className="flex items-center gap-1 rounded-lg bg-slate-100 px-2.5 py-1.5 text-xs font-medium hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700"
-                            >
-                              Detail salah ({wrongCount})
-                              {expanded ? <ChevronUp className="size-3.5" /> : <ChevronDown className="size-3.5" />}
-                            </button>
+                            <>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  if (expanded) {
+                                    setOpenId(null);
+                                    return;
+                                  }
+                                  setOpenId(r.id);
+                                  if (!details[r.id] && loadingDetail !== r.id) void loadDetail(r.id, auth);
+                                }}
+                                aria-expanded={expanded}
+                                className="flex items-center gap-1 rounded-lg bg-slate-100 px-2.5 py-1.5 text-xs font-medium hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700"
+                              >
+                                Detail salah ({wrongCount})
+                                {expanded ? <ChevronUp className="size-3.5" /> : <ChevronDown className="size-3.5" />}
+                              </button>
+                              <button
+                                type="button"
+                                disabled={exportingId !== null}
+                                onClick={() => void exportWrong(r)}
+                                title="Unduh jawaban salah dalam format Excel"
+                                className="flex items-center gap-1 rounded-lg bg-indigo-50 px-2.5 py-1.5 text-xs font-medium text-indigo-700 hover:bg-indigo-100 disabled:opacity-50 dark:bg-indigo-950/60 dark:text-indigo-300 dark:hover:bg-indigo-900/60"
+                              >
+                                <Download className="size-3.5" />
+                                {exportingId === r.id ? "Menyiapkan…" : "Export Excel"}
+                              </button>
+                            </>
                           )}
                         </div>
                       </div>
+
+                      {exportErrors[r.id] && (
+                        <p
+                          role="alert"
+                          className="border-t border-red-100 bg-red-50 px-4 py-2 text-xs font-medium text-red-700 dark:border-red-950 dark:bg-red-950/40 dark:text-red-300"
+                        >
+                          {exportErrors[r.id]}
+                        </p>
+                      )}
 
                       {expanded && (
                         <div className="border-t border-slate-100 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/40">
