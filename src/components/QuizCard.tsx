@@ -16,9 +16,19 @@ const PROMPT: Record<Target, string> = {
 };
 
 export default function QuizCard({ k, target, options, onAnswer }: Props) {
+  const len = k.kanji.length;
+  const sizeClass =
+    len <= 1
+      ? "text-[9rem] sm:text-[12rem]"
+      : len === 2
+        ? "text-[5.5rem] sm:text-[8.5rem]"
+        : len === 3
+          ? "text-[3.5rem] sm:text-[5rem]"
+          : "text-[2.5rem] sm:text-[3.75rem]";
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
       const i = Number(e.key) - 1;
       if (i >= 0 && i < options.length) {
         e.preventDefault();
@@ -35,9 +45,7 @@ export default function QuizCard({ k, target, options, onAnswer }: Props) {
 
       <div
         lang="ja"
-        className={`my-6 select-none text-center leading-none font-bold ${
-          k.kanji.length > 1 ? "text-[5.5rem] sm:text-[8.5rem]" : "text-[9rem] sm:text-[12rem]"
-        }`}
+        className={`my-6 text-center leading-none font-bold whitespace-nowrap select-none ${sizeClass}`}
       >
         {k.kanji}
       </div>

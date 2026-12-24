@@ -3,6 +3,7 @@ import { calcScore, toWrongDetails, type Session } from "@/lib/quiz";
 
 type Props = {
   session: Session;
+  submitting: boolean;
   submitError: string;
   onRetrySubmit: () => void;
   onRestart: () => void;
@@ -11,7 +12,7 @@ type Props = {
 
 const btn = "flex items-center justify-center gap-2 rounded-xl px-4 py-3 font-semibold transition";
 
-export default function ResultSummary({ session, submitError, onRetrySubmit, onRestart, onHome }: Props) {
+export default function ResultSummary({ session, submitting, submitError, onRetrySubmit, onRestart, onHome }: Props) {
   const total = session.questions.length;
   const nilai = calcScore(session.correct, total);
   const wrong = toWrongDetails(session);
@@ -37,6 +38,16 @@ export default function ResultSummary({ session, submitError, onRetrySubmit, onR
         </p>
       </div>
 
+      {submitting && !session.submitted ? (
+        <p className="text-center text-sm font-medium text-indigo-600 dark:text-indigo-400">
+          Menyimpan hasil ke server…
+        </p>
+      ) : session.submitted ? (
+        <p className="text-center text-sm font-medium text-green-600 dark:text-green-400">
+          Hasil tersimpan di server.
+        </p>
+      ) : null}
+
       {submitError && (
         <div
           role="alert"
@@ -45,10 +56,11 @@ export default function ResultSummary({ session, submitError, onRetrySubmit, onR
           <span>Hasil belum terkirim ke server ({submitError}).</span>
           <button
             type="button"
+            disabled={submitting}
             onClick={onRetrySubmit}
-            className="rounded-lg bg-amber-600 px-3 py-1 text-xs font-semibold text-white hover:bg-amber-700"
+            className="rounded-lg bg-amber-600 px-3 py-1 text-xs font-semibold text-white hover:bg-amber-700 disabled:opacity-50"
           >
-            Kirim ulang
+            {submitting ? "Mengirim…" : "Kirim ulang"}
           </button>
         </div>
       )}

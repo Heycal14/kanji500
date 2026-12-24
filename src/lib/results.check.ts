@@ -26,6 +26,20 @@ async function main() {
   assert.equal(okAuth.status, 500);
   assert.match((await okAuth.json()).error, /DATABASE_URL/);
 
+  // 3b. Query param tidak valid ditolak sebelum menyentuh DB
+  assert.equal(
+    (await GET(new Request("http://x/api/results?mode=lain", { headers: { authorization: basic("admin", "rahasia") } }))).status,
+    400,
+  );
+  assert.equal(
+    (await GET(new Request("http://x/api/results?detail=abc", { headers: { authorization: basic("admin", "rahasia") } }))).status,
+    400,
+  );
+  assert.equal(
+    (await GET(new Request("http://x/api/results?detail=0", { headers: { authorization: basic("admin", "rahasia") } }))).status,
+    400,
+  );
+
   // 4. Validasi POST (skor & detail salah)
   process.env.DATABASE_URL = "postgres://dummy";
   const post = (body: unknown) =>
@@ -38,9 +52,25 @@ async function main() {
     );
 
   assert.equal((await post({ name: "Budi", label: "Tebak Arti", score: 11, total: 10 })).status, 400);
+  assert.equal((await post({ name: "Budi", label: "", score: 8, total: 10, wrong: [] })).status, 400);
+  assert.equal((await post({ name: "Budi", label: "Tebak Arti", score: 8, total: 1001 })).status, 400);
   assert.equal((await post({ name: "Budi", label: "Tebak Arti", score: 8, total: 10, wrong: "bukan-array" })).status, 400);
+  assert.equal((await post({ name: "Budi", label: "Tebak Arti", score: 8, total: 10 })).status, 400);
   assert.equal(
     (await post({ name: "Budi", label: "Tebak Arti", score: 8, total: 10, wrong: [{ kanji: "", chosen: "x", correct: "y" }] })).status,
+    400,
+  );
+  assert.equal(
+    (await post({
+      name: "Budi",
+      label: "Tebak Arti",
+      score: 8,
+      total: 10,
+      wrong: [
+        { kanji: "一", chosen: "Dua", correct: "Satu" },
+        { kanji: "一", chosen: "Tiga", correct: "Satu" },
+      ],
+    })).status,
     400,
   );
   assert.equal(

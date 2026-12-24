@@ -27,6 +27,8 @@ export default function QuizApp() {
   const [name, setName] = useStored<string>("kanji-name", "");
   const [now, setNow] = useState(0);
   const [submitError, setSubmitError] = useState("");
+  const [submittingFor, setSubmittingFor] = useState<number | null>(null);
+  const [confirmExit, setConfirmExit] = useState(false);
   const submittingRef = useRef<number | null>(null);
   const sessionRef = useRef(session);
   useEffect(() => {
@@ -35,10 +37,17 @@ export default function QuizApp() {
 
   const valid = !!session && isSessionValid(session);
 
+  const clearLeftKey = () => {
+    try {
+      localStorage.removeItem("kanji-left");
+    } catch {}
+  };
+
   const submitResult = useCallback(
     async (s: Session) => {
       if (!name || s.submitted || submittingRef.current === s.startedAt) return;
       submittingRef.current = s.startedAt;
+      setSubmittingFor(s.startedAt);
       try {
         const res = await fetch("/api/results", {
           method: "POST",
@@ -51,17 +60,23 @@ export default function QuizApp() {
             wrong: toWrongDetails(s),
           }),
         });
+        if (sessionRef.current?.startedAt !== s.startedAt) return;
         if (!res.ok) {
           const data = await res.json().catch(() => ({}));
           setSubmitError(data.error ?? `HTTP ${res.status}`);
           return;
         }
         setSubmitError("");
-        setSession({ ...s, submitted: true });
+        if (sessionRef.current?.startedAt === s.startedAt) {
+          const saved = { ...s, submitted: true };
+          sessionRef.current = saved;
+          setSession(saved);
+        }
       } catch {
-        setSubmitError("koneksi gagal");
+        if (sessionRef.current?.startedAt === s.startedAt) setSubmitError("koneksi gagal");
       } finally {
-        submittingRef.current = null;
+        if (submittingRef.current === s.startedAt) submittingRef.current = null;
+        setSubmittingFor((cur) => (cur === s.startedAt ? null : cur));
       }
     },
     [name, setSession],
@@ -150,14 +165,20 @@ export default function QuizApp() {
   if (!name) return <NameGate onSubmit={setName} />;
 
   const start = (target: Target) => {
+    clearLeftKey();
     setSubmitError("");
+    setConfirmExit(false);
     const next = createSession(target);
     setNow(next.startedAt);
+    sessionRef.current = next;
     setSession(next);
   };
 
   const home = () => {
+    clearLeftKey();
     setSubmitError("");
+    setConfirmExit(false);
+    sessionRef.current = null;
     setSession(null);
   };
 
@@ -182,6 +203,7 @@ export default function QuizApp() {
     return (
       <ResultSummary
         session={session}
+        submitting={submittingFor === session.startedAt}
         submitError={submitError}
         onRetrySubmit={() => submitResult(session)}
         onRestart={() => start(session.target)}
@@ -196,8 +218,12 @@ export default function QuizApp() {
   const remainingMs = now ? Math.max(0, session.expiresAt - now) : Math.max(0, session.expiresAt - session.startedAt || TIME_LIMIT_MS);
   const lowTime = remainingMs <= 5 * 60 * 1000;
 
-  const confirmExit = () => {
-    if (session.index === 0 || window.confirm("Keluar dari kuis? Progres sesi ini akan dihapus.")) home();
+  const requestExit = () => {
+    if (session.index === 0) {
+      home();
+      return;
+    }
+    setConfirmExit(true);
   };
 
   const onAnswer = (choice: string) => {
@@ -224,7 +250,7 @@ export default function QuizApp() {
           </span>
           <button
             type="button"
-            onClick={confirmExit}
+            onClick={requestExit}
             aria-label="Keluar ke menu"
             className="rounded-full p-1 text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-800"
           >
@@ -233,6 +259,36 @@ export default function QuizApp() {
         </span>
       </div>
       <ProgressBar value={session.index} max={total} />
+      {confirmExit && (
+        <div
+          role="alertdialog"
+          aria-label="Konfirmasi keluar dari kuis"
+          className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-amber-200 bg-amber-50 p-3 text-sm dark:border-amber-900/60 dark:bg-amber-950/40"
+        >
+          <span className="font-medium text-amber-900 dark:text-amber-200">
+            Keluar dari kuis? Progres sesi ini akan dihapus.
+          </span>
+          <div className="flex gap-2">
+            <button
+              type="button"
+              onClick={() => {
+                setConfirmExit(false);
+                home();
+              }}
+              className="rounded-lg bg-red-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-red-700"
+            >
+              Ya, keluar
+            </button>
+            <button
+              type="button"
+              onClick={() => setConfirmExit(false)}
+              className="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold hover:bg-slate-100 dark:bg-slate-800 dark:hover:bg-slate-700"
+            >
+              Batal
+            </button>
+          </div>
+        </div>
+      )}
       <QuizCard key={session.index} k={k} target={session.target} options={q.options} onAnswer={onAnswer} />
     </div>
   );
